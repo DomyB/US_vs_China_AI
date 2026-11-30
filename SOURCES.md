@@ -7,7 +7,7 @@ Total: 194 sources. Status: 180 live, 1 moved, 5 dead, 8 uncertain.
 
 **Verification caveat.** Statuses dated 2026-10-01 with method `search` were established from search-engine results, GitHub mirrors and package indexes, because the development sandbox cannot reach other hosts. Method `direct` means an HTTP check from a GitHub Actions runner.
 
-**Direct check.** The liveness workflow last tested every URL on 2026-11-23. 'Blocks automated clients' means the site answered 403 to a generic HTTP client (bot protection), not that it is down; 'TLS error' means the site's certificate chain did not validate on the runner.
+**Direct check.** The liveness workflow last tested every URL on 2026-11-30. 'Blocks automated clients' means the site answered 403 to a generic HTTP client (bot protection), not that it is down; 'TLS error' means the site's certificate chain did not validate on the runner.
 
 **Reliability ratings:** Official (government, central bank, multilateral, exchange); Independent / academic (universities, NGOs, independent press); Partisan (documented political alignment or advocacy); State-controlled media (state-owned outlets and government communication); Analysis (think-tank commentary, used as context, not data).
 
@@ -110,7 +110,7 @@ Total: 194 sources. Status: 180 live, 1 moved, 5 dead, 8 uncertain.
 | [Infobae](https://www.infobae.com) ([data](https://www.infobae.com/arc/outboundfeeds/rss/)) | live | reachable | Independent / academic | 2008–2026 | rss | daily | Copyright; headlines, dates, URLs only | Orientation: centrist / pro-market. The home page geo-redirects to the US edition (/estados-unidos/) from US runners, and until 2026-10-11 the only feed read was that section's (/arc/outboundfeeds/rss/category/estados-unidos/, US news filed under Argentina; those rows are purged from the warehouse). The general Arc feed set here is the pattern the other Arc outlets serve but could not be verified from the sandbox (2026-10-11); the Monday liveness check and the Wednesday press run settle it. The old api_url /feeds/rss answered 404 on 2026-10-05. The general Arc feed answered 200 on the 2026-10-12 liveness check. |
 | [La Nación](https://www.lanacion.com.ar) ([data](https://www.lanacion.com.ar/arc/outboundfeeds/rss/)) | live | reachable | Independent / academic | 2008–2026 | rss | daily | Copyright; headlines, dates, URLs only | Orientation: centre-right / conservative-liberal. Paywall: metered. |
 | [Página/12](https://www.pagina12.com.ar) ([data](https://www.pagina12.com.ar/arc/outboundfeeds/rss/portada)) | live | reachable | Partisan | 2008–2026 | rss | daily | Copyright; headlines, dates, URLs only | Orientation: left; aligned with kirchnerismo. |
-| [Secretaría de Minería, SIACAM datasets (datos.gob.ar)](https://datos.gob.ar/dataset?tags=Miner%C3%ADa) ([data](https://datos.gob.ar/api/3)) | live | reachable | Official | 2010–2026 | api | monthly | CC BY 4.0 (datos.gob.ar default) | Mineral exports by mineral and destination, lithium exports, project portfolio, employment, royalties. Monthly export reports also as PDF/XLSX. |
+| [Secretaría de Minería, SIACAM datasets (datos.gob.ar)](https://datos.gob.ar/dataset?tags=Miner%C3%ADa) ([data](https://datos.gob.ar/api/3)) | live | HTTP 500 | Official | 2010–2026 | api | monthly | CC BY 4.0 (datos.gob.ar default) | Mineral exports by mineral and destination, lithium exports, project portfolio, employment, royalties. Monthly export reports also as PDF/XLSX. |
 | [INDEC, Sistema de consulta de comercio exterior](https://comex.indec.gob.ar/#/database) | live | reachable | Official | 2002–2026 | html | monthly | INDEC terms (to confirm) | NCM8 x country x month. Full database download 2002-2020; later months via monthly report files. No REST API; Comtrade used for programmatic pulls. |
 
 ## National: Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela, Mexico, Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica, Panama
@@ -168,7 +168,7 @@ Total: 194 sources. Status: 180 live, 1 moved, 5 dead, 8 uncertain.
 
 | Source | Status | Direct check | Reliability | Coverage | Access | Refresh | License | Notes |
 |---|---|---|---|---|---|---|---|---|
-| [Codelco and ENAMI annual reports](https://www.codelco.com/memorias) | live | blocks automated clients (403) | Official | 2008–2025 | pdf | annual | Copyright | State-owned enterprises. NovaAndino Litio (Codelco-SQM JV) formalised Dec 2025. |
+| [Codelco and ENAMI annual reports](https://www.codelco.com/memorias) | live | reachable | Official | 2008–2025 | pdf | annual | Copyright | State-owned enterprises. NovaAndino Litio (Codelco-SQM JV) formalised Dec 2025. |
 | [Sernageomin, Anuario de la Minería and Catastro Minero Online](https://repositorio.sernageomin.cl) | live | timeout | Official | 2008–2024 | pdf | annual | To confirm |  |
 | [Corfo lithium contracts and Estrategia Nacional del Litio (BCN, Cámara, SEC exhibits)](https://www.minmineria.cl) | live | TLS error (site certificate) | Official | 2016–2026 | pdf | monthly | Public documents | No single official repository; SQM and Albemarle contracts via BCN reports, Cámara documents and Albemarle 8-K exhibit; CEOL process from Dec 2024. |
 | [Biblioteca del Congreso Nacional (Ley Chile, datos.bcn.cl SPARQL)](https://www.bcn.cl/leychile) ([data](https://datos.bcn.cl/sparql)) | live | reachable | Official | 1877–2026 | api | weekly | Open (BCN linked data) | Access: Ley Chile web service now requires an API key; SPARQL open. |
@@ -232,8 +232,8 @@ Total: 194 sources. Status: 180 live, 1 moved, 5 dead, 8 uncertain.
 
 | Source | Status | Direct check | Reliability | Coverage | Access | Refresh | License | Notes |
 |---|---|---|---|---|---|---|---|---|
-| [Gaceta Oficial del Paraguay](https://www.gacetaoficial.gov.py) | uncertain | HTTP 522 | Official | 2010–2026 | pdf | weekly | Not stated |  |
-| [Congreso Nacional, SILpy and Datos Abiertos Legislativos API](https://silpy.congreso.gov.py/web/) ([data](https://datos.congreso.gov.py/opendata/api)) | live | reachable | Official | 2007–2026 | api | weekly | Open data (reuse terms to check; civil-society complaint noted) | Bills, votes, sessions, commissions. |
+| [Gaceta Oficial del Paraguay](https://www.gacetaoficial.gov.py) | uncertain | reachable | Official | 2010–2026 | pdf | weekly | Not stated |  |
+| [Congreso Nacional, SILpy and Datos Abiertos Legislativos API](https://silpy.congreso.gov.py/web/) ([data](https://datos.congreso.gov.py/opendata/api)) | live | timeout | Official | 2007–2026 | api | weekly | Open data (reuse terms to check; civil-society complaint noted) | Bills, votes, sessions, commissions. |
 | [INE Paraguay (datos.gov.py)](https://www.datos.gov.py/group/instituto-nacional-de-estadistica-ine) | live | reachable | Official | 2010–2025 | api | annual | Open data (datos.gov.py) |  |
 | [ABC Color](https://www.abc.com.py) ([data](https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml)) | live | reachable | Independent / academic | 2008–2026 | rss | daily | Copyright; headlines, dates, URLs only | Orientation: conservative-liberal (Zuccolillo); critical of the Cartes faction. Paywall: metered. |
 | [La Nación (Paraguay)](https://www.lanacion.com.py) | live | reachable | Partisan | 2008–2026 | html | daily | Copyright; headlines, dates, URLs only | Orientation: Cartes-family owned; pro-Cartes / Colorado. |
