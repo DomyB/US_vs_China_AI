@@ -5,14 +5,14 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "params": {},
    "status": 200,
-   "bytes": 706046,
-   "sha256": "4be7c1cba58397be6966eac7059ae0f87a217cba2189f77c8f406dd5b67bb0d3",
-   "retrieved_at": "2026-11-25T14:54:27+00:00",
+   "bytes": 768069,
+   "sha256": "b3584b5d159b5429f3ca7a3963d5eed49eb6dc6918cabbe2c7a6bf51b6fb9bfb",
+   "retrieved_at": "2026-12-03T04:15:35+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_infobae/2026-11-25",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_infobae/2026-12-03",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.infobae.com/arc/outboundfeeds/rss/"

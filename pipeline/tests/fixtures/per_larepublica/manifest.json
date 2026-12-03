@@ -5,15 +5,15 @@
    "url": "https://larepublica.pe/rss.xml",
    "params": {},
    "status": 200,
-   "bytes": 1413191,
+   "bytes": 1396230,
    "final_url": "https://larepublica.pe/rss/home.xml",
-   "sha256": "e9aca47fb93c9bdb435d9813cb3803262dd8498c428469f32fd14fddf903a2a2",
-   "retrieved_at": "2026-11-25T15:23:46+00:00",
+   "sha256": "4ba61681c840ec673ff4f8c1c460ccce435b4f47e963c4eba220a3126a09f9de",
+   "retrieved_at": "2026-12-03T04:45:30+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_larepublica/2026-11-25",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_larepublica/2026-12-03",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://larepublica.pe/rss.xml"

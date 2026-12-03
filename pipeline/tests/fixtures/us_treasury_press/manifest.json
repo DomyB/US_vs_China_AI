@@ -5,45 +5,80 @@
    "url": "https://home.treasury.gov/",
    "params": {},
    "status": 200,
-   "bytes": 78543,
-   "sha256": "eb7dbbfef76a70c0592a9e8fd0a8b9571595bfb3d7da0754915a8c9f4af88234",
-   "retrieved_at": "2026-11-25T15:25:13+00:00",
-   "note": null,
-   "trimmed": true
-  },
-  "feed_0.xml": {
-   "url": "https://home.treasury.gov/rss.xml",
-   "params": {},
-   "status": 200,
-   "bytes": 39662,
-   "sha256": "3d64192543b34df6e313e8749fb0f57c532cad1f516a334e825989c60579f54c",
-   "retrieved_at": "2026-11-25T15:27:23+00:00",
+   "bytes": 74251,
+   "sha256": "e60d9f7ed9734557f964b903da9504d277401b77548e2498c54702879e2c60ff",
+   "retrieved_at": "2026-12-03T04:46:07+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/us_treasury_press/2026-11-25",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/us_treasury_press/2026-12-03",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {
    "name": "https://home.treasury.gov/news/press-releases/rss",
-   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/news/press-releases/rss <!DOCTYPE html>\n<!-- \n         __  __  ____    ______                                   _________________\n   .====/"
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/news/press-releases/rss <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-s"
   },
   {
    "name": "https://home.treasury.gov/rss",
-   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/rss <!DOCTYPE html>\n<!-- \n         __  __  ____    ______                                   _________________\n   .====/ /=/ /=/ __/===/_  _"
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/rss <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta http-e"
   },
   {
    "name": "https://home.treasury.gov/feed/",
-   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/feed/ <!DOCTYPE html>\n<!-- \n         __  __  ____    ______                                   _________________\n   .====/ /=/ /=/ __/===/_ "
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/feed/ <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta http"
   },
   {
    "name": "https://home.treasury.gov/feed",
-   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/feed <!DOCTYPE html>\n<!-- \n         __  __  ____    ______                                   _________________\n   .====/ /=/ /=/ __/===/_  "
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/feed <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta http-"
+  },
+  {
+   "name": "https://home.treasury.gov/rss.xml",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/rss.xml <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta ht"
+  },
+  {
+   "name": "https://home.treasury.gov/feed.xml",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/feed.xml <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta h"
+  },
+  {
+   "name": "https://home.treasury.gov/feeds/rss",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/feeds/rss <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta "
+  },
+  {
+   "name": "https://home.treasury.gov/rss/portada",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/rss/portada <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><met"
+  },
+  {
+   "name": "https://home.treasury.gov/rss/ultimas-noticias",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/rss/ultimas-noticias <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scal"
+  },
+  {
+   "name": "https://home.treasury.gov/arc/outboundfeeds/rss/",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/arc/outboundfeeds/rss/ <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-sc"
+  },
+  {
+   "name": "https://home.treasury.gov/arc/outboundfeeds/rss/?outputType=xml",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/arc/outboundfeeds/rss/?outputType=xml <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-w"
+  },
+  {
+   "name": "https://home.treasury.gov/arcio/rss/",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/arcio/rss/ <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta"
+  },
+  {
+   "name": "https://home.treasury.gov/rss/lo-ultimo/",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/rss/lo-ultimo/ <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><"
+  },
+  {
+   "name": "https://home.treasury.gov/feeds/articulos",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/feeds/articulos <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\">"
+  },
+  {
+   "name": "https://home.treasury.gov/rss/listado/",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/rss/listado/ <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><me"
+  },
+  {
+   "name": "https://home.treasury.gov/rss/pages/home.xml",
+   "error": "us_treasury_press: HTTP 404 on GET https://home.treasury.gov/rss/pages/home.xml <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale="
   }
- ],
- "feed_urls": [
-  "https://home.treasury.gov/rss.xml"
  ],
  "discovered_feeds": [],
  "feeds_tried": [
@@ -51,7 +86,18 @@
   "https://home.treasury.gov/rss",
   "https://home.treasury.gov/feed/",
   "https://home.treasury.gov/feed",
-  "https://home.treasury.gov/rss.xml"
+  "https://home.treasury.gov/rss.xml",
+  "https://home.treasury.gov/feed.xml",
+  "https://home.treasury.gov/feeds/rss",
+  "https://home.treasury.gov/rss/portada",
+  "https://home.treasury.gov/rss/ultimas-noticias",
+  "https://home.treasury.gov/arc/outboundfeeds/rss/",
+  "https://home.treasury.gov/arc/outboundfeeds/rss/?outputType=xml",
+  "https://home.treasury.gov/arcio/rss/",
+  "https://home.treasury.gov/rss/lo-ultimo/",
+  "https://home.treasury.gov/feeds/articulos",
+  "https://home.treasury.gov/rss/listado/",
+  "https://home.treasury.gov/rss/pages/home.xml"
  ],
- "feeds_found": 1
+ "feeds_found": 0
 }

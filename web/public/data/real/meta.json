@@ -1,7 +1,7 @@
 {
  "dataset": "REAL",
- "generated_on": "2026-11-26",
- "generated_at": "2026-11-26T15:28:30+00:00",
+ "generated_on": "2026-12-03",
+ "generated_at": "2026-12-03T06:07:08+00:00",
  "sources_ok": [
   "aiddata_gcdf",
   "arg_clarin",
@@ -59,7 +59,6 @@
   "ury_ladiaria",
   "ury_parlamento",
   "us_census_trade",
-  "us_treasury_press",
   "usgs_mcs",
   "ustr_press",
   "vdem",
@@ -69,7 +68,7 @@
   "wb_wgi"
  ],
  "adapters_ok": {
-  "ok": 64,
+  "ok": 63,
   "total": 72
  },
  "sources_live": {
@@ -85,24 +84,24 @@
    "error": null
   },
   {
-   "source_id": "bgs_wms",
+   "source_id": "arg_infobae",
    "status": "ok",
-   "finished_at": "2026-11-03T15:08:08+00:00",
-   "rows": "{\"production\": 3365}",
+   "finished_at": "2026-12-03T04:15:35+00:00",
+   "rows": "{\"document\": 1, \"document_kept\": 1, \"media_volume\": 8, \"media_volume_new\": 1}",
    "error": null
   },
   {
-   "source_id": "bra_folha",
+   "source_id": "bra_camara_api",
    "status": "ok",
-   "finished_at": "2026-11-25T14:54:32+00:00",
-   "rows": "{\"document\": 3, \"document_kept\": 3, \"media_volume\": 10, \"media_volume_new\": 1}",
+   "finished_at": "2026-11-03T16:31:14+00:00",
+   "rows": "{\"document\": 3441, \"vote\": 1270, \"vote_member\": 23305}",
    "error": null
   },
   {
-   "source_id": "bra_senado_api",
+   "source_id": "bra_oglobo",
    "status": "ok",
-   "finished_at": "2026-11-03T16:39:55+00:00",
-   "rows": "{\"document\": 353, \"vote\": 15, \"vote_member\": 1215}",
+   "finished_at": "2026-12-03T04:15:42+00:00",
+   "rows": "{\"document\": 6, \"document_new\": 1, \"media_volume\": 11, \"media_volume_new\": 1}",
    "error": null
   },
   {
@@ -113,157 +112,10 @@
    "error": null
   },
   {
-   "source_id": "chl_elmostrador",
-   "status": "failed",
-   "finished_at": "2026-11-25T15:22:52+00:00",
-   "rows": "{}",
-   "error": "RuntimeError: chl_elmostrador: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
-  },
-  {
-   "source_id": "col_anm_anna",
+   "source_id": "chl_senado",
    "status": "ok",
-   "finished_at": "2026-11-03T17:00:38+00:00",
-   "rows": "{\"concession\": 0}",
-   "error": null
-  },
-  {
-   "source_id": "congress_gov",
-   "status": "ok",
-   "finished_at": "2026-11-03T16:09:31+00:00",
-   "rows": "{\"policy_document\": 859}",
-   "error": null
-  },
-  {
-   "source_id": "dialogue_earth",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:23:04+00:00",
-   "rows": "{\"document\": 1, \"document_kept\": 1, \"media_volume\": 120, \"media_volume_new\": 20}",
-   "error": null
-  },
-  {
-   "source_id": "ecu_asamblea",
-   "status": "ok",
-   "finished_at": "2026-11-03T16:59:57+00:00",
-   "rows": "{\"document\": 0, \"vote\": 0}",
-   "error": null
-  },
-  {
-   "source_id": "ecu_elcomercio",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:23:05+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "federal_register",
-   "status": "ok",
-   "finished_at": "2026-11-03T15:05:34+00:00",
-   "rows": "{\"policy_document\": 493}",
-   "error": null
-  },
-  {
-   "source_id": "guy_ggmc",
-   "status": "ok",
-   "finished_at": "2026-11-03T17:00:34+00:00",
-   "rows": "{\"production\": 95}",
-   "error": null
-  },
-  {
-   "source_id": "idb_dpi",
-   "status": "ok",
-   "finished_at": "2026-11-03T15:06:27+00:00",
-   "rows": "{\"governance\": 2400}",
-   "error": null
-  },
-  {
-   "source_id": "imf_dip",
-   "status": "ok",
-   "finished_at": "2026-11-03T14:30:34+00:00",
-   "rows": "{\"investment_position\": 938}",
-   "error": null
-  },
-  {
-   "source_id": "per_idl_reporteros",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:23:45+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "resourcecontracts",
-   "status": "ok",
-   "finished_at": "2026-11-03T15:06:00+00:00",
-   "rows": "{\"contract\": 632}",
-   "error": null
-  },
-  {
-   "source_id": "unga_votes",
-   "status": "ok",
-   "finished_at": "2026-11-03T15:06:23+00:00",
-   "rows": "{\"governance\": 4033}",
-   "error": null
-  },
-  {
-   "source_id": "ury_parlamento",
-   "status": "ok",
-   "finished_at": "2026-11-03T16:59:20+00:00",
-   "rows": "{\"document\": 1, \"document_kept\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "us_treasury_press",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:27:23+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 140, \"media_volume_new\": 20}",
-   "error": null
-  },
-  {
-   "source_id": "vdem",
-   "status": "ok",
-   "finished_at": "2026-11-03T15:06:04+00:00",
-   "rows": "{\"governance\": 3458}",
-   "error": null
-  },
-  {
-   "source_id": "wb_wdi",
-   "status": "ok",
-   "finished_at": "2026-11-03T14:27:12+00:00",
-   "rows": "{\"governance\": 3120}",
-   "error": null
-  },
-  {
-   "source_id": "xinhua_es",
-   "status": "failed",
-   "finished_at": "2026-11-25T15:28:08+00:00",
-   "rows": "{}",
-   "error": "RuntimeError: xinhua_es: no RSS/Atom feed found (tried 16 URLs); set api_url to the feed in the registry"
-  },
-  {
-   "source_id": "bol_opinion",
-   "status": "ok",
-   "finished_at": "2026-11-25T14:54:29+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "bra_estadao",
-   "status": "ok",
-   "finished_at": "2026-11-25T14:54:30+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "cgtn_es",
-   "status": "failed",
-   "finished_at": "2026-11-25T14:55:11+00:00",
-   "rows": "{}",
-   "error": "RuntimeError: cgtn_es: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
-  },
-  {
-   "source_id": "chl_latercera",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:22:53+00:00",
-   "rows": "{\"document\": 8, \"document_new\": 1, \"media_volume\": 10, \"media_volume_new\": 1}",
+   "finished_at": "2026-11-03T16:56:37+00:00",
+   "rows": "{\"vote\": 0, \"vote_member\": 0}",
    "error": null
   },
   {
@@ -271,13 +123,6 @@
    "status": "ok",
    "finished_at": "2026-11-03T16:59:28+00:00",
    "rows": "{\"document\": 69}",
-   "error": null
-  },
-  {
-   "source_id": "col_eltiempo",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:22:53+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
    "error": null
   },
   {
@@ -295,32 +140,18 @@
    "error": null
   },
   {
-   "source_id": "mediacloud",
+   "source_id": "gdelt",
    "status": "ok",
-   "finished_at": "2026-11-25T16:55:05+00:00",
-   "rows": "{\"document\": 15203, \"document_new\": 309, \"media_volume\": 4040, \"media_volume_new\": 0, \"headlines_window\": {\"ARG/2026\": {\"from\": \"2026-11-01\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 204095, \"truncated\": true}, \"BLZ/2026\": {\"from\": \"2026-01-13\", \"to\": \"2026-11-23\", \"kept\": 162, \"matched\": 162, \"truncated\": false}, \"BOL/2026\": {\"from\": \"2026-06-15\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 3389, \"truncated\": true}, \"BRA/2026\": {\"from\": \"2026-11-16\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 76570, \"truncated\": true}, \"CHL/2026\": {\"from\": \"2026-11-05\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 27313, \"truncated\": true}, \"COL/2026\": {\"from\": \"2026-10-26\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 80035, \"truncated\": true}, \"ECU/2026\": {\"from\": \"2026-02-01\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 21634, \"truncated\": true}, \"GTM/2026\": {\"from\": \"2026-07-29\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 6803, \"truncated\": true}, \"GUY/2026\": {\"from\": \"2026-05-24\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 3812, \"truncated\": true}, \"MEX/2026\": {\"from\": \"2026-09-26\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 76708, \"truncated\": true}, \"PER/2026\": {\"from\": \"2026-07-08\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 25504, \"truncated\": true}, \"PRY/2026\": {\"from\": \"2026-09-30\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 10582, \"truncated\": true}, \"SUR/2026\": {\"from\": \"2026-01-19\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 2058, \"truncated\": true}, \"URY/2026\": {\"from\": \"2026-08-28\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 6170, \"truncated\": true}, \"VEN/2026\": {\"from\": \"2026-10-01\", \"to\": \"2026-11-25\", \"kept\": 2000, \"matched\": 19267, \"truncated\": true}}}",
+   "finished_at": "2026-12-03T05:31:39+00:00",
+   "rows": "{\"document\": 40, \"document_kept\": 40, \"media_volume\": 191, \"media_volume_new\": 1}",
    "error": null
   },
   {
-   "source_id": "per_congreso_spley",
+   "source_id": "manual_statements",
    "status": "ok",
-   "finished_at": "2026-11-03T17:00:33+00:00",
-   "rows": "{\"document\": 140}",
+   "finished_at": "2026-11-03T15:08:08+00:00",
+   "rows": "{\"statement\": 417}",
    "error": null
-  },
-  {
-   "source_id": "per_elcomercio",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:23:38+00:00",
-   "rows": "{\"document\": 2, \"document_kept\": 2, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "per_ojopublico",
-   "status": "failed",
-   "finished_at": "2026-11-25T15:24:17+00:00",
-   "rows": "{}",
-   "error": "RuntimeError: per_ojopublico: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
   },
   {
    "source_id": "sur_dwt",
@@ -330,24 +161,24 @@
    "error": "RuntimeError: sur_dwt: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
   },
   {
-   "source_id": "un_comtrade",
+   "source_id": "unga_votes",
    "status": "ok",
-   "finished_at": "2026-11-03T15:04:58+00:00",
-   "rows": "{\"trade_flow\": 45244}",
+   "finished_at": "2026-11-03T15:06:23+00:00",
+   "rows": "{\"governance\": 4033}",
    "error": null
   },
   {
    "source_id": "ury_ladiaria",
    "status": "ok",
-   "finished_at": "2026-11-25T15:24:20+00:00",
-   "rows": "{\"document\": 1, \"document_new\": 1, \"media_volume\": 9, \"media_volume_new\": 1}",
+   "finished_at": "2026-12-03T04:46:05+00:00",
+   "rows": "{\"document\": 1, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
    "error": null
   },
   {
    "source_id": "ustr_press",
    "status": "ok",
-   "finished_at": "2026-11-25T15:27:33+00:00",
-   "rows": "{\"document\": 1, \"document_kept\": 1, \"media_volume\": 140, \"media_volume_new\": 20}",
+   "finished_at": "2026-12-03T04:46:47+00:00",
+   "rows": "{\"document\": 1, \"document_kept\": 1, \"media_volume\": 160, \"media_volume_new\": 20}",
    "error": null
   },
   {
@@ -358,11 +189,11 @@
    "error": null
   },
   {
-   "source_id": "wb_wgi",
-   "status": "ok",
-   "finished_at": "2026-11-03T14:29:31+00:00",
-   "rows": "{\"governance\": 2700}",
-   "error": null
+   "source_id": "xinhua_es",
+   "status": "failed",
+   "finished_at": "2026-12-03T04:47:26+00:00",
+   "rows": "{}",
+   "error": "RuntimeError: xinhua_es: no RSS/Atom feed found (tried 16 URLs); set api_url to the feed in the registry"
   },
   {
    "source_id": "aei_cgit",
@@ -379,23 +210,296 @@
    "error": null
   },
   {
-   "source_id": "arg_cronista",
+   "source_id": "arg_clarin",
    "status": "ok",
-   "finished_at": "2026-11-25T14:54:26+00:00",
-   "rows": "{\"document\": 7, \"document_kept\": 7, \"media_volume\": 10, \"media_volume_new\": 1}",
+   "finished_at": "2026-12-03T04:15:33+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
    "error": null
   },
   {
-   "source_id": "manual_statements",
+   "source_id": "arg_lanacion",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:15:36+00:00",
+   "rows": "{\"document\": 1, \"document_kept\": 1, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "bgs_wms",
    "status": "ok",
    "finished_at": "2026-11-03T15:08:08+00:00",
-   "rows": "{\"statement\": 417}",
+   "rows": "{\"production\": 3365}",
+   "error": null
+  },
+  {
+   "source_id": "bol_opinion",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:15:37+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "bra_estadao",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:15:38+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "bra_folha",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:15:40+00:00",
+   "rows": "{\"document\": 3, \"document_kept\": 3, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "bra_valor",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:15:46+00:00",
+   "rows": "{\"document\": 6, \"document_kept\": 6, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "chl_biobio",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:16:18+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "chl_cochilco",
+   "status": "ok",
+   "finished_at": "2026-11-03T17:01:23+00:00",
+   "rows": "{\"production\": 709}",
+   "error": null
+  },
+  {
+   "source_id": "chl_elmercurio",
+   "status": "failed",
+   "finished_at": "2026-12-03T04:44:01+00:00",
+   "rows": "{}",
+   "error": "RuntimeError: chl_elmercurio: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
+  },
+  {
+   "source_id": "ecu_asamblea",
+   "status": "ok",
+   "finished_at": "2026-11-03T16:59:57+00:00",
+   "rows": "{\"document\": 0, \"vote\": 0}",
+   "error": null
+  },
+  {
+   "source_id": "ecu_elcomercio",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:44:45+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "un_comtrade",
+   "status": "ok",
+   "finished_at": "2026-11-03T15:04:58+00:00",
+   "rows": "{\"trade_flow\": 45244}",
+   "error": null
+  },
+  {
+   "source_id": "ury_parlamento",
+   "status": "ok",
+   "finished_at": "2026-11-03T16:59:20+00:00",
+   "rows": "{\"document\": 1, \"document_kept\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "chl_elmostrador",
+   "status": "failed",
+   "finished_at": "2026-12-03T04:44:32+00:00",
+   "rows": "{}",
+   "error": "RuntimeError: chl_elmostrador: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
+  },
+  {
+   "source_id": "chl_latercera",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:44:33+00:00",
+   "rows": "{\"document\": 9, \"document_new\": 1, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "col_elespectador",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:44:34+00:00",
+   "rows": "{\"document\": 1, \"document_new\": 1, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "congress_gov",
+   "status": "ok",
+   "finished_at": "2026-11-03T16:09:31+00:00",
+   "rows": "{\"policy_document\": 859}",
+   "error": null
+  },
+  {
+   "source_id": "dfc_press",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:44:44+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 160, \"media_volume_new\": 20}",
+   "error": null
+  },
+  {
+   "source_id": "guy_ggmc",
+   "status": "ok",
+   "finished_at": "2026-11-03T17:00:34+00:00",
+   "rows": "{\"production\": 95}",
+   "error": null
+  },
+  {
+   "source_id": "imf_dip",
+   "status": "ok",
+   "finished_at": "2026-11-03T14:30:34+00:00",
+   "rows": "{\"investment_position\": 938}",
+   "error": null
+  },
+  {
+   "source_id": "mediacloud",
+   "status": "ok",
+   "finished_at": "2026-12-03T06:02:40+00:00",
+   "rows": "{\"document\": 15627, \"document_new\": 424, \"media_volume\": 4060, \"media_volume_new\": 20, \"headlines_window\": {\"ARG/2026\": {\"from\": \"2026-11-07\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 210114, \"truncated\": true}, \"BLZ/2026\": {\"from\": \"2026-01-13\", \"to\": \"2026-12-01\", \"kept\": 168, \"matched\": 168, \"truncated\": false}, \"BOL/2026\": {\"from\": \"2026-06-27\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 3498, \"truncated\": true}, \"BRA/2026\": {\"from\": \"2026-09-14\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 78353, \"truncated\": true}, \"CHL/2026\": {\"from\": \"2026-11-13\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 28071, \"truncated\": true}, \"COL/2026\": {\"from\": \"2026-01-12\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 82093, \"truncated\": true}, \"CRI/2026\": {\"from\": \"2026-01-01\", \"to\": \"2026-12-02\", \"kept\": 2000, \"matched\": 6116, \"truncated\": true}, \"ECU/2026\": {\"from\": \"2026-10-07\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 22213, \"truncated\": true}, \"GTM/2026\": {\"from\": \"2026-07-29\", \"to\": \"2026-12-02\", \"kept\": 2000, \"matched\": 6852, \"truncated\": true}, \"GUY/2026\": {\"from\": \"2026-06-01\", \"to\": \"2026-12-02\", \"kept\": 2000, \"matched\": 3915, \"truncated\": true}, \"HND/2026\": {\"from\": \"2026-07-14\", \"to\": \"2026-12-02\", \"kept\": 2000, \"matched\": 4033, \"truncated\": true}, \"MEX/2026\": {\"from\": \"2026-11-18\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 78490, \"truncated\": true}, \"NIC/2026\": {\"from\": \"2026-01-01\", \"to\": \"2026-12-02\", \"kept\": 840, \"matched\": 840, \"truncated\": false}, \"PAN/2026\": {\"from\": \"2026-07-08\", \"to\": \"2026-12-02\", \"kept\": 2000, \"matched\": 7032, \"truncated\": true}, \"PER/2026\": {\"from\": \"2026-11-12\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 26351, \"truncated\": true}, \"PRY/2026\": {\"from\": \"2026-10-07\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 10843, \"truncated\": true}, \"SLV/2026\": {\"from\": \"2026-01-01\", \"to\": \"2026-12-03\", \"kept\": 1947, \"matched\": 1947, \"truncated\": false}, \"SUR/2026\": {\"from\": \"2026-02-04\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 2143, \"truncated\": true}, \"URY/2026\": {\"from\": \"2026-09-08\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 6331, \"truncated\": true}, \"VEN/2026\": {\"from\": \"2026-10-01\", \"to\": \"2026-12-03\", \"kept\": 2000, \"matched\": 19741, \"truncated\": true}}}",
+   "error": null
+  },
+  {
+   "source_id": "per_congreso_spley",
+   "status": "ok",
+   "finished_at": "2026-11-03T17:00:33+00:00",
+   "rows": "{\"document\": 140}",
+   "error": null
+  },
+  {
+   "source_id": "per_elcomercio",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:45:19+00:00",
+   "rows": "{\"document\": 2, \"document_kept\": 2, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "per_idl_reporteros",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:45:29+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "per_ojopublico",
+   "status": "failed",
+   "finished_at": "2026-12-03T04:46:01+00:00",
+   "rows": "{}",
+   "error": "RuntimeError: per_ojopublico: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
+  },
+  {
+   "source_id": "usgs_mcs",
+   "status": "ok",
+   "finished_at": "2026-11-03T14:30:36+00:00",
+   "rows": "{\"production\": 155, \"price\": 200}",
+   "error": null
+  },
+  {
+   "source_id": "wb_wgi",
+   "status": "ok",
+   "finished_at": "2026-11-03T14:29:31+00:00",
+   "rows": "{\"governance\": 2700}",
+   "error": null
+  },
+  {
+   "source_id": "arg_cronista",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:15:34+00:00",
+   "rows": "{\"document\": 8, \"document_new\": 1, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "arg_pagina12",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:15:37+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "bra_senado_api",
+   "status": "ok",
+   "finished_at": "2026-11-03T16:39:55+00:00",
+   "rows": "{\"document\": 353, \"vote\": 15, \"vote_member\": 1215}",
+   "error": null
+  },
+  {
+   "source_id": "bu_codf",
+   "status": "skipped",
+   "finished_at": "2026-11-03T16:11:19+00:00",
+   "rows": "{}",
+   "error": "missing env: CODF_DOWNLOAD_URL"
+  },
+  {
+   "source_id": "cgtn_es",
+   "status": "failed",
+   "finished_at": "2026-12-03T04:16:18+00:00",
+   "rows": "{}",
+   "error": "RuntimeError: cgtn_es: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
+  },
+  {
+   "source_id": "chl_camara",
+   "status": "ok",
+   "finished_at": "2026-11-03T16:47:28+00:00",
+   "rows": "{\"document\": 199, \"vote\": 188, \"vote_member\": 19823}",
+   "error": null
+  },
+  {
+   "source_id": "col_anm_anna",
+   "status": "ok",
+   "finished_at": "2026-11-03T17:00:38+00:00",
+   "rows": "{\"concession\": 0}",
+   "error": null
+  },
+  {
+   "source_id": "col_eltiempo",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:44:34+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "dialogue_earth",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:44:45+00:00",
+   "rows": "{\"document\": 1, \"document_kept\": 1, \"media_volume\": 140, \"media_volume_new\": 20}",
+   "error": null
+  },
+  {
+   "source_id": "ecu_cadastre",
+   "status": "ok",
+   "finished_at": "2026-11-03T17:00:58+00:00",
+   "rows": "{\"concession\": 15458}",
+   "error": null
+  },
+  {
+   "source_id": "ecu_eluniverso",
+   "status": "ok",
+   "finished_at": "2026-12-03T04:44:46+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
+   "error": null
+  },
+  {
+   "source_id": "federal_register",
+   "status": "ok",
+   "finished_at": "2026-11-03T15:05:34+00:00",
+   "rows": "{\"policy_document\": 493}",
+   "error": null
+  },
+  {
+   "source_id": "idb_dpi",
+   "status": "ok",
+   "finished_at": "2026-11-03T15:06:27+00:00",
+   "rows": "{\"governance\": 2400}",
    "error": null
   },
   {
    "source_id": "peoples_daily_es",
    "status": "failed",
-   "finished_at": "2026-11-25T15:23:37+00:00",
+   "finished_at": "2026-12-03T04:45:19+00:00",
    "rows": "{}",
    "error": "RuntimeError: peoples_daily_es: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
   },
@@ -409,22 +513,22 @@
   {
    "source_id": "per_gestion",
    "status": "ok",
-   "finished_at": "2026-11-25T15:23:38+00:00",
-   "rows": "{\"document\": 10, \"document_new\": 3, \"media_volume\": 10, \"media_volume_new\": 1}",
+   "finished_at": "2026-12-03T04:45:21+00:00",
+   "rows": "{\"document\": 11, \"document_new\": 1, \"media_volume\": 11, \"media_volume_new\": 1}",
    "error": null
   },
   {
    "source_id": "per_larepublica",
    "status": "ok",
-   "finished_at": "2026-11-25T15:23:46+00:00",
-   "rows": "{\"document\": 5, \"document_kept\": 5, \"media_volume\": 10, \"media_volume_new\": 1}",
+   "finished_at": "2026-12-03T04:45:30+00:00",
+   "rows": "{\"document\": 5, \"document_kept\": 5, \"media_volume\": 11, \"media_volume_new\": 1}",
    "error": null
   },
   {
    "source_id": "pry_abc",
    "status": "ok",
-   "finished_at": "2026-11-25T15:24:17+00:00",
-   "rows": "{\"document\": 2, \"document_kept\": 2, \"media_volume\": 10, \"media_volume_new\": 1}",
+   "finished_at": "2026-12-03T04:46:02+00:00",
+   "rows": "{\"document\": 2, \"document_kept\": 2, \"media_volume\": 11, \"media_volume_new\": 1}",
    "error": null
   },
   {
@@ -435,136 +539,17 @@
    "error": null
   },
   {
-   "source_id": "arg_clarin",
+   "source_id": "resourcecontracts",
    "status": "ok",
-   "finished_at": "2026-11-25T14:54:26+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "arg_infobae",
-   "status": "ok",
-   "finished_at": "2026-11-25T14:54:27+00:00",
-   "rows": "{\"document\": 1, \"document_kept\": 1, \"media_volume\": 7, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "arg_lanacion",
-   "status": "ok",
-   "finished_at": "2026-11-25T14:54:28+00:00",
-   "rows": "{\"document\": 1, \"document_kept\": 1, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "arg_pagina12",
-   "status": "ok",
-   "finished_at": "2026-11-25T14:54:29+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "bra_camara_api",
-   "status": "ok",
-   "finished_at": "2026-11-03T16:31:14+00:00",
-   "rows": "{\"document\": 3441, \"vote\": 1270, \"vote_member\": 23305}",
-   "error": null
-  },
-  {
-   "source_id": "bra_oglobo",
-   "status": "ok",
-   "finished_at": "2026-11-25T14:54:35+00:00",
-   "rows": "{\"document\": 5, \"document_kept\": 5, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "bra_valor",
-   "status": "ok",
-   "finished_at": "2026-11-25T14:54:39+00:00",
-   "rows": "{\"document\": 6, \"document_new\": 1, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "bu_codf",
-   "status": "skipped",
-   "finished_at": "2026-11-03T16:11:19+00:00",
-   "rows": "{}",
-   "error": "missing env: CODF_DOWNLOAD_URL"
-  },
-  {
-   "source_id": "chl_biobio",
-   "status": "ok",
-   "finished_at": "2026-11-25T14:55:12+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "chl_camara",
-   "status": "ok",
-   "finished_at": "2026-11-03T16:47:28+00:00",
-   "rows": "{\"document\": 199, \"vote\": 188, \"vote_member\": 19823}",
-   "error": null
-  },
-  {
-   "source_id": "chl_cochilco",
-   "status": "ok",
-   "finished_at": "2026-11-03T17:01:23+00:00",
-   "rows": "{\"production\": 709}",
-   "error": null
-  },
-  {
-   "source_id": "chl_elmercurio",
-   "status": "failed",
-   "finished_at": "2026-11-25T15:22:20+00:00",
-   "rows": "{}",
-   "error": "RuntimeError: chl_elmercurio: no RSS/Atom feed found (tried 15 URLs); set api_url to the feed in the registry"
-  },
-  {
-   "source_id": "chl_senado",
-   "status": "ok",
-   "finished_at": "2026-11-03T16:56:37+00:00",
-   "rows": "{\"vote\": 0, \"vote_member\": 0}",
-   "error": null
-  },
-  {
-   "source_id": "col_elespectador",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:22:53+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "dfc_press",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:23:04+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 140, \"media_volume_new\": 20}",
-   "error": null
-  },
-  {
-   "source_id": "ecu_cadastre",
-   "status": "ok",
-   "finished_at": "2026-11-03T17:00:58+00:00",
-   "rows": "{\"concession\": 15458}",
-   "error": null
-  },
-  {
-   "source_id": "ecu_eluniverso",
-   "status": "ok",
-   "finished_at": "2026-11-25T15:23:06+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
-   "error": null
-  },
-  {
-   "source_id": "gdelt",
-   "status": "ok",
-   "finished_at": "2026-11-25T16:13:23+00:00",
-   "rows": "{\"document\": 40, \"document_new\": 0, \"media_volume\": 190, \"media_volume_new\": 0}",
+   "finished_at": "2026-11-03T15:06:00+00:00",
+   "rows": "{\"contract\": 632}",
    "error": null
   },
   {
    "source_id": "ury_elobservador",
    "status": "ok",
-   "finished_at": "2026-11-25T15:24:19+00:00",
-   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 10, \"media_volume_new\": 1}",
+   "finished_at": "2026-12-03T04:46:04+00:00",
+   "rows": "{\"document\": 0, \"document_new\": 0, \"media_volume\": 11, \"media_volume_new\": 1}",
    "error": null
   },
   {
@@ -575,10 +560,17 @@
    "error": null
   },
   {
-   "source_id": "usgs_mcs",
+   "source_id": "us_treasury_press",
+   "status": "failed",
+   "finished_at": "2026-12-03T04:46:37+00:00",
+   "rows": "{}",
+   "error": "RuntimeError: us_treasury_press: no RSS/Atom feed found (tried 16 URLs); set api_url to the feed in the registry"
+  },
+  {
+   "source_id": "vdem",
    "status": "ok",
-   "finished_at": "2026-11-03T14:30:36+00:00",
-   "rows": "{\"production\": 155, \"price\": 200}",
+   "finished_at": "2026-11-03T15:06:04+00:00",
+   "rows": "{\"governance\": 3458}",
    "error": null
   },
   {
@@ -586,6 +578,13 @@
    "status": "ok",
    "finished_at": "2026-11-03T14:29:35+00:00",
    "rows": "{\"governance\": 3780}",
+   "error": null
+  },
+  {
+   "source_id": "wb_wdi",
+   "status": "ok",
+   "finished_at": "2026-11-03T14:27:12+00:00",
+   "rows": "{\"governance\": 3120}",
    "error": null
   }
  ],
@@ -598,11 +597,11 @@
   "investment_position": 938,
   "contract": 632,
   "policy_document": 1352,
-  "document": 20730,
+  "document": 21159,
   "vote": 1475,
   "vote_member": 44857,
   "concession": 15458,
-  "media_volume": 4996,
+  "media_volume": 5100,
   "statement": 417,
   "doc_translation": 16933,
   "doc_classification": 21325,
@@ -652,7 +651,7 @@
   "macro_f1_held_out": null,
   "beats_baseline": null,
   "n_coded": 0,
-  "n_total": 20686,
+  "n_total": 21111,
   "n_classified": 21325,
   "label": "zero-shot baseline, not yet validated"
  },
@@ -660,9 +659,9 @@
   "status": "computed",
   "method_version": "2026.10.2",
   "weights_version": "2026.10.eq",
-  "run_id": "quant-20261126T152438Z",
-  "inputs_release": "data-v2026.11.25.8",
-  "created_at": "2026-11-26T15:28:02+00:00",
+  "run_id": "quant-20261203T060242Z",
+  "inputs_release": "data-v2026.11.26.16",
+  "created_at": "2026-12-03T06:06:40+00:00",
   "draws": 500,
   "rank_stability": 0.793,
   "text_model_label": "zero-shot baseline, not yet validated",
@@ -1413,7 +1412,7 @@
    "parliament_from": 2008,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 898,
+   "media_articles": 944,
    "media_from": 2010,
    "media_sources": [
     "arg_clarin",
@@ -1514,7 +1513,7 @@
    "parliament_from": null,
    "parliament_note": "The Asamblea Legislativa Plurinacional publishes no API, no roll-call data and no transcripts; the Gaceta's full text is paywalled.",
    "media_available": true,
-   "media_articles": 1260,
+   "media_articles": 1261,
    "media_from": 2012,
    "media_sources": [
     "bol_opinion",
@@ -1611,7 +1610,7 @@
    "parliament_from": 1996,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 1674,
+   "media_articles": 1772,
    "media_from": 2010,
    "media_sources": [
     "bra_estadao",
@@ -1711,7 +1710,7 @@
    "parliament_from": 2000,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 2617,
+   "media_articles": 2678,
    "media_from": 2010,
    "media_sources": [
     "chl_biobio",
@@ -1809,7 +1808,7 @@
    "parliament_from": 2010,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 676,
+   "media_articles": 724,
    "media_from": 2013,
    "media_sources": [
     "col_elespectador",
@@ -1907,7 +1906,7 @@
    "parliament_from": null,
    "parliament_note": "The Asamblea adapter ran and returned no records: the bills database is HTML only and the plenary-votes page is a script-rendered application whose data service is not exposed.",
    "media_available": true,
-   "media_articles": 245,
+   "media_articles": 250,
    "media_from": 2013,
    "media_sources": [
     "dfc_press",
@@ -2005,7 +2004,7 @@
    "parliament_from": null,
    "parliament_note": "The Parliament of Guyana publishes Hansard as PDF only, with no structured bill or vote records.",
    "media_available": true,
-   "media_articles": 2957,
+   "media_articles": 2970,
    "media_from": 2012,
    "media_sources": [
     "dfc_press",
@@ -2090,7 +2089,7 @@
    "parliament_from": 2005,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 258,
+   "media_articles": 270,
    "media_from": 2013,
    "media_sources": [
     "dfc_press",
@@ -2187,7 +2186,7 @@
    "parliament_from": 2021,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 799,
+   "media_articles": 820,
    "media_from": 2011,
    "media_sources": [
     "dfc_press",
@@ -2284,7 +2283,7 @@
    "parliament_from": null,
    "parliament_note": "De Nationale Assemblée publishes bills as Dutch PDFs; debates and roll-calls are not online.",
    "media_available": true,
-   "media_articles": 914,
+   "media_articles": 916,
    "media_from": 2017,
    "media_sources": [
     "dfc_press",
@@ -2380,7 +2379,7 @@
    "parliament_from": 2021,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 308,
+   "media_articles": 309,
    "media_from": 2012,
    "media_sources": [
     "dfc_press",
@@ -2465,7 +2464,7 @@
    "parliament_from": null,
    "parliament_note": "Two assemblies claim legitimacy; neither publishes structured bill or vote records.",
    "media_available": true,
-   "media_articles": 391,
+   "media_articles": 399,
    "media_from": 2013,
    "media_sources": [
     "dfc_press",
@@ -2561,7 +2560,7 @@
    "parliament_from": null,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 427,
+   "media_articles": 449,
    "media_from": 2010,
    "media_sources": [
     "dfc_press",
@@ -2714,7 +2713,7 @@
    "parliament_from": null,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 282,
+   "media_articles": 285,
    "media_from": 2016,
    "media_sources": [
     "dfc_press",
@@ -2806,7 +2805,7 @@
    "parliament_from": null,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 159,
+   "media_articles": 160,
    "media_from": 2013,
    "media_sources": [
     "dfc_press",
@@ -2987,7 +2986,7 @@
    "parliament_from": null,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 135,
+   "media_articles": 139,
    "media_from": 2013,
    "media_sources": [
     "dfc_press",
@@ -3082,7 +3081,7 @@
    "parliament_from": null,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 385,
+   "media_articles": 400,
    "media_from": 2013,
    "media_sources": [
     "dfc_press",
@@ -3177,7 +3176,7 @@
    "parliament_from": null,
    "parliament_note": null,
    "media_available": true,
-   "media_articles": 610,
+   "media_articles": 674,
    "media_from": 2013,
    "media_sources": [
     "dfc_press",

@@ -5,14 +5,14 @@
    "url": "http://spanish.xinhuanet.com/",
    "params": {},
    "status": 200,
-   "bytes": 25829,
-   "sha256": "e3111c190cda4e499f5a31c0c0d0c4c02b356a5b9a853fe816fe41f644f6689e",
-   "retrieved_at": "2026-11-25T15:27:37+00:00",
+   "bytes": 25698,
+   "sha256": "809abb13f93c25a07baf6ac7c10bb9a1139c0ee510fd2df8d248c04ac55d5670",
+   "retrieved_at": "2026-12-03T04:46:51+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/xinhua_es/2026-11-25",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/xinhua_es/2026-12-03",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "index_pages": [
   {
