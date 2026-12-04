@@ -6,12 +6,12 @@
    "params": {},
    "status": 200,
    "bytes": 29684,
-   "sha256": "09dbc8a93d827d74794f6f5c49d1882501b234eeba9899a00dcde3ba8efb79d3",
-   "retrieved_at": "2026-11-03T15:04:58+00:00",
+   "sha256": "9b6238e37d33d17c5af92c39ac049d5b43cb1d74f1d5f59e4efeb41d58534be8",
+   "retrieved_at": "2026-12-04T07:18:20+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/aiddata_gcdf/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/aiddata_gcdf/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py"
 }

@@ -7,18 +7,7 @@
    "status": 200,
    "bytes": 1010,
    "sha256": "1cdc05b6749b00d324000b4a321d4686a5131dc4759c4f3865b5b862996b5425",
-   "retrieved_at": "2026-11-03T16:59:50+00:00",
-   "note": null,
-   "trimmed": true
-  },
-  "api_0.invalid.txt": {
-   "url": "https://apiapp.asambleanacional.gob.ec/",
-   "params": {},
-   "status": 200,
-   "bytes": 37978,
-   "final_url": "https://apiapp.asambleanacional.gob.ec/es",
-   "sha256": "42f963ca4548c31373c1b2f25301cbbaedf697cf52685ee7b633ba2c3239d5d5",
-   "retrieved_at": "2026-11-03T16:59:56+00:00",
+   "retrieved_at": "2026-12-04T09:43:45+00:00",
    "note": null,
    "trimmed": true
   },
@@ -28,7 +17,7 @@
    "status": 200,
    "bytes": 1010,
    "sha256": "1cdc05b6749b00d324000b4a321d4686a5131dc4759c4f3865b5b862996b5425",
-   "retrieved_at": "2026-11-03T16:59:56+00:00",
+   "retrieved_at": "2026-12-04T09:43:51+00:00",
    "note": null,
    "trimmed": true
   },
@@ -36,14 +25,14 @@
    "url": "https://api.ipify.org/?format=json",
    "params": {},
    "status": 200,
-   "bytes": 21,
-   "sha256": "e9248b794f8902523e7b4ae6f93ee546e6e802bbf2e264531e60899ce2800994",
-   "retrieved_at": "2026-11-03T16:59:57+00:00",
+   "bytes": 22,
+   "sha256": "85c96ab4338183105fd97d87ecd0597b1121f9b42d86dc48ba4e5c9831c0a42c",
+   "retrieved_at": "2026-12-04T09:43:52+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ecu_asamblea/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ecu_asamblea/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "page_head": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Datos parlamentarios</title> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\"> <link href=\"https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap\" rel=\"stylesheet\"> <link href=\"https://fonts.googleapis.com/icon?family=Material+Icons\" rel=\"stylesheet\"> <link rel=\"stylesheet\" href=\"styles.ec6a43a7e0ecb38c6998.css\"></head> <body> <app-root></app-root> <script src=\"polyfills-es5.7aaacbf76784c780632a.js\" nomodule defer></script><script src=\"polyfills-es2015.0fe6949bc5ff4b784062.js\" type=\"module\"></script><script src=\"runtime-es2015.85f895af57b038f1e5b4.js\" type=\"module\"></script><script src=\"main-es2015.1f885dee256fd2eca9c0.js\" type=\"module\"></script><script src=\"runtime-es5.85f895af57b038f1e5b4.js\" nomodule defer></script><script src=\"main-es5.1f885dee256fd2eca9c0.js\" nomodule defer></script></body> </html> ",
  "tables_found": 0,
@@ -65,8 +54,8 @@
  "api_probe": [
   {
    "url": "https://apiapp.asambleanacional.gob.ec/",
-   "status": 200,
-   "head": "<!DOCTYPE html>\r\n<!--[ifa IE 8]>\t<html class=\"no-js lt-ie9\" lang=\"es\"> <![endif]-->\r\n<!--[if lte IE 6]>\r\n<link rel=\"stylesheet\" href=\"css/ie.css\" type=\"text/css\" media=\"screen, projection\" />\r\n<div class=\"destacado\">\r\n  <div class=\"container\">\r\n    <div class=\"box\">\r\n      <h2>\u00a1Vaya! Ya no se admit"
+   "status": 403,
+   "head": ""
   },
   {
    "url": "https://datos.asambleanacional.gob.ec/votaciones",
@@ -76,7 +65,7 @@
   {
    "url": "https://api.ipify.org/?format=json",
    "status": 200,
-   "head": "{\"ip\":\"20.168.139.3\"}"
+   "head": "{\"ip\":\"4.154.238.168\"}"
   }
  ]
 }

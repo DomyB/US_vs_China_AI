@@ -10,8 +10,8 @@
    },
    "status": 200,
    "bytes": 107480,
-   "sha256": "f26966c4e0bf703beac507ccc2f5cd9bbb050f4e64a67302b8c6d6ebf6cccdda",
-   "retrieved_at": "2026-11-03T14:27:07+00:00",
+   "sha256": "425f5ed2294d4f3627c9ebd8a4ff084d5822061ac18056899ff445b788ea09bd",
+   "retrieved_at": "2026-12-04T06:43:25+00:00",
    "note": null,
    "trimmed": true
   },
@@ -24,8 +24,8 @@
    },
    "status": 200,
    "bytes": 115090,
-   "sha256": "946fa3dd54ea8610c971b356508ac7d8fb79f610b9f084ba7180bde9ef37052b",
-   "retrieved_at": "2026-11-03T14:27:08+00:00",
+   "sha256": "fd208788ab197efda7b97d5abc2e9b9c28c5b76b263c91035c9df66090e5cbc1",
+   "retrieved_at": "2026-12-04T06:43:26+00:00",
    "note": null,
    "trimmed": true
   },
@@ -38,8 +38,8 @@
    },
    "status": 200,
    "bytes": 129060,
-   "sha256": "23420f2864cf186a321d5c1f1fd7e7fe9541c85a7a7c0eacd5c7358a300c5a11",
-   "retrieved_at": "2026-11-03T14:27:09+00:00",
+   "sha256": "b290fc79a851a85d52ba03c30e5a7cd5e318173efa756cea519fa993c032877f",
+   "retrieved_at": "2026-12-04T06:43:27+00:00",
    "note": null,
    "trimmed": true
   },
@@ -52,8 +52,8 @@
    },
    "status": 200,
    "bytes": 126676,
-   "sha256": "6505ba10193b3eedb2fa96c34f364726a92cacc35fe07da43ed7874e7c100754",
-   "retrieved_at": "2026-11-03T14:27:10+00:00",
+   "sha256": "13c08b94c8c10fa18c4bb52e8019701d8a27540726d2c137455d8a4ba1d33dba",
+   "retrieved_at": "2026-12-04T06:43:28+00:00",
    "note": null,
    "trimmed": true
   },
@@ -66,8 +66,8 @@
    },
    "status": 200,
    "bytes": 120561,
-   "sha256": "da04edaa07fd00310fcaea2ffc465f8beb667c9a95a6a96c9fd743241ac4ee31",
-   "retrieved_at": "2026-11-03T14:27:11+00:00",
+   "sha256": "0b9e4b576797f9997c9e138b95eee26153cb22fcd2b5088d7660d2e81cdeac07",
+   "retrieved_at": "2026-12-04T06:43:29+00:00",
    "note": null,
    "trimmed": true
   },
@@ -80,12 +80,12 @@
    },
    "status": 200,
    "bytes": 111390,
-   "sha256": "c51dbc49fd1b4e0e2008b9915184c9b50d51d5a5a5d38462a4041be41e87e540",
-   "retrieved_at": "2026-11-03T14:27:12+00:00",
+   "sha256": "6d2e6b523c0b5f25599db8b8b7a9af6139911a37f8a68e56408b6ef00b65989b",
+   "retrieved_at": "2026-12-04T06:43:30+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/wb_wdi/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/wb_wdi/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py"
 }

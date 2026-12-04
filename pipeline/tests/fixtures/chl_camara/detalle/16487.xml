@@ -113,9 +113,9 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>209</ns0:Id>
-        <ns0:Nombre>Pablo</ns0:Nombre>
-        <ns0:ApellidoPaterno>Prieto</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Lorca</ns0:ApellidoMaterno>
+        <ns0:Nombre>PABLO</ns0:Nombre>
+        <ns0:ApellidoPaterno>PRIETO</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>LORCA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -131,9 +131,9 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>239</ns0:Id>
-        <ns0:Nombre>Edmundo</ns0:Nombre>
-        <ns0:ApellidoPaterno>Villouta</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Concha</ns0:ApellidoMaterno>
+        <ns0:Nombre>EDMUNDO</ns0:Nombre>
+        <ns0:ApellidoPaterno>VILLOUTA</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>CONCHA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -158,9 +158,9 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>810</ns0:Id>
-        <ns0:Nombre>Gabriel</ns0:Nombre>
-        <ns0:ApellidoPaterno>Ascencio</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Mansilla</ns0:ApellidoMaterno>
+        <ns0:Nombre>GABRIEL</ns0:Nombre>
+        <ns0:ApellidoPaterno>ASCENCIO</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>MANSILLA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -257,9 +257,9 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>843</ns0:Id>
-        <ns0:Nombre>René Manuel</ns0:Nombre>
-        <ns0:ApellidoPaterno>García</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>García</ns0:ApellidoMaterno>
+        <ns0:Nombre>RENÉ MANUEL</ns0:Nombre>
+        <ns0:ApellidoPaterno>GARCÍA</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>GARCÍA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -284,9 +284,9 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>850</ns0:Id>
-        <ns0:Nombre>Javier</ns0:Nombre>
-        <ns0:ApellidoPaterno>Hernández</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Hernández</ns0:ApellidoMaterno>
+        <ns0:Nombre>JAVIER</ns0:Nombre>
+        <ns0:ApellidoPaterno>HERNÁNDEZ</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>HERNÁNDEZ</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -302,9 +302,9 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>855</ns0:Id>
-        <ns0:Nombre>Carlos Abel</ns0:Nombre>
-        <ns0:ApellidoPaterno>Jarpa</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Wevar</ns0:ApellidoMaterno>
+        <ns0:Nombre>CARLOS ABEL</ns0:Nombre>
+        <ns0:ApellidoPaterno>JARPA</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>WEVAR</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -338,9 +338,9 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>866</ns0:Id>
-        <ns0:Nombre>Fernando</ns0:Nombre>
-        <ns0:ApellidoPaterno>Meza</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Moncada</ns0:ApellidoMaterno>
+        <ns0:Nombre>FERNANDO</ns0:Nombre>
+        <ns0:ApellidoPaterno>MEZA</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>MONCADA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -374,18 +374,18 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>879</ns0:Id>
-        <ns0:Nombre>José Miguel</ns0:Nombre>
-        <ns0:ApellidoPaterno>Ortiz</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Novoa</ns0:ApellidoMaterno>
+        <ns0:Nombre>JOSÉ MIGUEL</ns0:Nombre>
+        <ns0:ApellidoPaterno>ORTIZ</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>NOVOA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>885</ns0:Id>
-        <ns0:Nombre>José</ns0:Nombre>
-        <ns0:ApellidoPaterno>Pérez</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Arriagada</ns0:ApellidoMaterno>
+        <ns0:Nombre>JOSÉ</ns0:Nombre>
+        <ns0:ApellidoPaterno>PÉREZ</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>ARRIAGADA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -401,18 +401,18 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>897</ns0:Id>
-        <ns0:Nombre>Alejandra</ns0:Nombre>
-        <ns0:ApellidoPaterno>Sepúlveda</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Orbenes</ns0:ApellidoMaterno>
+        <ns0:Nombre>ALEJANDRA</ns0:Nombre>
+        <ns0:ApellidoPaterno>SEPÚLVEDA</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>ORBENES</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>908</ns0:Id>
-        <ns0:Nombre>Ignacio</ns0:Nombre>
-        <ns0:ApellidoPaterno>Urrutia</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Bonilla</ns0:ApellidoMaterno>
+        <ns0:Nombre>IGNACIO</ns0:Nombre>
+        <ns0:ApellidoPaterno>URRUTIA</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>BONILLA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>
@@ -428,9 +428,9 @@
     <ns0:Voto>
       <ns0:Diputado>
         <ns0:Id>917</ns0:Id>
-        <ns0:Nombre>Gastón</ns0:Nombre>
-        <ns0:ApellidoPaterno>Von Mühlenbrock</ns0:ApellidoPaterno>
-        <ns0:ApellidoMaterno>Zamora</ns0:ApellidoMaterno>
+        <ns0:Nombre>GASTÓN</ns0:Nombre>
+        <ns0:ApellidoPaterno>VON MÜHLENBROCK</ns0:ApellidoPaterno>
+        <ns0:ApellidoMaterno>ZAMORA</ns0:ApellidoMaterno>
       </ns0:Diputado>
       <ns0:OpcionVoto Valor="1">Afirmativo</ns0:OpcionVoto>
     </ns0:Voto>

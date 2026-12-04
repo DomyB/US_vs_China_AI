@@ -9,8 +9,8 @@
    },
    "status": 200,
    "bytes": 3452,
-   "sha256": "1b25f6470254d6901e1f14873ff86cea1403f216c30d077324705a41602a62e1",
-   "retrieved_at": "2026-11-03T16:31:16+00:00",
+   "sha256": "9572944b38cc0fff6046fa313cd8fd85743e4760974fed9dbe32e91b00311566",
+   "retrieved_at": "2026-12-04T08:55:43+00:00",
    "note": null,
    "trimmed": true
   },
@@ -22,8 +22,8 @@
    },
    "status": 200,
    "bytes": 22311,
-   "sha256": "2e6f96ba8cab8aea0fb82ed0dcec235f4104cfc9acde99aed281dd786b225f58",
-   "retrieved_at": "2026-11-03T16:31:22+00:00",
+   "sha256": "e45587f3d11ecb2c8a20de9e1479f6a7091695c118ada0a885506f3d271c51da",
+   "retrieved_at": "2026-12-04T08:55:49+00:00",
    "note": null,
    "trimmed": true
   },
@@ -35,8 +35,8 @@
    },
    "status": 200,
    "bytes": 2151,
-   "sha256": "8068d986bc32ec61bb360600f787a6b102b32037b9f79fc679313444afdac5e7",
-   "retrieved_at": "2026-11-03T16:31:23+00:00",
+   "sha256": "cc916ec084f9cd6d2c4ce2fc1fab8cfa2cdaa60f98acb61bbdbe2eb6320277ff",
+   "retrieved_at": "2026-12-04T08:55:50+00:00",
    "note": null,
    "trimmed": true
   },
@@ -48,8 +48,8 @@
    },
    "status": 200,
    "bytes": 1243,
-   "sha256": "86ec10b2213dcd0b00ae963f43b2b598fde8851c93e87f16a7b1299dba36881a",
-   "retrieved_at": "2026-11-03T16:31:24+00:00",
+   "sha256": "c29f0193ca28f367e6874be2bf70c67ad5606896b25620ebfb60203ce1f7ed97",
+   "retrieved_at": "2026-12-04T08:55:51+00:00",
    "note": null,
    "trimmed": true
   },
@@ -61,8 +61,8 @@
    },
    "status": 200,
    "bytes": 996,
-   "sha256": "63476b24da8e809204dc6f830576cac1ec73a7722b352900a8ac48cec0ec4758",
-   "retrieved_at": "2026-11-03T16:31:31+00:00",
+   "sha256": "4170bd8268b456933f1cb43f372761fe3a7a6a56bd3886fb0237506aacad62a9",
+   "retrieved_at": "2026-12-04T08:55:56+00:00",
    "note": null,
    "trimmed": true
   },
@@ -74,8 +74,8 @@
    },
    "status": 200,
    "bytes": 37951,
-   "sha256": "4aacbaeb9b7e95fe0114a84f12d2ec9edf5912eba2b0b8b9ad32d8b9212d0c54",
-   "retrieved_at": "2026-11-03T16:31:32+00:00",
+   "sha256": "3645f944c542005470c6b6e41d03e2162bd17b7862fa9b569ad5f0d6db51ec46",
+   "retrieved_at": "2026-12-04T08:55:57+00:00",
    "note": null,
    "trimmed": true
   },
@@ -87,8 +87,8 @@
    },
    "status": 200,
    "bytes": 1019,
-   "sha256": "26a30f8dcb77d47cff328df1f3cc80309edfa5305a760009da53cb50d69115c5",
-   "retrieved_at": "2026-11-03T16:31:32+00:00",
+   "sha256": "fb150c0ad5e3a39cf4c4d999b1e4bd0737ec8a6c543c48b837cfdf3a70ca9b9b",
+   "retrieved_at": "2026-12-04T08:55:58+00:00",
    "note": null,
    "trimmed": true
   },
@@ -100,8 +100,8 @@
    },
    "status": 200,
    "bytes": 2032,
-   "sha256": "205c2bea21b314b10509802eb7617a65af4571853b2a36dcf937e2111899e548",
-   "retrieved_at": "2026-11-03T16:31:33+00:00",
+   "sha256": "8a8e98b6f73eb2a12d055663e0f259ef71cdeed5d9feba8def2505ec7b4d8fb1",
+   "retrieved_at": "2026-12-04T08:55:59+00:00",
    "note": null,
    "trimmed": true
   },
@@ -113,8 +113,8 @@
    },
    "status": 200,
    "bytes": 1179,
-   "sha256": "29503e23e65cba3eb97b7704da2bb6beb74c439a5616d43a17cf4a5e2f75a7e4",
-   "retrieved_at": "2026-11-03T16:31:38+00:00",
+   "sha256": "47676e4a87210d5df37bd58c9492e7f893ec45014bf63040d5192f066fe10e0f",
+   "retrieved_at": "2026-12-04T08:56:04+00:00",
    "note": null,
    "trimmed": true
   },
@@ -126,8 +126,8 @@
    },
    "status": 200,
    "bytes": 53358,
-   "sha256": "62a2fe3e4afe61de93656ea405684c8f7ca2485bb66e838d6e99c3ec26d5f964",
-   "retrieved_at": "2026-11-03T16:31:40+00:00",
+   "sha256": "1144fb26e06d5844d0d4efd37e37aac996a52be4929f7683af8e8ee7bda160aa",
+   "retrieved_at": "2026-12-04T08:56:05+00:00",
    "note": null,
    "trimmed": true
   },
@@ -139,8 +139,8 @@
    },
    "status": 200,
    "bytes": 2441,
-   "sha256": "a87d8109528d08a4507f8bea062665181fe7d43d548468c1f21675b17cc6e65a",
-   "retrieved_at": "2026-11-03T16:31:40+00:00",
+   "sha256": "d95c70b4de5032ac23f563f29a1bced51ecdb07333509501ca082b25e19fe810",
+   "retrieved_at": "2026-12-04T08:56:06+00:00",
    "note": null,
    "trimmed": true
   },
@@ -152,8 +152,18 @@
    },
    "status": 200,
    "bytes": 5624,
-   "sha256": "ca1599f02fdeb1d9521f8bbdcf9310aa72385ae033754fe2dec0259c61c12d7f",
-   "retrieved_at": "2026-11-03T16:31:41+00:00",
+   "sha256": "374513bcef4fe227fa907a8dc5c3558ac17b073e47e0e84d6597eac67aaeb725",
+   "retrieved_at": "2026-12-04T08:56:07+00:00",
+   "note": null,
+   "trimmed": true
+  },
+  "votacoes/176276.json": {
+   "url": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/176276",
+   "params": {},
+   "status": 200,
+   "bytes": 935,
+   "sha256": "ffd49fed23ec265347ab507c9693afe163909417953da06fd36a7b4ae159fe25",
+   "retrieved_at": "2026-12-04T08:59:18+00:00",
    "note": null,
    "trimmed": true
   },
@@ -162,8 +172,8 @@
    "params": {},
    "status": 200,
    "bytes": 935,
-   "sha256": "9536108d591003c9b86da7c66b1bb0b764e9a4f51629382bba64ed19a74999d0",
-   "retrieved_at": "2026-11-03T16:34:53+00:00",
+   "sha256": "ea2a09735d0c4d67b15f90428c03c4260391021f7cd3076be5711997092d7312",
+   "retrieved_at": "2026-12-04T08:59:19+00:00",
    "note": null,
    "trimmed": true
   },
@@ -172,8 +182,8 @@
    "params": {},
    "status": 200,
    "bytes": 935,
-   "sha256": "6f95a3072de5a34e7e2d27ead32c723cf6625b583b14a82d904fcbb372a3dc4e",
-   "retrieved_at": "2026-11-03T16:34:54+00:00",
+   "sha256": "c47c2bdd9eb0ee8027dbef323955c166ae7264ffa20f176810facddcbc0f74ca",
+   "retrieved_at": "2026-12-04T08:59:20+00:00",
    "note": null,
    "trimmed": true
   },
@@ -182,8 +192,8 @@
    "params": {},
    "status": 200,
    "bytes": 102352,
-   "sha256": "d7b33a34c251b24ac0617aca1a0a411aca64cab824d484d8a6283ffff380ab43",
-   "retrieved_at": "2026-11-03T16:34:55+00:00",
+   "sha256": "47b79130cf207d6acaaae4bb446ee00fed262a23d318223cf421dce123be07af",
+   "retrieved_at": "2026-12-04T08:59:21+00:00",
    "note": null,
    "trimmed": true
   },
@@ -192,8 +202,8 @@
    "params": {},
    "status": 200,
    "bytes": 892,
-   "sha256": "e050ef753d6b3013dd4d935cd0269506c1dbc3757220bd0edcd2243d786043e1",
-   "retrieved_at": "2026-11-03T16:34:56+00:00",
+   "sha256": "33e5fdc71858b9b3caa30018ab0206a6d89b29962154d3e6cad6e7edcf370aca",
+   "retrieved_at": "2026-12-04T08:59:22+00:00",
    "note": null,
    "trimmed": true
   },
@@ -202,8 +212,8 @@
    "params": {},
    "status": 200,
    "bytes": 934,
-   "sha256": "1d7cbbf4f87f2bafab87713d519722d112e34cf2c287cafaf6ad96a70455237e",
-   "retrieved_at": "2026-11-03T16:34:57+00:00",
+   "sha256": "0764708c7ebafa04cb08fc4faf336093b583dc694ffaec88872ac3784c8b093a",
+   "retrieved_at": "2026-12-04T08:59:23+00:00",
    "note": null,
    "trimmed": true
   },
@@ -212,8 +222,8 @@
    "params": {},
    "status": 200,
    "bytes": 934,
-   "sha256": "252955641f1eb31092ed4646717a7b968f59fc680e27b8a4ef0873b1c6dddecf",
-   "retrieved_at": "2026-11-03T16:34:58+00:00",
+   "sha256": "119275e24fcf94cf0f04b3f6844c0275f8d3878919beedb7076698f86129281c",
+   "retrieved_at": "2026-12-04T08:59:24+00:00",
    "note": null,
    "trimmed": true
   },
@@ -222,8 +232,8 @@
    "params": {},
    "status": 200,
    "bytes": 934,
-   "sha256": "2b0e7096909089ec8abc150c91aeb6e672e131891696d33191ff4bb9db28f617",
-   "retrieved_at": "2026-11-03T16:34:59+00:00",
+   "sha256": "f08b2e68e193ff603d9921b9351c95c13f184bed93c03573364b4c069c2ea081",
+   "retrieved_at": "2026-12-04T08:59:25+00:00",
    "note": null,
    "trimmed": true
   },
@@ -232,8 +242,8 @@
    "params": {},
    "status": 200,
    "bytes": 931,
-   "sha256": "278836d70323e261d49154db58eb59c8cb698f6964e958f823e663ccf37287fd",
-   "retrieved_at": "2026-11-03T16:35:00+00:00",
+   "sha256": "abda30c005d09a586d337c6d924569afa895cbd5a2595dda9a5c2d6aea642514",
+   "retrieved_at": "2026-12-04T08:59:26+00:00",
    "note": null,
    "trimmed": true
   },
@@ -242,8 +252,8 @@
    "params": {},
    "status": 200,
    "bytes": 922,
-   "sha256": "f75751a665dd74737d54448ef8f04ecf0df8b017e2a7de6fed279bbf3906916a",
-   "retrieved_at": "2026-11-03T16:35:01+00:00",
+   "sha256": "863f7472e3793f61a584341783cb483976856f10a195b6ca5a7584b1030d99a4",
+   "retrieved_at": "2026-12-04T08:59:27+00:00",
    "note": null,
    "trimmed": true
   },
@@ -252,8 +262,8 @@
    "params": {},
    "status": 200,
    "bytes": 935,
-   "sha256": "277efdc6c3ec84c8ad0b4248ec7317df8e92917fb18068988225eb2333eedd36",
-   "retrieved_at": "2026-11-03T16:35:02+00:00",
+   "sha256": "d211e1ee1b47d3abcf50f5f11cc4dcd17dc87d2552e44277f4bac6116d953a19",
+   "retrieved_at": "2026-12-04T08:59:28+00:00",
    "note": null,
    "trimmed": true
   },
@@ -261,24 +271,14 @@
    "url": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/173726",
    "params": {},
    "status": 200,
-   "bytes": 931,
-   "sha256": "9685a4964930d8c45e46f98f218bc23749a36bd3ed5f2f795282f8b8d712609f",
-   "retrieved_at": "2026-11-03T16:35:03+00:00",
-   "note": null,
-   "trimmed": true
-  },
-  "votacoes/173639.json": {
-   "url": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/173639",
-   "params": {},
-   "status": 200,
-   "bytes": 935,
-   "sha256": "6cfba881170163a85a13033766a3c2e8319ecbf003dff033a62ddcd385fd154e",
-   "retrieved_at": "2026-11-03T16:35:04+00:00",
+   "bytes": 934,
+   "sha256": "e9b2336a557088b6cf7098dc8b56031feef86ac62f179eae0f55e40ab7a008ee",
+   "retrieved_at": "2026-12-04T08:59:29+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_senado_api/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_senado_api/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {
@@ -638,7 +638,7 @@
  "endpoints_tried": [
   "https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave"
  ],
- "kept_matters": 353,
+ "kept_matters": 354,
  "vote_calls_capped": true,
  "omitted": [
   "materias/2003_cobre.json",
@@ -757,6 +757,7 @@
   "materias/2026_cobre.json",
   "materias/2026_China.json",
   "materias/2026_Estados Unidos.json",
+  "votacoes/173639.json",
   "votacoes/173607.json",
   "votacoes/173516.json",
   "votacoes/173123.json",
@@ -1043,7 +1044,6 @@
   "votacoes/89717.json",
   "votacoes/89662.json",
   "votacoes/88290.json",
-  "votacoes/87968.json",
-  "votacoes/86998.json"
+  "votacoes/87968.json"
  ]
 }

@@ -9,14 +9,14 @@
     "limit": 50
    },
    "status": 200,
-   "bytes": 77123,
-   "sha256": "775afef0ce6cbb0df3a5b1f60e349505a23ffb0b888cba6f18040b5d7e49067c",
-   "retrieved_at": "2026-11-03T17:00:34+00:00",
+   "bytes": 97992,
+   "sha256": "d8547a22f22b57bcba70b968bf24512c188def4454acc1d57058b6c237d152bd",
+   "retrieved_at": "2026-12-04T09:44:30+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/col_anm_anna/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/col_anm_anna/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {

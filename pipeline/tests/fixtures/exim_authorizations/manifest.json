@@ -5,9 +5,9 @@
    "url": "https://catalog.data.gov/dataset/authorizations-from-10-01-2006-thru-06-30-2025",
    "params": {},
    "status": 200,
-   "bytes": 122095,
-   "sha256": "32d17649568f1b97fb71d53505d8b60cb6b6000c0ec0a3d79beccf6ade05e1ad",
-   "retrieved_at": "2026-11-03T15:05:26+00:00",
+   "bytes": 137206,
+   "sha256": "398ff1ec1993f200c5fea09da6ab92a94902d91b48a92758394cb27790628b41",
+   "retrieved_at": "2026-12-04T07:18:44+00:00",
    "note": null,
    "trimmed": true
   },
@@ -17,12 +17,12 @@
    "status": 200,
    "bytes": 19406477,
    "sha256": "27941e3a60181f973cea53c1c371073376405ff35cb650fd32d807349f30e20a",
-   "retrieved_at": "2026-11-03T15:05:28+00:00",
+   "retrieved_at": "2026-12-04T07:18:45+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/exim_authorizations/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/exim_authorizations/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {

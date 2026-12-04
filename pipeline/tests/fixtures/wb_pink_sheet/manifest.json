@@ -5,9 +5,9 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets",
    "params": {},
    "status": 200,
-   "bytes": 55968,
-   "sha256": "ae79d88484ac29aa327a97f3da729431d4e3c2c534213a67989dd62b8950c22d",
-   "retrieved_at": "2026-11-03T14:30:36+00:00",
+   "bytes": 56195,
+   "sha256": "cd0373073f61960475371c13d44b8c77ec8a8dd12fbb58873a5c66a606cca45f",
+   "retrieved_at": "2026-12-04T06:47:02+00:00",
    "note": null,
    "trimmed": true
   },
@@ -15,13 +15,13 @@
    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
    "params": {},
    "status": 200,
-   "bytes": 586099,
-   "sha256": "ea1c350827878ea3bbe30e3cda16a13fd3bd5b409b8458940dc94a36b5a33154",
-   "retrieved_at": "2026-11-03T14:30:37+00:00",
+   "bytes": 588632,
+   "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+   "retrieved_at": "2026-12-04T06:47:03+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/wb_pink_sheet/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/wb_pink_sheet/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py"
 }

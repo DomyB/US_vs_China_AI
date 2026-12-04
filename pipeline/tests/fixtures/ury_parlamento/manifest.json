@@ -8,9 +8,9 @@
     "limit": 1000
    },
    "status": 200,
-   "bytes": 20574,
-   "sha256": "855606b6f9a74c9142262688d84dd47a7285f6b1be35c416469e82643e5043d1",
-   "retrieved_at": "2026-11-03T16:57:37+00:00",
+   "bytes": 20612,
+   "sha256": "358f8af92851bb7e659f4d44e127fd69a26693e3cd5ba2264a902add4320afc2",
+   "retrieved_at": "2026-12-04T09:12:01+00:00",
    "note": null,
    "trimmed": true
   },
@@ -23,7 +23,7 @@
    "status": 200,
    "bytes": 5962,
    "sha256": "658eeaad7e3af68ef31539fe077f040db80e37373f8b0428b4e74ebc2ec53452",
-   "retrieved_at": "2026-11-03T16:57:38+00:00",
+   "retrieved_at": "2026-12-04T09:12:01+00:00",
    "note": null,
    "trimmed": true
   },
@@ -36,7 +36,7 @@
    "status": 200,
    "bytes": 296914,
    "sha256": "1e4efb3d663ae07ad7e0de85436093d0bbef6733d205408b2baf6e07c4eaf26f",
-   "retrieved_at": "2026-11-03T16:57:39+00:00",
+   "retrieved_at": "2026-12-04T09:12:03+00:00",
    "note": null,
    "trimmed": true
   },
@@ -49,7 +49,7 @@
    "status": 200,
    "bytes": 220,
    "sha256": "2773f079dfb5ee226b408ae20f0abebd2f7ddaa9c113e49d98c6038f500f536a",
-   "retrieved_at": "2026-11-03T16:57:40+00:00",
+   "retrieved_at": "2026-12-04T09:12:04+00:00",
    "note": null,
    "trimmed": true
   },
@@ -60,9 +60,9 @@
     "q": "proyectos de ley"
    },
    "status": 200,
-   "bytes": 1479829,
-   "sha256": "49923b255fb338844cad40c2dea766199be8148dd6b6a1696be45dbbb086cf9c",
-   "retrieved_at": "2026-11-03T16:57:42+00:00",
+   "bytes": 1479660,
+   "sha256": "706c5e2f7812a96ba8386333868cfea57b90e6cd44da176e43c0a4566bd44042",
+   "retrieved_at": "2026-12-04T09:12:06+00:00",
    "note": null,
    "trimmed": true
   },
@@ -75,7 +75,7 @@
    "status": 200,
    "bytes": 28498,
    "sha256": "4f122bdb7f867df233468df54fbc242f3f35e56b6a751ff66401a3c73b4b4538",
-   "retrieved_at": "2026-11-03T16:57:43+00:00",
+   "retrieved_at": "2026-12-04T09:12:07+00:00",
    "note": null,
    "trimmed": true
   },
@@ -86,9 +86,9 @@
     "q": "*:*"
    },
    "status": 200,
-   "bytes": 54593,
-   "sha256": "9e6bfe3993409c31a178c62e3d70b9bca366649e9c9537656ac4906f0a3f553d",
-   "retrieved_at": "2026-11-03T16:57:44+00:00",
+   "bytes": 35569,
+   "sha256": "4f9c227bc58725deec4c0e4f1c771031f042f4229ace99bc63fa2f3f1c0f7904",
+   "retrieved_at": "2026-12-04T09:12:08+00:00",
    "note": null,
    "trimmed": true
   },
@@ -98,7 +98,7 @@
    "status": 200,
    "bytes": 44425462,
    "sha256": "6de257cef96bd834e51ba3c29a7e788cf13ec1e5efa9d1e6a764684179aae53b",
-   "retrieved_at": "2026-11-03T16:57:51+00:00",
+   "retrieved_at": "2026-12-04T09:13:49+00:00",
    "note": null,
    "trimmed": true
   },
@@ -108,25 +108,25 @@
    "status": 200,
    "bytes": 43072996,
    "sha256": "38b03963d6cfcc853620cd7b77230e6ea8c716373e2ecd3192f2ad7de308f6df",
-   "retrieved_at": "2026-11-03T16:57:54+00:00",
+   "retrieved_at": "2026-12-04T09:18:51+00:00",
    "note": null,
    "trimmed": true
   },
   "asuntos/5.csv": {
-   "url": "https://catalogodatos.gub.uy/dataset/5f8de388-6599-4763-bae7-af6ab54071bd/resource/4dfd5df8-3b2d-469c-9021-ee5723c93a27/download/datos-del-estudio-de-poblacin-de-diciembre-2019.csv",
+   "url": "https://catalogodatos.gub.uy/dataset/5f8de388-6599-4763-bae7-af6ab54071bd/resource/a03b1763-1bff-4198-a3db-ecedb3d9b96c/download/poblacion_2019.csv",
    "params": {},
    "status": 200,
-   "bytes": 44288477,
-   "sha256": "0e7ccb795ee4d2561f80dae1c398b050e17e99fb2dd6741ce5fe23ff9d21901f",
-   "retrieved_at": "2026-11-03T16:57:58+00:00",
+   "bytes": 42217214,
+   "sha256": "0947ac942033141c8e2bcf099480f2b2b299765b5cd219a916568c0361c906a5",
+   "retrieved_at": "2026-12-04T09:42:15+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ury_parlamento/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ury_parlamento/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "organizations": [],
- "catalogue_total": 2717,
+ "catalogue_total": 2722,
  "packages_seen": [
   {
    "name": "crr-balance-legislativo",
@@ -401,6 +401,12 @@
    "url": "https://catalogodatos.gub.uy/dataset/5f8de388-6599-4763-bae7-af6ab54071bd/resource/7f465568-0a47-49eb-88da-21ff5fdba48d/download/datos-del-estudio-de-poblacin-de-febrero-2019.csv",
    "package": "Poblaci\u00f3n y Proyectos",
    "format": "csv"
+  }
+ ],
+ "errors": [
+  {
+   "name": "https://catalogodatos.gub.uy/dataset/5f8de388-6599-4763-bae7-af6ab54071bd/resource/4dfd5df8-3b2d-469c-9021-ee5723c93a27/download/datos-del-estudio-de-poblacin-de-diciembre-2019.csv",
+   "error": "('Connection broken: IncompleteRead(17890894 bytes read, 26397583 more expected)', IncompleteRead(17890894 bytes read, 26397583 more expected))"
   }
  ]
 }

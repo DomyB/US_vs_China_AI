@@ -8,9 +8,9 @@
     "per_page": 20000
    },
    "status": 200,
-   "bytes": 301050,
-   "sha256": "5901c07311e622685222acd19fb8e137fe02a3262b109b176423fd9f7592fee6",
-   "retrieved_at": "2026-11-03T14:29:32+00:00",
+   "bytes": 305859,
+   "sha256": "60ae1eec33e74742852c49cbb10b682fba9ca2894afba85bf1ce64cf610030a7",
+   "retrieved_at": "2026-12-04T06:45:58+00:00",
    "note": null,
    "trimmed": true
   },
@@ -21,9 +21,9 @@
     "per_page": 20000
    },
    "status": 200,
-   "bytes": 305449,
-   "sha256": "bfae6808c42178780281725aab3b3fe2f33d0c2c49b788a2b77eecb3cc145642",
-   "retrieved_at": "2026-11-03T14:29:33+00:00",
+   "bytes": 310331,
+   "sha256": "dc1e0f1c82964aab2a7410501095f075e3c7795674ec9197f2f42ebed945e518",
+   "retrieved_at": "2026-12-04T06:45:59+00:00",
    "note": null,
    "trimmed": true
   },
@@ -34,9 +34,9 @@
     "per_page": 20000
    },
    "status": 200,
-   "bytes": 308088,
-   "sha256": "7a17eb5d6983777dde49c30313b2a4922fbcfc048d6cbaae175b6e88d069fc3f",
-   "retrieved_at": "2026-11-03T14:29:34+00:00",
+   "bytes": 312933,
+   "sha256": "d556239f6438c4eb010f36437875fc07fb730a0905f0649806c443047f52c82b",
+   "retrieved_at": "2026-12-04T06:46:00+00:00",
    "note": null,
    "trimmed": true
   },
@@ -47,13 +47,13 @@
     "per_page": 20000
    },
    "status": 200,
-   "bytes": 314895,
-   "sha256": "e6f9d426876e8719d0e5eaf20624c41ed3906b4b92164265ee008dfbee96e3ab",
-   "retrieved_at": "2026-11-03T14:29:35+00:00",
+   "bytes": 319931,
+   "sha256": "f70d8a8a7c1db54d62635837f153f42650a3fe63760ba05396bd94c22d01dd8d",
+   "retrieved_at": "2026-12-04T06:46:01+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/wb_ids/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/wb_ids/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py"
 }

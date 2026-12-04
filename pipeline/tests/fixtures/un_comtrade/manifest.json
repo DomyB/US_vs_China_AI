@@ -18,8 +18,8 @@
    },
    "status": 200,
    "bytes": 222965,
-   "sha256": "dabfc8bc9f7f74fb0c74e8f5ee5845215473e29051c125679f236e6ee9abffdf",
-   "retrieved_at": "2026-11-03T14:30:55+00:00",
+   "sha256": "0599d4c6481a6ea016713bfa9dd745957362f4f08c3ae38b737093f0a74de360",
+   "retrieved_at": "2026-12-04T06:47:23+00:00",
    "note": null,
    "trimmed": true
   },
@@ -40,8 +40,8 @@
    },
    "status": 200,
    "bytes": 234487,
-   "sha256": "74e8bca336ec23bc5903a688be3ec30908652a1d36e6ba5500b79052a017527a",
-   "retrieved_at": "2026-11-03T14:31:13+00:00",
+   "sha256": "a1d0fdd9829a0402717b9c0991f1bc463dcbe350fc52dfd914946b709e4570ac",
+   "retrieved_at": "2026-12-04T06:47:36+00:00",
    "note": null,
    "trimmed": true
   },
@@ -62,8 +62,8 @@
    },
    "status": 200,
    "bytes": 160317,
-   "sha256": "e812f39e928e4b6200e7e460bb4033a8bc1aa6df9def567643da24d531ae00c4",
-   "retrieved_at": "2026-11-03T14:31:22+00:00",
+   "sha256": "015f9025b6997a2259d3a57215b6acd97425682fb74f949eec975f1d2ef2f17b",
+   "retrieved_at": "2026-12-04T06:47:44+00:00",
    "note": null,
    "trimmed": true
   },
@@ -84,8 +84,8 @@
    },
    "status": 200,
    "bytes": 240142,
-   "sha256": "d3ee986f542fec751de697b717e16df9349b9187e17f1c1250e4d53ce83e0399",
-   "retrieved_at": "2026-11-03T14:31:32+00:00",
+   "sha256": "18dfe6231e383ff8729037fb4ce92e9454980fcff040d59c25d9efd2f186a4e2",
+   "retrieved_at": "2026-12-04T06:47:52+00:00",
    "note": null,
    "trimmed": true
   },
@@ -105,9 +105,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 236130,
-   "sha256": "e674066fadb4203c5be97f424a742d8c80a11f5379f788bf43472731b26b6946",
-   "retrieved_at": "2026-11-03T14:31:49+00:00",
+   "bytes": 236129,
+   "sha256": "35b068c77351e6b36dec64279692dc757fde5a26b8e337c119b0a1937afc20ac",
+   "retrieved_at": "2026-12-04T06:47:57+00:00",
    "note": null,
    "trimmed": true
   },
@@ -127,9 +127,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 222987,
-   "sha256": "1070f5c69d7d7c7ddd36b48ccc20cc13047726afaad18d80b7dfce9e848f5ec8",
-   "retrieved_at": "2026-11-03T14:32:05+00:00",
+   "bytes": 222986,
+   "sha256": "12c7fbf1255c451812c557bb0e63c0a31915664e73ba32796e75dc06af31b41b",
+   "retrieved_at": "2026-12-04T06:48:01+00:00",
    "note": null,
    "trimmed": true
   },
@@ -149,9 +149,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 180125,
-   "sha256": "44b380bd357e5c44d53b166c70664937f7b8f428c19841107994a408da76c73f",
-   "retrieved_at": "2026-11-03T14:32:16+00:00",
+   "bytes": 180124,
+   "sha256": "86c61792180e3fd496e28c2c06e3d69a5f7e721f9c1a6bbf11245f9ac5fd556b",
+   "retrieved_at": "2026-12-04T06:48:06+00:00",
    "note": null,
    "trimmed": true
   },
@@ -171,9 +171,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 176974,
-   "sha256": "129c0aa293fdd15a0a594e2d1e7681bc7f28a13c4932f506d59d451f70643d33",
-   "retrieved_at": "2026-11-03T14:32:33+00:00",
+   "bytes": 176973,
+   "sha256": "9a311688d07243802895ff6ee13dffd241c98bea213087217f5cb14b0c735bad",
+   "retrieved_at": "2026-12-04T06:48:16+00:00",
    "note": null,
    "trimmed": true
   },
@@ -194,8 +194,8 @@
    },
    "status": 200,
    "bytes": 164676,
-   "sha256": "023dbeeb653a86c33edf1991d087f297190f16437f58c08c49338d46eab34a94",
-   "retrieved_at": "2026-11-03T14:32:36+00:00",
+   "sha256": "7339cc23e546042691de0d6667b4aa069ac5dc78e5c302707680bc5be7e61f56",
+   "retrieved_at": "2026-12-04T06:48:20+00:00",
    "note": null,
    "trimmed": true
   },
@@ -215,9 +215,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 139218,
-   "sha256": "5085588ee762eacd5ae79609d4b237b1b2972b266954037afc87a3b45acfd02b",
-   "retrieved_at": "2026-11-03T14:32:46+00:00",
+   "bytes": 139219,
+   "sha256": "117173b7687f1453201df9d33ce1c8feab0ca708867d50e7dc65be10afc52e32",
+   "retrieved_at": "2026-12-04T06:48:35+00:00",
    "note": null,
    "trimmed": true
   },
@@ -237,9 +237,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 157131,
-   "sha256": "c8dae50d27c22b38d5920c3ca29cef3338071c47573a26c234104a326bcd2416",
-   "retrieved_at": "2026-11-03T14:32:51+00:00",
+   "bytes": 157132,
+   "sha256": "5d571dd6e5221c66b4a1d34ad3f1bd12a0fd667b21767e714e2851905efee81b",
+   "retrieved_at": "2026-12-04T06:48:45+00:00",
    "note": null,
    "trimmed": true
   },
@@ -260,8 +260,8 @@
    },
    "status": 200,
    "bytes": 116657,
-   "sha256": "a8f9031bbc904f3c0ff735bd01657f79c16284c0c42ee661143803214a1aeddc",
-   "retrieved_at": "2026-11-03T14:33:00+00:00",
+   "sha256": "2c8e949adef4490436d2bbfaa1db35c658914298d7ac73ca69d10cd2dd49eb57",
+   "retrieved_at": "2026-12-04T06:48:54+00:00",
    "note": null,
    "trimmed": true
   },
@@ -281,9 +281,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 190770,
-   "sha256": "a5c3e7a59b854d41ab19619b182ca67efdf98f7b0124841123f3f9d17d491964",
-   "retrieved_at": "2026-11-03T14:33:24+00:00",
+   "bytes": 190769,
+   "sha256": "e8a33c64e414f7be59105b901d2cd301340cb5f72b993b75392df237dcf4216c",
+   "retrieved_at": "2026-12-04T06:49:04+00:00",
    "note": null,
    "trimmed": true
   },
@@ -303,9 +303,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 233928,
-   "sha256": "7839566ab76e6eedba1bd6973b3a74d27ab5752112a7bdaf6c3e7d4d64143f44",
-   "retrieved_at": "2026-11-03T14:33:41+00:00",
+   "bytes": 233927,
+   "sha256": "7c342d856b83f45920f7c16d05821c26c2df910dcc59f5c950c751a8c869211c",
+   "retrieved_at": "2026-12-04T06:49:11+00:00",
    "note": null,
    "trimmed": true
   },
@@ -325,9 +325,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 210765,
-   "sha256": "3b704ff425d918ba7a3916fc9c3f9c3480d0b080cd1467814d3b6361d519a636",
-   "retrieved_at": "2026-11-03T14:33:53+00:00",
+   "bytes": 210764,
+   "sha256": "f97f4e7773d396703aa0ab0a2470acfe0f14280275cae7b0aaff438709833a15",
+   "retrieved_at": "2026-12-04T06:49:20+00:00",
    "note": null,
    "trimmed": true
   },
@@ -347,9 +347,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 223742,
-   "sha256": "0a95d7fa929da31bc3d7849cd698890b460dbe5eca9fc719b32b181bdb2d10a4",
-   "retrieved_at": "2026-11-03T14:34:05+00:00",
+   "bytes": 223741,
+   "sha256": "beef4d66acabedabfd2e2207b436ba320d92408fa31281b5845dd5ea7ef9a0b7",
+   "retrieved_at": "2026-12-04T06:49:25+00:00",
    "note": null,
    "trimmed": true
   },
@@ -369,9 +369,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 215858,
-   "sha256": "4ddc040fca31aa25fce2db7f3bd2f627a51b4ddb35ab1cb055d5ffc538404991",
-   "retrieved_at": "2026-11-03T14:34:45+00:00",
+   "bytes": 215857,
+   "sha256": "e9efdd57a895ab305ea87347af8287377987dcbb5ebd3d766aa7c4f875e93108",
+   "retrieved_at": "2026-12-04T06:49:35+00:00",
    "note": null,
    "trimmed": true
   },
@@ -392,8 +392,8 @@
    },
    "status": 200,
    "bytes": 194001,
-   "sha256": "329bb0c0803d6f2c47f48253dca20834ad37acf9aa60f06385d5ed649a1838d6",
-   "retrieved_at": "2026-11-03T14:34:48+00:00",
+   "sha256": "69d04cf5b401d580bc006aa54887e57fb0f8773f019bd0d1c154574872826dbf",
+   "retrieved_at": "2026-12-04T06:49:37+00:00",
    "note": null,
    "trimmed": true
   },
@@ -414,8 +414,8 @@
    },
    "status": 200,
    "bytes": 355863,
-   "sha256": "fd48581169441f38fa788d6d623314dfe364d9bbd93bda9d12bf891f9b24787b",
-   "retrieved_at": "2026-11-03T14:34:55+00:00",
+   "sha256": "3e70b4e43d4d316508592688f160683531b5e9b20988835ddac0e2450fd4f1c8",
+   "retrieved_at": "2026-12-04T06:49:44+00:00",
    "note": null,
    "trimmed": true
   },
@@ -435,9 +435,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 369708,
-   "sha256": "faac356679327fbc01b1949d6fd20b885ac7dbf627f104edf5a933f052aa1207",
-   "retrieved_at": "2026-11-03T14:35:05+00:00",
+   "bytes": 369709,
+   "sha256": "bd890d838cb7043fdb3b4c9b29e5e927f063b052514202eff36f06400ce331a5",
+   "retrieved_at": "2026-12-04T06:49:55+00:00",
    "note": null,
    "trimmed": true
   },
@@ -457,9 +457,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 259217,
-   "sha256": "a7ee406238b787a2cf30c34a9919e6e5259e43e2b7b1245b9f509a882ca98f3b",
-   "retrieved_at": "2026-11-03T14:35:21+00:00",
+   "bytes": 259216,
+   "sha256": "9de8d21743754580ac7740f3ac6287224348cb3701be9b6fbb129077abfa492a",
+   "retrieved_at": "2026-12-04T06:50:02+00:00",
    "note": null,
    "trimmed": true
   },
@@ -479,9 +479,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 394450,
-   "sha256": "bd64add162740a4ed45b06b52ea5387c59f100ae1cd2769e9591029ea9917bde",
-   "retrieved_at": "2026-11-03T14:35:34+00:00",
+   "bytes": 394449,
+   "sha256": "be0054891ad23518afa2b27494b3afe51ce44b22d6219780b216a264e1e7af7e",
+   "retrieved_at": "2026-12-04T06:50:08+00:00",
    "note": null,
    "trimmed": true
   },
@@ -501,9 +501,9 @@
     "subscription-key": "***"
    },
    "status": 200,
-   "bytes": 427861,
-   "sha256": "f2835e2485ed45051c68d779e410f7a78ae213fbc312cdf3a5297207ad03bc41",
-   "retrieved_at": "2026-11-03T14:35:49+00:00",
+   "bytes": 427860,
+   "sha256": "742fa3480c47e1fdd0f1f89602c0204260218e5226e46dbf44daa7824a23515e",
+   "retrieved_at": "2026-12-04T06:50:18+00:00",
    "note": null,
    "trimmed": true
   },
@@ -524,13 +524,13 @@
    },
    "status": 200,
    "bytes": 417092,
-   "sha256": "04b4bcb1cf10d8a2bc33374f483d3a0ec9c0742f6a55e93b822948811a73b1e5",
-   "retrieved_at": "2026-11-03T14:36:03+00:00",
+   "sha256": "1a4bd328344630a27a55d0d153653ae697026bcf998334dc0137ae3755449e06",
+   "retrieved_at": "2026-12-04T06:50:32+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/un_comtrade/2026-11-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/un_comtrade/2026-12-04",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "omitted": [
   "rep_BRA_2017-2019.json",
