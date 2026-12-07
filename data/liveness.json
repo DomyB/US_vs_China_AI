@@ -1,521 +1,521 @@
 {
- "checked_at": "2026-11-30T17:28:33+00:00",
+ "checked_at": "2026-12-07T17:31:28+00:00",
  "results": {
   "un_comtrade": {
-   "checked_at": "2026-11-30T17:09:41+00:00",
+   "checked_at": "2026-12-07T17:17:34+00:00",
    "url": {
     "status": 200,
     "final_url": "https://comtrade.un.org/en/",
     "ok": true,
-    "ms": 1210,
+    "ms": 1036,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://comtradeapi.un.org/",
     "ok": false,
-    "ms": 730,
+    "ms": 752,
     "error": null
    }
   },
   "cepii_baci": {
-   "checked_at": "2026-11-30T17:09:44+00:00",
+   "checked_at": "2026-12-07T17:17:38+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
     "ok": true,
-    "ms": 1807,
+    "ms": 1085,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS92_V202501.zip",
     "ok": true,
-    "ms": 315,
+    "ms": 92,
     "error": null
    }
   },
   "imf_imts": {
-   "checked_at": "2026-11-30T17:09:49+00:00",
+   "checked_at": "2026-12-07T17:17:41+00:00",
    "url": {
     "status": 200,
     "final_url": "https://data.imf.org/en/datasets/IMF.STA:IMTS",
     "ok": true,
-    "ms": 4144,
+    "ms": 2179,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://api.imf.org/external/sdmx/3.0",
     "ok": false,
-    "ms": 194,
+    "ms": 210,
     "error": null
    }
   },
   "wto_stats": {
-   "checked_at": "2026-11-30T17:09:55+00:00",
+   "checked_at": "2026-12-07T17:17:46+00:00",
    "url": {
     "status": 200,
     "final_url": "https://stats.wto.org/",
     "ok": true,
-    "ms": 366,
+    "ms": 539,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://api.wto.org/timeseries/v1",
     "ok": false,
-    "ms": 559,
+    "ms": 638,
     "error": null
    }
   },
   "usgs_mcs": {
-   "checked_at": "2026-11-30T17:09:58+00:00",
+   "checked_at": "2026-12-07T17:17:49+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries",
     "ok": true,
-    "ms": 1794,
+    "ms": 1869,
     "error": null
    }
   },
   "usgs_myb_latam": {
-   "checked_at": "2026-11-30T17:10:01+00:00",
+   "checked_at": "2026-12-07T17:17:52+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.usgs.gov/centers/national-minerals-information-center/north-central-america-and-caribbean",
     "ok": true,
-    "ms": 2479,
+    "ms": 2754,
     "error": null
    }
   },
   "usgs_critical_minerals_list": {
-   "checked_at": "2026-11-30T17:10:04+00:00",
+   "checked_at": "2026-12-07T17:17:55+00:00",
    "url": {
     "status": 200,
     "final_url": "https://unblock.federalregister.gov",
     "ok": true,
-    "ms": 283,
+    "ms": 103,
     "error": null
    }
   },
   "bgs_wms": {
-   "checked_at": "2026-11-30T17:10:05+00:00",
+   "checked_at": "2026-12-07T17:17:56+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
     "ok": true,
-    "ms": 651,
+    "ms": 564,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics",
     "ok": true,
-    "ms": 662,
+    "ms": 485,
     "error": null
    }
   },
   "unctad_wir": {
-   "checked_at": "2026-11-30T17:10:09+00:00",
+   "checked_at": "2026-12-07T17:17:59+00:00",
    "url": {
     "status": 200,
     "final_url": "https://unctadstat.unctad.org/datacentre/",
     "ok": true,
-    "ms": 483,
+    "ms": 233,
     "error": null
    }
   },
   "wb_wdi": {
-   "checked_at": "2026-11-30T17:10:10+00:00",
+   "checked_at": "2026-12-07T17:18:01+00:00",
    "url": {
     "status": 200,
     "final_url": "https://data.worldbank.org/",
     "ok": true,
-    "ms": 111,
+    "ms": 156,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://api.worldbank.org/v2",
     "ok": false,
-    "ms": 212,
+    "ms": 209,
     "error": null
    }
   },
   "wb_ids": {
-   "checked_at": "2026-11-30T17:10:13+00:00",
+   "checked_at": "2026-12-07T17:18:03+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.worldbank.org/en/programs/debt-statistics/ids",
     "ok": true,
-    "ms": 203,
+    "ms": 390,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://api.worldbank.org/v2/sources/6",
     "ok": true,
-    "ms": 193,
+    "ms": 117,
     "error": null
    }
   },
   "imf_dip": {
-   "checked_at": "2026-11-30T17:10:15+00:00",
+   "checked_at": "2026-12-07T17:18:06+00:00",
    "url": {
     "status": 200,
     "final_url": "https://data.imf.org/en/datasets/IMF.STA:DIP",
     "ok": true,
-    "ms": 4197,
+    "ms": 2307,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://api.imf.org/external/sdmx/3.0",
     "ok": false,
-    "ms": 112,
+    "ms": 38,
     "error": null
    }
   },
   "eiti": {
-   "checked_at": "2026-11-30T17:10:21+00:00",
+   "checked_at": "2026-12-07T17:18:10+00:00",
    "url": {
     "status": 200,
     "final_url": "https://eiti.org/countries",
     "ok": true,
-    "ms": 384,
+    "ms": 555,
     "error": null
    }
   },
   "resourcecontracts": {
-   "checked_at": "2026-11-30T17:10:23+00:00",
+   "checked_at": "2026-12-07T17:18:11+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.resourcecontracts.org/",
     "ok": true,
-    "ms": 271,
+    "ms": 585,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://api.resourcecontracts.org/",
     "ok": true,
-    "ms": 231,
+    "ms": 329,
     "error": null
    }
   },
   "wb_wgi": {
-   "checked_at": "2026-11-30T17:10:25+00:00",
+   "checked_at": "2026-12-07T17:18:14+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
     "ok": true,
-    "ms": 271,
+    "ms": 290,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://api.worldbank.org/v2/sources/3",
     "ok": true,
-    "ms": 106,
+    "ms": 154,
     "error": null
    }
   },
   "vdem": {
-   "checked_at": "2026-11-30T17:10:27+00:00",
+   "checked_at": "2026-12-07T17:18:17+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.v-dem.net/data/the-v-dem-dataset/",
     "ok": true,
-    "ms": 551,
+    "ms": 544,
     "error": null
    }
   },
   "idb_dpi": {
-   "checked_at": "2026-11-30T17:10:29+00:00",
+   "checked_at": "2026-12-07T17:18:18+00:00",
    "url": {
     "status": 200,
     "final_url": "https://data.iadb.org/dataset/the-database-of-political-institutions-dpi-2023",
     "ok": true,
-    "ms": 587,
+    "ms": 495,
     "error": null
    }
   },
   "unga_votes": {
-   "checked_at": "2026-11-30T17:10:31+00:00",
+   "checked_at": "2026-12-07T17:18:20+00:00",
    "url": {
     "status": 202,
     "final_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LEJUQZ",
     "ok": true,
-    "ms": 145,
+    "ms": 107,
     "error": null
    }
   },
   "gdelt": {
-   "checked_at": "2026-11-30T17:10:32+00:00",
+   "checked_at": "2026-12-07T17:18:21+00:00",
    "url": {
     "status": 200,
     "final_url": "https://gdeltproject.org:443/data.html",
     "ok": true,
-    "ms": 172,
+    "ms": 187,
     "error": null
    },
    "api_url": {
     "status": 429,
     "final_url": "https://api.gdeltproject.org/api/v2/doc/doc",
     "ok": false,
-    "ms": 11849,
+    "ms": 10832,
     "error": null
    }
   },
   "acled": {
-   "checked_at": "2026-11-30T17:10:46+00:00",
+   "checked_at": "2026-12-07T17:18:34+00:00",
    "url": {
     "status": 200,
     "final_url": "https://acleddata.com/",
     "ok": true,
-    "ms": 293,
+    "ms": 227,
     "error": null
    }
   },
   "mediacloud": {
-   "checked_at": "2026-11-30T17:10:47+00:00",
+   "checked_at": "2026-12-07T17:18:35+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.mediacloud.org/",
     "ok": true,
-    "ms": 252,
+    "ms": 260,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://search.mediacloud.org/api/",
     "ok": true,
-    "ms": 197,
+    "ms": 206,
     "error": null
    }
   },
   "ejatlas": {
-   "checked_at": "2026-11-30T17:10:50+00:00",
+   "checked_at": "2026-12-07T17:18:38+00:00",
    "url": {
     "status": 200,
     "final_url": "https://ejatlas.org/",
     "ok": true,
-    "ms": 489,
+    "ms": 398,
     "error": null
    }
   },
   "ocmal": {
-   "checked_at": "2026-11-30T17:10:51+00:00",
+   "checked_at": "2026-12-07T17:18:39+00:00",
    "url": {
     "status": 200,
     "final_url": "https://mapa.conflictosmineros.net/ocmal_db-v2/",
     "ok": true,
-    "ms": 101,
+    "ms": 126,
     "error": null
    }
   },
   "arg_siacam": {
-   "checked_at": "2026-11-30T17:10:52+00:00",
+   "checked_at": "2026-12-07T17:18:40+00:00",
    "url": {
-    "status": 500,
-    "final_url": "https://datos.gob.ar/dataset?tags=Miner%C3%ADa",
+    "status": null,
+    "final_url": null,
     "ok": false,
-    "ms": 61469,
-    "error": null
+    "ms": 60336,
+    "error": "ConnectionError: HTTPSConnectionPool(host='datos.gob.ar', port=443): Max retries exceeded with url: /dataset?tags=Miner%C3%ADa (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='datos.gob.ar', port=443): Read time"
    },
    "api_url": {
     "status": 404,
     "final_url": "https://datos.gob.ar/api/3",
     "ok": false,
-    "ms": 102322,
+    "ms": 46121,
     "error": null
    }
   },
   "arg_segemar": {
-   "checked_at": "2026-11-30T17:13:38+00:00",
+   "checked_at": "2026-12-07T17:20:29+00:00",
    "url": {
     "status": 200,
     "final_url": "https://sigam.segemar.gov.ar/",
     "ok": true,
-    "ms": 2879,
+    "ms": 2614,
     "error": null
    }
   },
   "arg_indec_comex": {
-   "checked_at": "2026-11-30T17:13:42+00:00",
+   "checked_at": "2026-12-07T17:20:32+00:00",
    "url": {
     "status": 200,
     "final_url": "https://comex.indec.gob.ar/#/database",
     "ok": true,
-    "ms": 874,
+    "ms": 733,
     "error": null
    }
   },
   "arg_rigi": {
-   "checked_at": "2026-11-30T17:13:44+00:00",
+   "checked_at": "2026-12-07T17:20:34+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.argentina.gob.ar/economia",
     "ok": true,
-    "ms": 163,
+    "ms": 151,
     "error": null
    }
   },
   "arg_provincial_cadastres": {
-   "checked_at": "2026-11-30T17:13:45+00:00",
+   "checked_at": "2026-12-07T17:20:35+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.argentina.gob.ar/economia/mineria/siacam/otros-recursos/catastros-mineros",
     "ok": true,
-    "ms": 1390,
+    "ms": 1314,
     "error": null
    }
   },
   "arg_hcdn": {
-   "checked_at": "2026-11-30T17:13:47+00:00",
+   "checked_at": "2026-12-07T17:20:37+00:00",
    "url": {
     "status": 403,
     "final_url": "https://datos.hcdn.gob.ar/",
     "ok": false,
-    "ms": 411,
+    "ms": 301,
     "error": null
    },
    "api_url": {
     "status": 403,
     "final_url": "https://datos.hcdn.gob.ar/api/3",
     "ok": false,
-    "ms": 67,
+    "ms": 54,
     "error": null
    }
   },
   "arg_senado": {
-   "checked_at": "2026-11-30T17:13:50+00:00",
+   "checked_at": "2026-12-07T17:20:40+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.senado.gob.ar/micrositios/DatosAbiertos/",
     "ok": true,
-    "ms": 2611,
+    "ms": 3131,
     "error": null
    }
   },
   "arg_boletin_oficial": {
-   "checked_at": "2026-11-30T17:13:53+00:00",
+   "checked_at": "2026-12-07T17:20:44+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.boletinoficial.gob.ar/",
     "ok": true,
-    "ms": 1203,
+    "ms": 1247,
     "error": null
    }
   },
   "arg_lanacion": {
-   "checked_at": "2026-11-30T17:13:56+00:00",
+   "checked_at": "2026-12-07T17:20:46+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.lanacion.com.ar/",
-    "ok": true,
-    "ms": 386,
-    "error": null
-   },
-   "api_url": {
-    "status": 200,
-    "final_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
-    "ok": true,
-    "ms": 44,
-    "error": null
-   }
-  },
-  "arg_clarin": {
-   "checked_at": "2026-11-30T17:13:58+00:00",
-   "url": {
-    "status": 200,
-    "final_url": "https://www.clarin.com/",
-    "ok": true,
-    "ms": 59,
-    "error": null
-   },
-   "api_url": {
-    "status": 200,
-    "final_url": "https://www.clarin.com/rss/lo-ultimo/",
-    "ok": true,
-    "ms": 17,
-    "error": null
-   }
-  },
-  "arg_infobae": {
-   "checked_at": "2026-11-30T17:14:00+00:00",
-   "url": {
-    "status": 200,
-    "final_url": "https://www.infobae.com/estados-unidos/",
     "ok": true,
     "ms": 308,
     "error": null
    },
    "api_url": {
     "status": 200,
+    "final_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
+    "ok": true,
+    "ms": 79,
+    "error": null
+   }
+  },
+  "arg_clarin": {
+   "checked_at": "2026-12-07T17:20:49+00:00",
+   "url": {
+    "status": 200,
+    "final_url": "https://www.clarin.com/",
+    "ok": true,
+    "ms": 53,
+    "error": null
+   },
+   "api_url": {
+    "status": 200,
+    "final_url": "https://www.clarin.com/rss/lo-ultimo/",
+    "ok": true,
+    "ms": 20,
+    "error": null
+   }
+  },
+  "arg_infobae": {
+   "checked_at": "2026-12-07T17:20:51+00:00",
+   "url": {
+    "status": 200,
+    "final_url": "https://www.infobae.com/estados-unidos/",
+    "ok": true,
+    "ms": 188,
+    "error": null
+   },
+   "api_url": {
+    "status": 200,
     "final_url": "https://www.infobae.com/arc/outboundfeeds/rss/",
     "ok": true,
-    "ms": 45,
+    "ms": 85,
     "error": null
    }
   },
   "arg_pagina12": {
-   "checked_at": "2026-11-30T17:14:02+00:00",
+   "checked_at": "2026-12-07T17:20:53+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.pagina12.com.ar/",
     "ok": true,
-    "ms": 315,
+    "ms": 235,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/portada/",
     "ok": true,
-    "ms": 181,
+    "ms": 143,
     "error": null
    }
   },
   "arg_cronista": {
-   "checked_at": "2026-11-30T17:14:05+00:00",
+   "checked_at": "2026-12-07T17:20:55+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.cronista.com/usa/",
     "ok": true,
-    "ms": 325,
+    "ms": 272,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.cronista.com/arc/outboundfeeds/rss/",
     "ok": true,
-    "ms": 66,
+    "ms": 53,
     "error": null
    }
   },
   "bol_ylb": {
-   "checked_at": "2026-11-30T17:14:07+00:00",
+   "checked_at": "2026-12-07T17:20:58+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.ylb.gob.bo/index.php/contratos-y-alianzas-que-impulsan-el-litio/",
     "ok": true,
-    "ms": 2686,
+    "ms": 1634,
     "error": null
    }
   },
   "bol_mineria_boletines": {
-   "checked_at": "2026-11-30T17:14:11+00:00",
+   "checked_at": "2026-12-07T17:21:00+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.mineria.gob.bo/index.php/boletines/",
     "ok": true,
-    "ms": 886,
+    "ms": 1073,
     "error": null
    }
   },
   "bol_comibol": {
-   "checked_at": "2026-11-30T17:14:13+00:00",
+   "checked_at": "2026-12-07T17:21:02+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.comibol.gob.bo/",
@@ -525,714 +525,714 @@
    }
   },
   "bol_ine_comex": {
-   "checked_at": "2026-11-30T17:14:15+00:00",
+   "checked_at": "2026-12-07T17:21:04+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.ine.gob.bo/index.php/estadisticas-economicas/comercio-exterior/",
     "ok": true,
-    "ms": 21030,
+    "ms": 1224,
     "error": null
    }
   },
   "bol_alp": {
-   "checked_at": "2026-11-30T17:14:37+00:00",
+   "checked_at": "2026-12-07T17:21:06+00:00",
    "url": {
     "status": 200,
     "final_url": "https://diputados.gob.bo/",
     "ok": true,
-    "ms": 819,
+    "ms": 989,
     "error": null
    }
   },
   "bol_gaceta": {
-   "checked_at": "2026-11-30T17:14:39+00:00",
+   "checked_at": "2026-12-07T17:21:08+00:00",
    "url": {
     "status": 200,
     "final_url": "https://gacetaoficialdebolivia.gob.bo/normas/busquedaAvanzada",
     "ok": true,
-    "ms": 1154,
+    "ms": 1114,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.lexivox.org/",
     "ok": true,
-    "ms": 205,
+    "ms": 280,
     "error": null
    }
   },
   "bol_eldeber": {
-   "checked_at": "2026-11-30T17:14:42+00:00",
+   "checked_at": "2026-12-07T17:21:12+00:00",
    "url": {
     "status": 200,
     "final_url": "https://eldeber.com.bo/",
     "ok": true,
-    "ms": 292,
+    "ms": 438,
     "error": null
    }
   },
   "bol_lostiempos": {
-   "checked_at": "2026-11-30T17:14:43+00:00",
+   "checked_at": "2026-12-07T17:21:13+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.lostiempos.com/",
     "ok": true,
-    "ms": 213,
+    "ms": 242,
     "error": null
    }
   },
   "bol_larazon": {
-   "checked_at": "2026-11-30T17:14:44+00:00",
+   "checked_at": "2026-12-07T17:21:14+00:00",
    "url": {
     "status": 403,
     "final_url": "https://larazon.bo/",
     "ok": false,
-    "ms": 390,
+    "ms": 366,
     "error": null
    }
   },
   "bol_opinion": {
-   "checked_at": "2026-11-30T17:14:46+00:00",
+   "checked_at": "2026-12-07T17:21:16+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.opinion.com.bo/",
     "ok": true,
-    "ms": 409,
+    "ms": 207,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.opinion.com.bo/rss/",
     "ok": true,
-    "ms": 36,
+    "ms": 33,
     "error": null
    }
   },
   "bra_anm": {
-   "checked_at": "2026-11-30T17:14:48+00:00",
+   "checked_at": "2026-12-07T17:21:18+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 1284,
+    "ms": 1261,
     "error": "SSLError: HTTPSConnectionPool(host='dadosabertos.anm.gov.br', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai"
    }
   },
   "bra_geosgb": {
-   "checked_at": "2026-11-30T17:14:51+00:00",
+   "checked_at": "2026-12-07T17:21:20+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 125128,
-    "error": "ConnectTimeout: HTTPConnectionPool(host='geosgb.sgb.gov.br', port=8080): Max retries exceeded with url: /downloads/ (Caused by ConnectTimeoutError(<HTTPConnection(host='geosgb.sgb.gov.br', port=8080) at 0x7ed640e3741"
+    "ms": 123874,
+    "error": "ConnectTimeout: HTTPConnectionPool(host='geosgb.sgb.gov.br', port=8080): Max retries exceeded with url: /downloads/ (Caused by ConnectTimeoutError(<HTTPConnection(host='geosgb.sgb.gov.br', port=8080) at 0x77abdc6c35d"
    }
   },
   "bra_comexstat": {
-   "checked_at": "2026-11-30T17:16:57+00:00",
+   "checked_at": "2026-12-07T17:23:25+00:00",
    "url": {
     "status": 200,
     "final_url": "https://comexstat.mdic.gov.br/",
     "ok": true,
-    "ms": 590,
+    "ms": 546,
     "error": null
    },
    "api_url": {
     "status": 401,
     "final_url": "https://api-comexstat.mdic.gov.br/",
     "ok": false,
-    "ms": 586,
+    "ms": 3034,
     "error": null
    }
   },
   "bra_bndes": {
-   "checked_at": "2026-11-30T17:17:00+00:00",
+   "checked_at": "2026-12-07T17:23:31+00:00",
    "url": {
     "status": 200,
     "final_url": "https://dadosabertos.bndes.gov.br/dataset/operacoes-financiamento",
     "ok": true,
-    "ms": 937,
+    "ms": 1073,
     "error": null
    }
   },
   "bra_cmoc": {
-   "checked_at": "2026-11-30T17:17:02+00:00",
+   "checked_at": "2026-12-07T17:23:33+00:00",
    "url": {
     "status": 200,
     "final_url": "https://en.cmoc.com/html/Business/BRA-Nb-P/",
     "ok": true,
-    "ms": 1158,
+    "ms": 1132,
     "error": null
    }
   },
   "bra_camara_api": {
-   "checked_at": "2026-11-30T17:17:04+00:00",
+   "checked_at": "2026-12-07T17:23:35+00:00",
    "url": {
     "status": 200,
     "final_url": "https://dadosabertos.camara.leg.br/",
     "ok": true,
-    "ms": 1077,
+    "ms": 1247,
     "error": null
    },
    "api_url": {
     "status": 204,
     "final_url": "https://dadosabertos.camara.leg.br/api/v2/",
     "ok": true,
-    "ms": 600,
+    "ms": 726,
     "error": null
    }
   },
   "bra_senado_api": {
-   "checked_at": "2026-11-30T17:17:08+00:00",
+   "checked_at": "2026-12-07T17:23:39+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www12.senado.leg.br/dados-abertos",
     "ok": true,
-    "ms": 1172,
+    "ms": 1414,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://legis.senado.leg.br/dadosabertos/api-docs/swagger-ui/index.html",
     "ok": true,
-    "ms": 1672,
+    "ms": 1677,
     "error": null
    }
   },
   "bra_dou": {
-   "checked_at": "2026-11-30T17:17:12+00:00",
+   "checked_at": "2026-12-07T17:23:44+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.in.gov.br/consulta",
     "ok": false,
-    "ms": 633,
+    "ms": 1932,
     "error": null
    }
   },
   "bra_folha": {
-   "checked_at": "2026-11-30T17:17:14+00:00",
+   "checked_at": "2026-12-07T17:23:47+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.folha.uol.com.br/",
     "ok": true,
-    "ms": 792,
+    "ms": 365,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
     "ok": true,
-    "ms": 789,
+    "ms": 764,
     "error": null
    }
   },
   "bra_estadao": {
-   "checked_at": "2026-11-30T17:17:18+00:00",
+   "checked_at": "2026-12-07T17:23:50+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.estadao.com.br/",
     "ok": true,
-    "ms": 337,
+    "ms": 270,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/geral/?body=%7B%22layout%22:%22google-news%22%7D",
     "ok": true,
-    "ms": 53,
+    "ms": 63,
     "error": null
    }
   },
   "bra_oglobo": {
-   "checked_at": "2026-11-30T17:17:20+00:00",
+   "checked_at": "2026-12-07T17:23:52+00:00",
    "url": {
     "status": 200,
     "final_url": "https://oglobo.globo.com/",
     "ok": true,
-    "ms": 1245,
+    "ms": 1147,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://oglobo.globo.com/rss/oglobo",
     "ok": true,
-    "ms": 125,
+    "ms": 119,
     "error": null
    }
   },
   "bra_valor": {
-   "checked_at": "2026-11-30T17:17:23+00:00",
+   "checked_at": "2026-12-07T17:23:56+00:00",
    "url": {
     "status": 200,
     "final_url": "https://valor.globo.com/",
     "ok": true,
-    "ms": 1367,
+    "ms": 660,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "http://pox.globo.com/rss/valor",
     "ok": true,
-    "ms": 953,
+    "ms": 841,
     "error": null
    }
   },
   "chl_cochilco": {
-   "checked_at": "2026-11-30T17:17:28+00:00",
+   "checked_at": "2026-12-07T17:23:59+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.cochilco.cl/web/anuario-de-estadisticas-del-cobre-y-otros-minerales/",
     "ok": true,
-    "ms": 4422,
+    "ms": 774,
     "error": null
    }
   },
   "chl_sernageomin": {
-   "checked_at": "2026-11-30T17:17:33+00:00",
+   "checked_at": "2026-12-07T17:24:01+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 60106,
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='repositorio.sernageomin.cl', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='repositorio.sernageomin.cl', port=443) at 0x7ed"
+    "ms": 60237,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='repositorio.sernageomin.cl', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='repositorio.sernageomin.cl', port=443) at 0x77a"
    }
   },
   "chl_codelco_enami": {
-   "checked_at": "2026-11-30T17:18:34+00:00",
+   "checked_at": "2026-12-07T17:25:02+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.codelco.com/memorias",
     "ok": true,
-    "ms": 131,
+    "ms": 148,
     "error": null
    }
   },
   "chl_corfo_lithium": {
-   "checked_at": "2026-11-30T17:18:35+00:00",
+   "checked_at": "2026-12-07T17:25:03+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 537,
+    "ms": 679,
     "error": "SSLError: HTTPSConnectionPool(host='www.minmineria.cl', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: u"
    }
   },
   "chl_bcch_api": {
-   "checked_at": "2026-11-30T17:18:37+00:00",
+   "checked_at": "2026-12-07T17:25:05+00:00",
    "url": {
     "status": 200,
     "final_url": "https://si3.bcentral.cl/ErrorPage.html",
     "ok": true,
-    "ms": 905,
+    "ms": 460,
     "error": null
    }
   },
   "chl_aduanas": {
-   "checked_at": "2026-11-30T17:18:39+00:00",
+   "checked_at": "2026-12-07T17:25:07+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.aduana.cl/",
     "ok": false,
-    "ms": 244,
+    "ms": 164,
     "error": null
    }
   },
   "chl_camara": {
-   "checked_at": "2026-11-30T17:18:40+00:00",
+   "checked_at": "2026-12-07T17:25:08+00:00",
    "url": {
     "status": 200,
     "final_url": "https://opendata.camara.cl/",
     "ok": true,
-    "ms": 897,
+    "ms": 710,
     "error": null
    }
   },
   "chl_senado": {
-   "checked_at": "2026-11-30T17:18:42+00:00",
+   "checked_at": "2026-12-07T17:25:09+00:00",
    "url": {
-    "status": 200,
-    "final_url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php",
-    "ok": true,
-    "ms": 2358,
+    "status": 403,
+    "final_url": "https://tramitacion.senado.cl/datos-abiertos-legislativos",
+    "ok": false,
+    "ms": 311,
     "error": null
    }
   },
   "chl_bcn": {
-   "checked_at": "2026-11-30T17:18:45+00:00",
+   "checked_at": "2026-12-07T17:25:11+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.bcn.cl/leychile/",
     "ok": true,
-    "ms": 260,
+    "ms": 282,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://datos.bcn.cl/sparql",
     "ok": true,
-    "ms": 428,
+    "ms": 510,
     "error": null
    }
   },
   "chl_diario_oficial": {
-   "checked_at": "2026-11-30T17:18:48+00:00",
+   "checked_at": "2026-12-07T17:25:14+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.diariooficial.interior.gob.cl/",
     "ok": true,
-    "ms": 1263,
+    "ms": 1329,
     "error": null
    }
   },
   "chl_latercera": {
-   "checked_at": "2026-11-30T17:18:50+00:00",
+   "checked_at": "2026-12-07T17:25:16+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.latercera.com/",
     "ok": true,
-    "ms": 259,
+    "ms": 137,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml",
     "ok": true,
-    "ms": 206,
+    "ms": 113,
     "error": null
    }
   },
   "chl_elmercurio": {
-   "checked_at": "2026-11-30T17:18:53+00:00",
+   "checked_at": "2026-12-07T17:25:18+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.emol.com/",
     "ok": true,
-    "ms": 928,
+    "ms": 2927,
     "error": null
    }
   },
   "chl_biobio": {
-   "checked_at": "2026-11-30T17:18:55+00:00",
+   "checked_at": "2026-12-07T17:25:22+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.biobiochile.cl/",
     "ok": true,
-    "ms": 1192,
+    "ms": 807,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://feeds.feedburner.com/radiobiobio/NNeJ",
     "ok": true,
-    "ms": 121,
+    "ms": 315,
     "error": null
    }
   },
   "chl_ciper": {
-   "checked_at": "2026-11-30T17:18:58+00:00",
+   "checked_at": "2026-12-07T17:25:25+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.ciperchile.cl/",
     "ok": true,
-    "ms": 3124,
+    "ms": 3638,
     "error": null
    }
   },
   "chl_elmostrador": {
-   "checked_at": "2026-11-30T17:19:02+00:00",
+   "checked_at": "2026-12-07T17:25:30+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.elmostrador.cl/",
     "ok": true,
-    "ms": 765,
+    "ms": 810,
     "error": null
    }
   },
   "col_anm_anna": {
-   "checked_at": "2026-11-30T17:19:04+00:00",
+   "checked_at": "2026-12-07T17:25:32+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.anm.gov.co/anna-mineria",
     "ok": true,
-    "ms": 464,
+    "ms": 485,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.datos.gov.co/resource/si2v-pbq5.json",
     "ok": true,
-    "ms": 5748,
+    "ms": 805,
     "error": null
    }
   },
   "col_sgc": {
-   "checked_at": "2026-11-30T17:19:12+00:00",
+   "checked_at": "2026-12-07T17:25:35+00:00",
    "url": {
     "status": 200,
     "final_url": "https://datos.sgc.gov.co/",
     "ok": true,
-    "ms": 237,
+    "ms": 231,
     "error": null
    }
   },
   "col_upme_simco": {
-   "checked_at": "2026-11-30T17:19:13+00:00",
+   "checked_at": "2026-12-07T17:25:36+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.upme.gov.co/simco/",
     "ok": true,
-    "ms": 5657,
+    "ms": 5789,
     "error": null
    }
   },
   "col_dane_exports": {
-   "checked_at": "2026-11-30T17:19:20+00:00",
+   "checked_at": "2026-12-07T17:25:43+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.dane.gov.co/",
     "ok": true,
-    "ms": 833,
+    "ms": 865,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://microdatos.dane.gov.co/index.php/catalog/859",
     "ok": true,
-    "ms": 436,
+    "ms": 392,
     "error": null
    }
   },
   "col_camara": {
-   "checked_at": "2026-11-30T17:19:23+00:00",
+   "checked_at": "2026-12-07T17:25:46+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.camara.gov.co/proyectos-de-ley",
     "ok": true,
-    "ms": 206,
+    "ms": 250,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.datos.gov.co/resource/kcxp-nxum.json",
     "ok": true,
-    "ms": 559,
+    "ms": 609,
     "error": null
    }
   },
   "col_senado": {
-   "checked_at": "2026-11-30T17:19:26+00:00",
+   "checked_at": "2026-12-07T17:25:49+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.senado.gov.co/",
     "ok": true,
-    "ms": 1069,
+    "ms": 939,
     "error": null
    }
   },
   "col_gaceta_congreso": {
-   "checked_at": "2026-11-30T17:19:28+00:00",
+   "checked_at": "2026-12-07T17:25:51+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.imprenta.gov.co/",
     "ok": true,
-    "ms": 2067,
+    "ms": 147,
     "error": null
    }
   },
   "col_congreso_visible": {
-   "checked_at": "2026-11-30T17:19:31+00:00",
+   "checked_at": "2026-12-07T17:25:52+00:00",
    "url": {
     "status": 200,
     "final_url": "https://congresovisible.uniandes.edu.co/",
     "ok": true,
-    "ms": 2849,
+    "ms": 3609,
     "error": null
    }
   },
   "col_eltiempo": {
-   "checked_at": "2026-11-30T17:19:35+00:00",
+   "checked_at": "2026-12-07T17:25:57+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.eltiempo.com/",
     "ok": true,
-    "ms": 155,
+    "ms": 116,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.eltiempo.com/rss/colombia.xml",
     "ok": true,
-    "ms": 5,
+    "ms": 9,
     "error": null
    }
   },
   "col_elespectador": {
-   "checked_at": "2026-11-30T17:19:37+00:00",
+   "checked_at": "2026-12-07T17:25:59+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.elespectador.com/",
     "ok": true,
-    "ms": 1373,
+    "ms": 44,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.elespectador.com/arc/outboundfeeds/discover/",
     "ok": true,
-    "ms": 7,
+    "ms": 9,
     "error": null
    }
   },
   "col_semana": {
-   "checked_at": "2026-11-30T17:19:41+00:00",
+   "checked_at": "2026-12-07T17:26:01+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.semana.com/",
     "ok": true,
-    "ms": 244,
+    "ms": 274,
     "error": null
    }
   },
   "col_lasillavacia": {
-   "checked_at": "2026-11-30T17:19:42+00:00",
+   "checked_at": "2026-12-07T17:26:02+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.lasillavacia.com/",
     "ok": true,
-    "ms": 60,
+    "ms": 55,
     "error": null
    }
   },
   "ecu_cadastre": {
-   "checked_at": "2026-11-30T17:19:43+00:00",
+   "checked_at": "2026-12-07T17:26:03+00:00",
    "url": {
     "status": 200,
     "final_url": "https://geovisorm.controlrecursosyenergia.gob.ec/arcgis/rest/services/Concesiones/CatastroMineroNacional1/MapServer/0",
     "ok": true,
-    "ms": 1193,
+    "ms": 1388,
     "error": null
    }
   },
   "ecu_bce_mining_report": {
-   "checked_at": "2026-11-30T17:19:45+00:00",
+   "checked_at": "2026-12-07T17:26:06+00:00",
    "url": {
     "status": 200,
     "final_url": "https://contenido.bce.fin.ec/",
     "ok": true,
-    "ms": 958,
+    "ms": 698,
     "error": null
    },
    "api_url": {
     "status": 403,
     "final_url": "https://datosabiertos.gob.ec/dataset/?organization=banco-central-del-ecuador",
     "ok": false,
-    "ms": 835,
+    "ms": 1274,
     "error": null
    }
   },
   "ecu_enami": {
-   "checked_at": "2026-11-30T17:19:49+00:00",
+   "checked_at": "2026-12-07T17:26:10+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.enamiep.gob.ec/",
     "ok": true,
-    "ms": 3106,
+    "ms": 1333,
     "error": null
    }
   },
   "ecu_asamblea": {
-   "checked_at": "2026-11-30T17:19:53+00:00",
+   "checked_at": "2026-12-07T17:26:12+00:00",
    "url": {
     "status": 200,
     "final_url": "https://leyes.asambleanacional.gob.ec/index.html",
     "ok": true,
-    "ms": 1229,
+    "ms": 2145,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://datos.asambleanacional.gob.ec/votaciones",
     "ok": true,
-    "ms": 1244,
+    "ms": 1437,
     "error": null
    }
   },
   "ecu_registro_oficial": {
-   "checked_at": "2026-11-30T17:19:57+00:00",
+   "checked_at": "2026-12-07T17:26:18+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.registroficial.gob.ec/",
     "ok": true,
-    "ms": 976,
+    "ms": 761,
     "error": null
    }
   },
   "ecu_eluniverso": {
-   "checked_at": "2026-11-30T17:19:59+00:00",
+   "checked_at": "2026-12-07T17:26:19+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.eluniverso.com/",
     "ok": true,
-    "ms": 368,
+    "ms": 266,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml",
     "ok": true,
-    "ms": 46,
+    "ms": 64,
     "error": null
    }
   },
   "ecu_elcomercio": {
-   "checked_at": "2026-11-30T17:20:02+00:00",
+   "checked_at": "2026-12-07T17:26:22+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.elcomercio.com/",
     "ok": true,
-    "ms": 204,
+    "ms": 182,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.elcomercio.com/feed/",
     "ok": true,
-    "ms": 28,
+    "ms": 29,
     "error": null
    }
   },
   "ecu_primicias": {
-   "checked_at": "2026-11-30T17:20:04+00:00",
+   "checked_at": "2026-12-07T17:26:24+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.primicias.ec/",
     "ok": true,
-    "ms": 517,
+    "ms": 520,
     "error": null
    }
   },
   "ecu_gk": {
-   "checked_at": "2026-11-30T17:20:06+00:00",
+   "checked_at": "2026-12-07T17:26:25+00:00",
    "url": {
     "status": 200,
     "final_url": "https://gk.city/",
     "ok": true,
-    "ms": 160,
+    "ms": 106,
     "error": null
    }
   },
   "guy_ggmc": {
-   "checked_at": "2026-11-30T17:20:07+00:00",
+   "checked_at": "2026-12-07T17:26:26+00:00",
    "url": {
     "status": 404,
     "final_url": "https://www.ggmc.gov.gy/ggmc_web/wp-content/uploads/2025/07/Commodities-Table-1979-2024-Updated.csv",
     "ok": false,
-    "ms": 361,
+    "ms": 91,
     "error": null
    }
   },
   "guy_bos_trade": {
-   "checked_at": "2026-11-30T17:20:08+00:00",
+   "checked_at": "2026-12-07T17:26:28+00:00",
    "url": {
     "status": 403,
     "final_url": "https://statisticsguyana.gov.gy/subjects/external-trade/",
@@ -1242,1171 +1242,1171 @@
    }
   },
   "guy_eiti": {
-   "checked_at": "2026-11-30T17:20:09+00:00",
+   "checked_at": "2026-12-07T17:26:29+00:00",
    "url": {
     "status": 200,
     "final_url": "https://eiti.gy/",
     "ok": true,
-    "ms": 936,
+    "ms": 655,
     "error": null
    }
   },
   "guy_parliament": {
-   "checked_at": "2026-11-30T17:20:11+00:00",
+   "checked_at": "2026-12-07T17:26:31+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.parliament.gov.gy/chamber-business/hansard",
     "ok": true,
-    "ms": 195,
+    "ms": 707,
     "error": null
    }
   },
   "guy_stabroek": {
-   "checked_at": "2026-11-30T17:20:13+00:00",
+   "checked_at": "2026-12-07T17:26:32+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.stabroeknews.com/",
     "ok": true,
-    "ms": 66,
+    "ms": 109,
     "error": null
    }
   },
   "guy_kaieteur": {
-   "checked_at": "2026-11-30T17:20:14+00:00",
+   "checked_at": "2026-12-07T17:26:33+00:00",
    "url": {
-    "status": 200,
+    "status": 403,
     "final_url": "https://kaieteurnewsonline.com/",
-    "ok": true,
-    "ms": 162,
+    "ok": false,
+    "ms": 136,
     "error": null
    }
   },
   "guy_chronicle": {
-   "checked_at": "2026-11-30T17:20:15+00:00",
+   "checked_at": "2026-12-07T17:26:34+00:00",
    "url": {
     "status": 307,
     "final_url": "https://guyanachronicle.com/",
     "ok": true,
-    "ms": 1215,
+    "ms": 2049,
     "error": null
    }
   },
   "guy_demerara_waves": {
-   "checked_at": "2026-11-30T17:20:17+00:00",
+   "checked_at": "2026-12-07T17:26:38+00:00",
    "url": {
     "status": 200,
     "final_url": "https://demerarawaves.com/",
     "ok": true,
-    "ms": 396,
+    "ms": 506,
     "error": null
    }
   },
   "pry_bcp_sicex": {
-   "checked_at": "2026-11-30T17:20:18+00:00",
+   "checked_at": "2026-12-07T17:26:39+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.bcp.gov.py/en/comercio-externo-comex-mensual",
     "ok": false,
-    "ms": 5096,
+    "ms": 533,
     "error": null
    }
   },
   "pry_ine": {
-   "checked_at": "2026-11-30T17:20:24+00:00",
+   "checked_at": "2026-12-07T17:26:41+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.datos.gov.py/group/instituto-nacional-de-estadistica-ine",
     "ok": true,
-    "ms": 3081,
+    "ms": 725,
     "error": null
    }
   },
   "pry_mines": {
-   "checked_at": "2026-11-30T17:20:29+00:00",
+   "checked_at": "2026-12-07T17:26:42+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 665,
+    "ms": 522,
     "error": "ConnectionError: HTTPSConnectionPool(host='www.ssme.gov.py', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.ssme.gov.py', port=443): Failed to resolve 'www.ssme.g"
    }
   },
   "pry_silpy": {
-   "checked_at": "2026-11-30T17:20:30+00:00",
+   "checked_at": "2026-12-07T17:26:44+00:00",
    "url": {
-    "status": null,
-    "final_url": null,
-    "ok": false,
-    "ms": 60662,
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='silpy.congreso.gov.py', port=443): Max retries exceeded with url: /web/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='silpy.congreso.gov.py', port=443) at 0x7ed640e58"
+    "status": 200,
+    "final_url": "https://silpy.congreso.gov.py/web/",
+    "ok": true,
+    "ms": 921,
+    "error": null
    },
    "api_url": {
-    "status": null,
-    "final_url": null,
-    "ok": false,
-    "ms": 60612,
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='datos.congreso.gov.py', port=443): Max retries exceeded with url: /opendata/api (Caused by ConnectTimeoutError(<HTTPSConnection(host='datos.congreso.gov.py', port=443) at 0x7"
+    "status": 200,
+    "final_url": "https://datos.congreso.gov.py/opendata/api",
+    "ok": true,
+    "ms": 1386,
+    "error": null
    }
   },
   "pry_gaceta": {
-   "checked_at": "2026-11-30T17:22:34+00:00",
+   "checked_at": "2026-12-07T17:26:48+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.gacetaoficial.gov.py/",
     "ok": true,
-    "ms": 618,
+    "ms": 1365,
     "error": null
    }
   },
   "pry_abc": {
-   "checked_at": "2026-11-30T17:22:35+00:00",
+   "checked_at": "2026-12-07T17:26:50+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.abc.com.py/",
     "ok": true,
-    "ms": 569,
+    "ms": 272,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
     "ok": true,
-    "ms": 49,
+    "ms": 109,
     "error": null
    }
   },
   "pry_ultimahora": {
-   "checked_at": "2026-11-30T17:22:38+00:00",
+   "checked_at": "2026-12-07T17:26:53+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.ultimahora.com/",
     "ok": true,
-    "ms": 476,
+    "ms": 659,
     "error": null
    }
   },
   "pry_lanacion": {
-   "checked_at": "2026-11-30T17:22:39+00:00",
+   "checked_at": "2026-12-07T17:26:55+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.lanacion.com.py/",
     "ok": true,
-    "ms": 670,
+    "ms": 276,
     "error": null
    }
   },
   "per_minem_bem": {
-   "checked_at": "2026-11-30T17:22:41+00:00",
+   "checked_at": "2026-12-07T17:26:56+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.gob.pe/institucion/minem/colecciones/6-boletin-estadistico-minero",
     "ok": true,
-    "ms": 1323,
+    "ms": 804,
     "error": null
    }
   },
   "per_ingemmet_geocatmin": {
-   "checked_at": "2026-11-30T17:22:43+00:00",
+   "checked_at": "2026-12-07T17:26:58+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 2224,
+    "ms": 989,
     "error": "SSLError: HTTPSConnectionPool(host='geocatmin.ingemmet.gob.pe', port=443): Max retries exceeded with url: /geocatmin/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificat"
    }
   },
   "per_sunat_aduanet": {
-   "checked_at": "2026-11-30T17:22:46+00:00",
+   "checked_at": "2026-12-07T17:27:00+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/boletines.html",
     "ok": true,
-    "ms": 966,
+    "ms": 818,
     "error": null
    }
   },
   "per_bcrp_api": {
-   "checked_at": "2026-11-30T17:22:48+00:00",
+   "checked_at": "2026-12-07T17:27:01+00:00",
    "url": {
     "status": 200,
     "final_url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/",
     "ok": true,
-    "ms": 680,
+    "ms": 710,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/ayuda/api",
     "ok": true,
-    "ms": 280,
+    "ms": 336,
     "error": null
    }
   },
   "per_defensoria_conflictos": {
-   "checked_at": "2026-11-30T17:22:51+00:00",
+   "checked_at": "2026-12-07T17:27:04+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.defensoria.gob.pe/",
     "ok": true,
-    "ms": 1077,
+    "ms": 1066,
     "error": null
    }
   },
   "per_proinversion_inei": {
-   "checked_at": "2026-11-30T17:22:53+00:00",
+   "checked_at": "2026-12-07T17:27:07+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 61466,
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.proinversion.gob.pe', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proinversion.gob.pe', port=443) at 0x7ed640fe0"
+    "ms": 60539,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.proinversion.gob.pe', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.proinversion.gob.pe', port=443) at 0x77abdc520"
    }
   },
   "per_apn_ositran": {
-   "checked_at": "2026-11-30T17:23:56+00:00",
+   "checked_at": "2026-12-07T17:28:08+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.gob.pe/apn",
     "ok": true,
-    "ms": 887,
+    "ms": 535,
     "error": null
    }
   },
   "per_congreso_spley": {
-   "checked_at": "2026-11-30T17:23:58+00:00",
+   "checked_at": "2026-12-07T17:28:10+00:00",
    "url": {
     "status": 200,
     "final_url": "https://wb2server.congreso.gob.pe/spley-portal/",
     "ok": true,
-    "ms": 1046,
+    "ms": 800,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://wb2server.congreso.gob.pe/spley-portal-service",
     "ok": false,
-    "ms": 470,
+    "ms": 556,
     "error": null
    }
   },
   "per_elperuano": {
-   "checked_at": "2026-11-30T17:24:01+00:00",
+   "checked_at": "2026-12-07T17:28:13+00:00",
    "url": {
     "status": 200,
-    "final_url": "https://busquedas.elperuano.pe/?ci=full&fecha=20261130",
+    "final_url": "https://busquedas.elperuano.pe/?ci=full&fecha=20261207",
     "ok": true,
-    "ms": 975,
+    "ms": 1743,
     "error": null
    },
    "api_url": {
     "status": 418,
     "final_url": "https://www.datosabiertos.gob.pe/dataset/sistematizaci%C3%B3n-de-normas-legales-en-el-sistema-peruano-de-informaci%C3%B3n-jur%C3%ADdica-spij-desde",
     "ok": false,
-    "ms": 917,
+    "ms": 823,
     "error": null
    }
   },
   "per_elcomercio": {
-   "checked_at": "2026-11-30T17:24:05+00:00",
+   "checked_at": "2026-12-07T17:28:18+00:00",
    "url": {
     "status": 200,
     "final_url": "https://elcomercio.pe/",
     "ok": true,
-    "ms": 270,
+    "ms": 227,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
     "ok": true,
-    "ms": 91,
+    "ms": 89,
     "error": null
    }
   },
   "per_larepublica": {
-   "checked_at": "2026-11-30T17:24:08+00:00",
+   "checked_at": "2026-12-07T17:28:20+00:00",
    "url": {
     "status": 200,
     "final_url": "https://larepublica.pe/",
     "ok": true,
-    "ms": 336,
+    "ms": 71,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://larepublica.pe/rss/home.xml",
     "ok": true,
-    "ms": 132,
+    "ms": 75,
     "error": null
    }
   },
   "per_gestion": {
-   "checked_at": "2026-11-30T17:24:10+00:00",
+   "checked_at": "2026-12-07T17:28:22+00:00",
    "url": {
     "status": 200,
     "final_url": "https://gestion.pe/",
     "ok": true,
-    "ms": 443,
+    "ms": 209,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
     "ok": true,
-    "ms": 201,
+    "ms": 75,
     "error": null
    }
   },
   "per_ojopublico": {
-   "checked_at": "2026-11-30T17:24:13+00:00",
+   "checked_at": "2026-12-07T17:28:24+00:00",
    "url": {
     "status": 200,
     "final_url": "https://ojo-publico.com/",
     "ok": true,
-    "ms": 388,
+    "ms": 349,
     "error": null
    }
   },
   "per_idl_reporteros": {
-   "checked_at": "2026-11-30T17:24:14+00:00",
+   "checked_at": "2026-12-07T17:28:26+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.idl-reporteros.pe/",
     "ok": true,
-    "ms": 5136,
+    "ms": 1768,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.idl-reporteros.pe/feed/",
     "ok": true,
-    "ms": 367,
+    "ms": 379,
     "error": null
    }
   },
   "sur_abs_trade": {
-   "checked_at": "2026-11-30T17:24:22+00:00",
+   "checked_at": "2026-12-07T17:28:30+00:00",
    "url": {
     "status": 200,
     "final_url": "https://statistics-suriname.org/meta-data/economic-division/trade-statistics/",
     "ok": true,
-    "ms": 850,
+    "ms": 390,
     "error": null
    }
   },
   "sur_eiti": {
-   "checked_at": "2026-11-30T17:24:23+00:00",
+   "checked_at": "2026-12-07T17:28:31+00:00",
    "url": {
     "status": 200,
     "final_url": "https://eitisuriname-new.gov.sr/",
     "ok": true,
-    "ms": 5249,
+    "ms": 4819,
     "error": null
    }
   },
   "sur_natural_resources": {
-   "checked_at": "2026-11-30T17:24:30+00:00",
+   "checked_at": "2026-12-07T17:28:37+00:00",
    "url": {
     "status": 200,
     "final_url": "https://gov.sr/",
     "ok": true,
-    "ms": 294,
+    "ms": 2421,
     "error": null
    }
   },
   "sur_dna": {
-   "checked_at": "2026-11-30T17:24:31+00:00",
+   "checked_at": "2026-12-07T17:28:40+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.dna.sr/",
     "ok": true,
-    "ms": 731,
+    "ms": 648,
     "error": null
    }
   },
   "sur_dwt": {
-   "checked_at": "2026-11-30T17:24:33+00:00",
+   "checked_at": "2026-12-07T17:28:42+00:00",
    "url": {
     "status": 200,
     "final_url": "https://dwtonline.com/",
     "ok": true,
-    "ms": 250,
+    "ms": 302,
     "error": null
    }
   },
   "sur_starnieuws": {
-   "checked_at": "2026-11-30T17:24:34+00:00",
+   "checked_at": "2026-12-07T17:28:43+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.starnieuws.com/",
     "ok": true,
-    "ms": 104,
+    "ms": 226,
     "error": null
    }
   },
   "ury_uruguayxxi": {
-   "checked_at": "2026-11-30T17:24:35+00:00",
+   "checked_at": "2026-12-07T17:28:45+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.uruguayxxi.gub.uy/es/centro-informacion/exportaciones/",
     "ok": true,
-    "ms": 1032,
+    "ms": 369,
     "error": null
    }
   },
   "ury_bcu": {
-   "checked_at": "2026-11-30T17:24:37+00:00",
+   "checked_at": "2026-12-07T17:28:46+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 1305,
+    "ms": 1914,
     "error": "SSLError: HTTPSConnectionPool(host='www.bcu.gub.uy', port=443): Max retries exceeded with url: /Estadisticas-e-Indicadores/Paginas/Comercio-Exterior.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C"
    }
   },
   "ury_dinamige": {
-   "checked_at": "2026-11-30T17:24:39+00:00",
+   "checked_at": "2026-12-07T17:28:49+00:00",
    "url": {
     "status": 200,
     "final_url": "https://visualizadorgeominero.dinamige.gub.uy/Dinamige_MVC2/",
     "ok": true,
-    "ms": 1367,
+    "ms": 1212,
     "error": null
    }
   },
   "ury_parlamento": {
-   "checked_at": "2026-11-30T17:24:42+00:00",
+   "checked_at": "2026-12-07T17:28:51+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 548,
+    "ms": 500,
     "error": "TooManyRedirects: Exceeded 30 redirects."
    },
    "api_url": {
     "status": 200,
     "final_url": "https://catalogodatos.gub.uy/organization/parlamento-uruguayo",
     "ok": true,
-    "ms": 1893,
+    "ms": 1649,
     "error": null
    }
   },
   "ury_elpais": {
-   "checked_at": "2026-11-30T17:24:46+00:00",
+   "checked_at": "2026-12-07T17:28:55+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.elpais.com.uy/",
     "ok": false,
-    "ms": 489,
+    "ms": 237,
     "error": null
    }
   },
   "ury_elobservador": {
-   "checked_at": "2026-11-30T17:24:48+00:00",
+   "checked_at": "2026-12-07T17:28:56+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.elobservador.com.uy/estados-unidos",
     "ok": true,
-    "ms": 349,
+    "ms": 415,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://www.elobservador.com.uy/rss/pages/home.xml",
     "ok": true,
-    "ms": 44,
+    "ms": 21,
     "error": null
    }
   },
   "ury_ladiaria": {
-   "checked_at": "2026-11-30T17:24:50+00:00",
+   "checked_at": "2026-12-07T17:28:59+00:00",
    "url": {
     "status": 200,
     "final_url": "https://ladiaria.com.uy/",
     "ok": true,
-    "ms": 429,
+    "ms": 265,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://ladiaria.com.uy/feeds/articulos/",
     "ok": true,
-    "ms": 194,
+    "ms": 219,
     "error": null
    }
   },
   "ury_busqueda": {
-   "checked_at": "2026-11-30T17:24:53+00:00",
+   "checked_at": "2026-12-07T17:29:01+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.busqueda.com.uy/",
     "ok": true,
-    "ms": 328,
+    "ms": 582,
     "error": null
    }
   },
   "ven_min_mineria": {
-   "checked_at": "2026-11-30T17:24:54+00:00",
+   "checked_at": "2026-12-07T17:29:03+00:00",
    "url": {
     "status": 200,
     "final_url": "https://desarrollominero.gob.ve/",
     "ok": true,
-    "ms": 3525,
+    "ms": 691,
     "error": null
    }
   },
   "ven_bcv": {
-   "checked_at": "2026-11-30T17:24:59+00:00",
+   "checked_at": "2026-12-07T17:29:05+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 668,
+    "ms": 1287,
     "error": "SSLError: HTTPSConnectionPool(host='www.bcv.org.ve', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unab"
    }
   },
   "ven_comtrade_mirror": {
-   "checked_at": "2026-11-30T17:25:00+00:00",
+   "checked_at": "2026-12-07T17:29:07+00:00",
    "url": {
     "status": 200,
     "final_url": "https://comtrade.un.org/en/",
     "ok": true,
-    "ms": 1298,
+    "ms": 1068,
     "error": null
    }
   },
   "ven_transparencia": {
-   "checked_at": "2026-11-30T17:25:03+00:00",
+   "checked_at": "2026-12-07T17:29:09+00:00",
    "url": {
     "status": 200,
     "final_url": "https://transparenciave.org/economias-ilicitas/",
     "ok": true,
-    "ms": 399,
+    "ms": 677,
     "error": null
    }
   },
   "ven_sos_orinoco": {
-   "checked_at": "2026-11-30T17:25:04+00:00",
+   "checked_at": "2026-12-07T17:29:11+00:00",
    "url": {
     "status": 200,
     "final_url": "https://sosorinoco.org/en/reports/",
     "ok": true,
-    "ms": 64,
+    "ms": 1763,
     "error": null
    }
   },
   "ven_an_chavista": {
-   "checked_at": "2026-11-30T17:25:05+00:00",
+   "checked_at": "2026-12-07T17:29:13+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 17072,
+    "ms": 20036,
     "error": "ConnectionError: HTTPSConnectionPool(host='www.asambleanacional.gob.ve', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.asambleanacional.gob.ve', port=443): Faile"
    }
   },
   "ven_an_2015": {
-   "checked_at": "2026-11-30T17:25:23+00:00",
+   "checked_at": "2026-12-07T17:29:35+00:00",
    "url": {
-    "status": 403,
-    "final_url": "https://freshindianfood.com/dallas-menu/",
-    "ok": false,
-    "ms": 3368,
+    "status": 200,
+    "final_url": "https://www.saktitogel.net/m/index.php",
+    "ok": true,
+    "ms": 4055,
     "error": null
    }
   },
   "ven_efectococuyo": {
-   "checked_at": "2026-11-30T17:25:27+00:00",
+   "checked_at": "2026-12-07T17:29:40+00:00",
    "url": {
     "status": 403,
     "final_url": "https://efectococuyo.com/",
     "ok": false,
-    "ms": 85,
+    "ms": 74,
     "error": null
    }
   },
   "ven_elpitazo": {
-   "checked_at": "2026-11-30T17:25:29+00:00",
+   "checked_at": "2026-12-07T17:29:41+00:00",
    "url": {
     "status": 200,
     "final_url": "https://elpitazo.net/",
     "ok": true,
-    "ms": 122,
+    "ms": 117,
     "error": null
    }
   },
   "ven_talcual": {
-   "checked_at": "2026-11-30T17:25:30+00:00",
+   "checked_at": "2026-12-07T17:29:42+00:00",
    "url": {
     "status": 403,
     "final_url": "https://talcualdigital.com/",
     "ok": false,
-    "ms": 107,
+    "ms": 242,
     "error": null
    }
   },
   "ven_runrunes": {
-   "checked_at": "2026-11-30T17:25:31+00:00",
+   "checked_at": "2026-12-07T17:29:43+00:00",
    "url": {
     "status": 200,
     "final_url": "https://runrun.es/",
     "ok": true,
-    "ms": 2330,
+    "ms": 449,
     "error": null
    }
   },
   "doe_critical_materials": {
-   "checked_at": "2026-11-30T17:25:34+00:00",
+   "checked_at": "2026-12-07T17:29:44+00:00",
    "url": {
     "status": 200,
     "final_url": "https://unblock.federalregister.gov",
     "ok": true,
-    "ms": 344,
+    "ms": 92,
     "error": null
    }
   },
   "us_census_trade": {
-   "checked_at": "2026-11-30T17:25:35+00:00",
+   "checked_at": "2026-12-07T17:29:46+00:00",
    "url": {
     "status": 200,
     "final_url": "https://usatradeonline.census.gov/",
     "ok": true,
-    "ms": 432,
+    "ms": 230,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://api.census.gov/data/timeseries/intltrade/",
     "ok": true,
-    "ms": 188,
+    "ms": 149,
     "error": null
    }
   },
   "dfc_projects": {
-   "checked_at": "2026-11-30T17:25:38+00:00",
+   "checked_at": "2026-12-07T17:29:48+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.dfc.gov/what-we-do/active-projects",
     "ok": true,
-    "ms": 113,
+    "ms": 49,
     "error": null
    }
   },
   "exim_authorizations": {
-   "checked_at": "2026-11-30T17:25:39+00:00",
+   "checked_at": "2026-12-07T17:29:49+00:00",
    "url": {
     "status": 200,
     "final_url": "https://catalog.data.gov/",
     "ok": true,
-    "ms": 205,
+    "ms": 200,
     "error": null
    }
   },
   "usaspending": {
-   "checked_at": "2026-11-30T17:25:40+00:00",
+   "checked_at": "2026-12-07T17:29:50+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.usaspending.gov/",
     "ok": true,
-    "ms": 548,
+    "ms": 235,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://api.usaspending.gov/api/v2/",
     "ok": false,
-    "ms": 447,
+    "ms": 404,
     "error": null
    }
   },
   "state_msp_forge": {
-   "checked_at": "2026-11-30T17:25:43+00:00",
+   "checked_at": "2026-12-07T17:29:53+00:00",
    "url": {
-    "status": 200,
+    "status": 403,
     "final_url": "https://2021-2025.state.gov/minerals-security-partnership/",
-    "ok": true,
-    "ms": 261,
+    "ok": false,
+    "ms": 108,
     "error": null
    }
   },
   "us_embassies": {
-   "checked_at": "2026-11-30T17:25:45+00:00",
+   "checked_at": "2026-12-07T17:29:54+00:00",
    "url": {
     "status": 403,
     "final_url": "https://ar.usembassy.gov/news/",
     "ok": false,
-    "ms": 339,
+    "ms": 206,
     "error": null
    }
   },
   "congress_gov": {
-   "checked_at": "2026-11-30T17:25:46+00:00",
+   "checked_at": "2026-12-07T17:29:55+00:00",
    "url": {
     "status": 200,
     "final_url": "https://api.congress.gov/",
     "ok": true,
-    "ms": 508,
+    "ms": 515,
     "error": null
    },
    "api_url": {
     "status": 403,
     "final_url": "https://api.congress.gov/v3",
     "ok": false,
-    "ms": 370,
+    "ms": 427,
     "error": null
    }
   },
   "federal_register": {
-   "checked_at": "2026-11-30T17:25:49+00:00",
+   "checked_at": "2026-12-07T17:29:58+00:00",
    "url": {
     "status": 200,
     "final_url": "https://unblock.federalregister.gov",
     "ok": true,
-    "ms": 134,
+    "ms": 103,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://www.federalregister.gov/api/v1",
     "ok": false,
-    "ms": 234,
+    "ms": 53,
     "error": null
    }
   },
   "us_state_press": {
-   "checked_at": "2026-11-30T17:25:51+00:00",
+   "checked_at": "2026-12-07T17:30:00+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.state.gov/",
     "ok": false,
-    "ms": 331,
+    "ms": 161,
     "error": null
    },
    "api_url": {
     "status": 403,
     "final_url": "https://www.state.gov/rss-feed/press-releases/feed/",
     "ok": false,
-    "ms": 174,
+    "ms": 120,
     "error": null
    }
   },
   "us_treasury_press": {
-   "checked_at": "2026-11-30T17:25:54+00:00",
+   "checked_at": "2026-12-07T17:30:03+00:00",
    "url": {
     "status": 200,
     "final_url": "https://home.treasury.gov/",
     "ok": true,
-    "ms": 10190,
+    "ms": 121,
     "error": null
    },
    "api_url": {
-    "status": null,
-    "final_url": null,
+    "status": 404,
+    "final_url": "https://home.treasury.gov/news/press-releases/rss",
     "ok": false,
-    "ms": 60256,
-    "error": "ConnectionError: HTTPSConnectionPool(host='home.treasury.gov', port=443): Max retries exceeded with url: /news/press-releases/rss (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='home.treasury.gov', port=443): R"
+    "ms": 83,
+    "error": null
    }
   },
   "ustr_press": {
-   "checked_at": "2026-11-30T17:27:06+00:00",
+   "checked_at": "2026-12-07T17:30:05+00:00",
    "url": {
     "status": 200,
     "final_url": "https://ustr.gov/",
     "ok": true,
-    "ms": 119,
+    "ms": 62,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/rss",
     "ok": false,
-    "ms": 195,
+    "ms": 189,
     "error": null
    }
   },
   "dfc_press": {
-   "checked_at": "2026-11-30T17:27:09+00:00",
+   "checked_at": "2026-12-07T17:30:07+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.dfc.gov/",
     "ok": true,
-    "ms": 85,
+    "ms": 39,
     "error": null
    },
    "api_url": {
     "status": 404,
     "final_url": "https://www.dfc.gov/media/press-releases/rss",
     "ok": false,
-    "ms": 503,
+    "ms": 531,
     "error": null
    }
   },
   "mofcom_ofdi_bulletin": {
-   "checked_at": "2026-11-30T17:27:11+00:00",
+   "checked_at": "2026-12-07T17:30:10+00:00",
    "url": {
     "status": 200,
     "final_url": "https://fec.mofcom.gov.cn:443/",
     "ok": true,
-    "ms": 3517,
+    "ms": 2261,
     "error": null
    }
   },
   "gacc_customs": {
-   "checked_at": "2026-11-30T17:27:16+00:00",
+   "checked_at": "2026-12-07T17:30:13+00:00",
    "url": {
     "status": null,
     "final_url": null,
     "ok": false,
-    "ms": 3015,
+    "ms": 2105,
     "error": "SSLError: HTTPSConnectionPool(host='stats.customs.gov.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed"
    }
   },
   "mofcom_export_controls": {
-   "checked_at": "2026-11-30T17:27:20+00:00",
+   "checked_at": "2026-12-07T17:30:16+00:00",
    "url": {
     "status": 200,
     "final_url": "http://www.mofcom.gov.cn/",
     "ok": true,
-    "ms": 322,
+    "ms": 1624,
     "error": null
    }
   },
   "cn_embassies": {
-   "checked_at": "2026-11-30T17:27:21+00:00",
+   "checked_at": "2026-12-07T17:30:19+00:00",
    "url": {
     "status": 200,
     "final_url": "https://ar.china-embassy.gov.cn/esp/sgxw/",
     "ok": true,
-    "ms": 1173,
+    "ms": 1010,
     "error": null
    }
   },
   "xinhua_es": {
-   "checked_at": "2026-11-30T17:27:23+00:00",
+   "checked_at": "2026-12-07T17:30:21+00:00",
    "url": {
     "status": 200,
     "final_url": "http://spanish.xinhuanet.com/",
     "ok": true,
-    "ms": 1079,
+    "ms": 884,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "http://spanish.xinhuanet.com/rss/rss.html",
     "ok": true,
-    "ms": 1458,
+    "ms": 475,
     "error": null
    }
   },
   "peoples_daily_es": {
-   "checked_at": "2026-11-30T17:27:28+00:00",
+   "checked_at": "2026-12-07T17:30:24+00:00",
    "url": {
     "status": 200,
     "final_url": "http://spanish.people.com.cn/",
     "ok": true,
-    "ms": 1379,
+    "ms": 923,
     "error": null
    }
   },
   "cgtn_es": {
-   "checked_at": "2026-11-30T17:27:30+00:00",
+   "checked_at": "2026-12-07T17:30:26+00:00",
    "url": {
     "status": 200,
     "final_url": "https://espanol.cgtn.com/",
     "ok": true,
-    "ms": 462,
+    "ms": 770,
     "error": null
    }
   },
   "bu_codf": {
-   "checked_at": "2026-11-30T17:27:32+00:00",
+   "checked_at": "2026-12-07T17:30:28+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.bu.edu/gdp/chinas-overseas-development-finance/",
     "ok": true,
-    "ms": 435,
+    "ms": 302,
     "error": null
    }
   },
   "bu_iad_cllac": {
-   "checked_at": "2026-11-30T17:27:33+00:00",
+   "checked_at": "2026-12-07T17:30:29+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.bu.edu/gdp/china-latin-america-finance-database-data-download/",
     "ok": true,
-    "ms": 115,
+    "ms": 225,
     "error": null
    }
   },
   "aiddata_gcdf": {
-   "checked_at": "2026-11-30T17:27:34+00:00",
+   "checked_at": "2026-12-07T17:30:30+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.aiddata.org/data/aiddatas-global-chinese-development-finance-dataset-version-3-0",
     "ok": true,
-    "ms": 271,
+    "ms": 100,
     "error": null
    }
   },
   "aei_cgit": {
-   "checked_at": "2026-11-30T17:27:35+00:00",
+   "checked_at": "2026-12-07T17:30:31+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.aei.org/china-global-investment-tracker/",
     "ok": false,
-    "ms": 137,
+    "ms": 349,
     "error": null
    }
   },
   "redalc_china_monitor": {
-   "checked_at": "2026-11-30T17:27:36+00:00",
+   "checked_at": "2026-12-07T17:30:33+00:00",
    "url": {
     "status": 200,
     "final_url": "https://redalc-china.org/monitor/",
     "ok": true,
-    "ms": 3997,
+    "ms": 4185,
     "error": null
    }
   },
   "dialogue_earth": {
-   "checked_at": "2026-11-30T17:27:41+00:00",
+   "checked_at": "2026-12-07T17:30:38+00:00",
    "url": {
     "status": 200,
     "final_url": "https://dialogue.earth/es/",
     "ok": true,
-    "ms": 364,
+    "ms": 400,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://dialogue.earth/es/feed/",
     "ok": true,
-    "ms": 1083,
+    "ms": 40,
     "error": null
    }
   },
   "iad_chinese_investment_repository": {
-   "checked_at": "2026-11-30T17:27:45+00:00",
+   "checked_at": "2026-12-07T17:30:40+00:00",
    "url": {
     "status": 200,
     "final_url": "https://thedialogue.org/analysis/launch-of-the-regional-repository-of-chinese-investments-in-latin-america",
     "ok": true,
-    "ms": 128,
+    "ms": 73,
     "error": null
    }
   },
   "think_tanks": {
-   "checked_at": "2026-11-30T17:27:46+00:00",
+   "checked_at": "2026-12-07T17:30:41+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.csis.org/programs/americas-program",
     "ok": true,
-    "ms": 134,
+    "ms": 58,
     "error": null
    }
   },
   "wb_pink_sheet": {
-   "checked_at": "2026-11-30T17:27:47+00:00",
+   "checked_at": "2026-12-07T17:30:42+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.worldbank.org/en/research/commodity-markets",
     "ok": true,
-    "ms": 148,
+    "ms": 143,
     "error": null
    }
   },
   "imf_pcps": {
-   "checked_at": "2026-11-30T17:27:48+00:00",
+   "checked_at": "2026-12-07T17:30:43+00:00",
    "url": {
     "status": 200,
     "final_url": "https://data.imf.org/en/datasets/IMF.RES:PCPS",
     "ok": true,
-    "ms": 4001,
+    "ms": 4557,
     "error": null
    }
   },
   "lme": {
-   "checked_at": "2026-11-30T17:27:53+00:00",
+   "checked_at": "2026-12-07T17:30:49+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.lme.com/market-data/accessing-market-data/historical-data",
     "ok": false,
-    "ms": 172,
+    "ms": 161,
     "error": null
    }
   },
   "lithium_price_proxy": {
-   "checked_at": "2026-11-30T17:27:54+00:00",
+   "checked_at": "2026-12-07T17:30:50+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.usgs.gov/centers/national-minerals-information-center/lithium-statistics-and-information",
     "ok": true,
-    "ms": 1560,
+    "ms": 1821,
     "error": null
    }
   },
   "cepalstat": {
-   "checked_at": "2026-11-30T17:27:57+00:00",
+   "checked_at": "2026-12-07T17:30:53+00:00",
    "url": {
     "status": 200,
     "final_url": "https://statistics.cepal.org/portal/cepalstat/",
     "ok": true,
-    "ms": 909,
+    "ms": 960,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://statistics.cepal.org/portal/cepalstat/open-data.html?lang=es",
     "ok": true,
-    "ms": 1036,
+    "ms": 1095,
     "error": null
    }
   },
   "eclac_fdi_report": {
-   "checked_at": "2026-11-30T17:28:01+00:00",
+   "checked_at": "2026-12-07T17:30:57+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.cepal.org/en/publications/type/foreign-direct-investment-latin-america-and-caribbean",
     "ok": false,
-    "ms": 248,
+    "ms": 346,
     "error": null
    }
   },
   "idb_integra": {
-   "checked_at": "2026-11-30T17:28:02+00:00",
+   "checked_at": "2026-12-07T17:30:58+00:00",
    "url": {
     "status": 200,
     "final_url": "https://integra.iadb.org/",
     "ok": true,
-    "ms": 249,
+    "ms": 205,
     "error": null
    }
   },
   "georgetown_sigla": {
-   "checked_at": "2026-11-30T17:28:04+00:00",
+   "checked_at": "2026-12-07T17:31:00+00:00",
    "url": {
     "status": 200,
     "final_url": "https://sigla.georgetown.domains/",
     "ok": true,
-    "ms": 307,
+    "ms": 287,
     "error": null
    }
   },
   "international_idea": {
-   "checked_at": "2026-11-30T17:28:05+00:00",
+   "checked_at": "2026-12-07T17:31:01+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.idea.int/data-tools",
     "ok": true,
-    "ms": 1088,
+    "ms": 1321,
     "error": null
    }
   },
   "sec_edgar": {
-   "checked_at": "2026-11-30T17:28:07+00:00",
+   "checked_at": "2026-12-07T17:31:03+00:00",
    "url": {
     "status": 403,
     "final_url": "https://www.sec.gov/edgar",
     "ok": false,
-    "ms": 170,
+    "ms": 422,
     "error": null
    },
    "api_url": {
     "status": 403,
     "final_url": "https://data.sec.gov/",
     "ok": false,
-    "ms": 371,
+    "ms": 266,
     "error": null
    }
   },
   "sedar_plus": {
-   "checked_at": "2026-11-30T17:28:09+00:00",
+   "checked_at": "2026-12-07T17:31:06+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.sedarplus.ca/home/",
     "ok": true,
-    "ms": 322,
+    "ms": 292,
     "error": null
    }
   },
   "hkexnews": {
-   "checked_at": "2026-11-30T17:28:11+00:00",
+   "checked_at": "2026-12-07T17:31:07+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.hkexnews.hk/index.htm",
     "ok": true,
-    "ms": 6987,
+    "ms": 5095,
     "error": null
    }
   },
   "cninfo": {
-   "checked_at": "2026-11-30T17:28:19+00:00",
+   "checked_at": "2026-12-07T17:31:13+00:00",
    "url": {
     "status": 200,
     "final_url": "http://www.cninfo.com.cn/",
     "ok": true,
-    "ms": 3573,
+    "ms": 4249,
     "error": null
    }
   },
   "opencorporates": {
-   "checked_at": "2026-11-30T17:28:23+00:00",
+   "checked_at": "2026-12-07T17:31:19+00:00",
    "url": {
     "status": 200,
     "final_url": "https://opencorporates.com/",
     "ok": true,
-    "ms": 100,
+    "ms": 138,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://api.opencorporates.com/",
     "ok": true,
-    "ms": 457,
+    "ms": 347,
     "error": null
    }
   },
   "icij_offshore_leaks": {
-   "checked_at": "2026-11-30T17:28:26+00:00",
+   "checked_at": "2026-12-07T17:31:21+00:00",
    "url": {
     "status": 200,
     "final_url": "https://offshoreleaks.icij.org/",
     "ok": true,
-    "ms": 137,
+    "ms": 260,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://offshoreleaks-data.icij.org/offshoreleaks/csv/full-oldb.LATEST.zip",
     "ok": true,
-    "ms": 133,
+    "ms": 276,
     "error": null
    }
   },
   "natural_earth": {
-   "checked_at": "2026-11-30T17:28:28+00:00",
+   "checked_at": "2026-12-07T17:31:24+00:00",
    "url": {
     "status": 200,
     "final_url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "ok": true,
-    "ms": 256,
+    "ms": 297,
     "error": null
    },
    "api_url": {
     "status": 200,
     "final_url": "https://github.com/nvkelso/natural-earth-vector",
     "ok": true,
-    "ms": 476,
+    "ms": 403,
     "error": null
    }
   },
   "manual_statements": {
-   "checked_at": "2026-11-30T17:28:31+00:00",
+   "checked_at": "2026-12-07T17:31:26+00:00",
    "url": {
     "status": 200,
     "final_url": "https://github.com/DomyB/US_vs_China_AI/blob/main/data/manual/statements/political_statements_minerals.csv",
     "ok": true,
-    "ms": 942,
+    "ms": 713,
     "error": null
    }
   }
