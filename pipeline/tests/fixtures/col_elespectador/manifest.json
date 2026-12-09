@@ -5,14 +5,14 @@
    "url": "https://www.elespectador.com/arc/outboundfeeds/discover/",
    "params": {},
    "status": 200,
-   "bytes": 229679,
-   "sha256": "cde864256c18cd9a13e77ebad18c2a92bcdcd4bb24085425fbead1a03152dfdc",
-   "retrieved_at": "2026-12-03T04:44:33+00:00",
+   "bytes": 155404,
+   "sha256": "1e596ab47e39f310ec50a7db7f417a0ec0fe772c644237fdc701507a0f237b51",
+   "retrieved_at": "2026-12-09T18:49:54+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/col_elespectador/2026-12-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/col_elespectador/2026-12-09",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.elespectador.com/arc/outboundfeeds/discover/"

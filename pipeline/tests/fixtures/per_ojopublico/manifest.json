@@ -5,14 +5,14 @@
    "url": "https://ojo-publico.com/",
    "params": {},
    "status": 200,
-   "bytes": 378484,
-   "sha256": "c4e23c5f25973b6db20a3e7dbd385f1b42c4c0b1b71233ec32ed77834e0db087",
-   "retrieved_at": "2026-12-03T04:45:31+00:00",
+   "bytes": 384753,
+   "sha256": "111d66d8324c66984fedfa5e74e7dfdaffc3f00c1a265101a6b5e12752678a11",
+   "retrieved_at": "2026-12-09T18:50:39+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_ojopublico/2026-12-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_ojopublico/2026-12-09",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {

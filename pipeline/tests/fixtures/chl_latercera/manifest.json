@@ -5,15 +5,15 @@
    "url": "https://www.latercera.com/rss",
    "params": {},
    "status": 200,
-   "bytes": 590475,
+   "bytes": 640322,
    "final_url": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml",
-   "sha256": "960cb8df0329eab35a9c804cca9d16274ed27acbd85575c93feeb6790eb58328",
-   "retrieved_at": "2026-12-03T04:44:33+00:00",
+   "sha256": "2000a6f3dbeccff5ff3fd61912d9b4ed262a01e10c9dae20fb6d316073b0784a",
+   "retrieved_at": "2026-12-09T18:49:53+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/chl_latercera/2026-12-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/chl_latercera/2026-12-09",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.latercera.com/rss"

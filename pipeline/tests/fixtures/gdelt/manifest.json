@@ -1,10 +1,46 @@
 {
  "source_id": "gdelt",
  "files": {
-  "ARG/2026-11-01_es.json": {
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sourcelang:spanish+sourcecountry:AR&mode=artlist&format=json&maxrecords=250&sort=datedesc&startdatetime=20261101000000&enddatetime=20261115235959",
+  "ARG/2026-12-01_es.json": {
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sourcelang:spanish+sourcecountry:AR&mode=artlist&format=json&maxrecords=250&sort=datedesc&startdatetime=20261201000000&enddatetime=20261209235959",
    "params": {
     "query": "(lithium OR copper OR mining OR niobium OR \"rare earths\") (China OR Chinese OR \"United States\" OR American) sourcelang:spanish sourcecountry:AR",
+    "mode": "artlist",
+    "format": "json",
+    "maxrecords": 250,
+    "sort": "datedesc",
+    "startdatetime": "20261201000000",
+    "enddatetime": "20261209235959"
+   },
+   "status": 200,
+   "bytes": 1402,
+   "sha256": "5a4295aecf2b18fcdfef4912a8ef301ab2c4a1c2f5c7441a153034d7cede3e97",
+   "retrieved_at": "2026-12-09T19:22:22+00:00",
+   "note": null,
+   "trimmed": true
+  },
+  "BOL/2026-12-01_es.json": {
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sourcelang:spanish+sourcecountry:BL&mode=artlist&format=json&maxrecords=250&sort=datedesc&startdatetime=20261201000000&enddatetime=20261209235959",
+   "params": {
+    "query": "(lithium OR copper OR mining OR niobium OR \"rare earths\") (China OR Chinese OR \"United States\" OR American) sourcelang:spanish sourcecountry:BL",
+    "mode": "artlist",
+    "format": "json",
+    "maxrecords": 250,
+    "sort": "datedesc",
+    "startdatetime": "20261201000000",
+    "enddatetime": "20261209235959"
+   },
+   "status": 200,
+   "bytes": 377,
+   "sha256": "c32fbb5c7e9366935a9a451df9dec1979eef130750b56be094b83dd3c2b61e8c",
+   "retrieved_at": "2026-12-09T19:28:22+00:00",
+   "note": null,
+   "trimmed": true
+  },
+  "BRA/2026-11-01_pt.json": {
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sourcelang:portuguese+sourcecountry:BR&mode=artlist&format=json&maxrecords=250&sort=datedesc&startdatetime=20261101000000&enddatetime=20261115235959",
+   "params": {
+    "query": "(lithium OR copper OR mining OR niobium OR \"rare earths\") (China OR Chinese OR \"United States\" OR American) sourcelang:portuguese sourcecountry:BR",
     "mode": "artlist",
     "format": "json",
     "maxrecords": 250,
@@ -13,160 +49,92 @@
     "enddatetime": "20261115235959"
    },
    "status": 200,
-   "bytes": 8871,
-   "sha256": "ea42d2885b7eba16028d106811d73a92be3c6e1ef258cdc9f98dcd35476d41e7",
-   "retrieved_at": "2026-12-03T05:09:59+00:00",
-   "note": null,
-   "trimmed": true
-  },
-  "ARG/2026-11-16_es.json": {
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sourcelang:spanish+sourcecountry:AR&mode=artlist&format=json&maxrecords=250&sort=datedesc&startdatetime=20261116000000&enddatetime=20261130235959",
-   "params": {
-    "query": "(lithium OR copper OR mining OR niobium OR \"rare earths\") (China OR Chinese OR \"United States\" OR American) sourcelang:spanish sourcecountry:AR",
-    "mode": "artlist",
-    "format": "json",
-    "maxrecords": 250,
-    "sort": "datedesc",
-    "startdatetime": "20261116000000",
-    "enddatetime": "20261130235959"
-   },
-   "status": 200,
-   "bytes": 13945,
-   "sha256": "3fe2a4d80ce2999cbba7e5232fd2e2afff59e90a9efcb74b2c2383553c17086a",
-   "retrieved_at": "2026-12-03T05:10:11+00:00",
-   "note": null,
-   "trimmed": true
-  },
-  "BOL/2026-10-01_es.json": {
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sourcelang:spanish+sourcecountry:BL&mode=artlist&format=json&maxrecords=250&sort=datedesc&startdatetime=20261001000000&enddatetime=20261031235959",
-   "params": {
-    "query": "(lithium OR copper OR mining OR niobium OR \"rare earths\") (China OR Chinese OR \"United States\" OR American) sourcelang:spanish sourcecountry:BL",
-    "mode": "artlist",
-    "format": "json",
-    "maxrecords": 250,
-    "sort": "datedesc",
-    "startdatetime": "20261001000000",
-    "enddatetime": "20261031235959"
-   },
-   "status": 200,
-   "bytes": 2403,
-   "sha256": "67345dd732bee00b184b3aaa085f8475b03f8250b7f51fd9333be8d668b91b36",
-   "retrieved_at": "2026-12-03T05:22:41+00:00",
-   "note": null,
-   "trimmed": true
-  },
-  "BOL/2026-11-01_es.json": {
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sourcelang:spanish+sourcecountry:BL&mode=artlist&format=json&maxrecords=250&sort=datedesc&startdatetime=20261101000000&enddatetime=20261130235959",
-   "params": {
-    "query": "(lithium OR copper OR mining OR niobium OR \"rare earths\") (China OR Chinese OR \"United States\" OR American) sourcelang:spanish sourcecountry:BL",
-    "mode": "artlist",
-    "format": "json",
-    "maxrecords": 250,
-    "sort": "datedesc",
-    "startdatetime": "20261101000000",
-    "enddatetime": "20261130235959"
-   },
-   "status": 200,
-   "bytes": 3020,
-   "sha256": "9fa3e513a1fa8f83f1fbb01d88873d3a0ec41e4787e7b2e56bcc60937a0db438",
-   "retrieved_at": "2026-12-03T05:23:55+00:00",
-   "note": null,
-   "trimmed": true
-  },
-  "BOL/2026-12-01_es.json": {
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sourcelang:spanish+sourcecountry:BL&mode=artlist&format=json&maxrecords=250&sort=datedesc&startdatetime=20261201000000&enddatetime=20261203235959",
-   "params": {
-    "query": "(lithium OR copper OR mining OR niobium OR \"rare earths\") (China OR Chinese OR \"United States\" OR American) sourcelang:spanish sourcecountry:BL",
-    "mode": "artlist",
-    "format": "json",
-    "maxrecords": 250,
-    "sort": "datedesc",
-    "startdatetime": "20261201000000",
-    "enddatetime": "20261203235959"
-   },
-   "status": 200,
-   "bytes": 2,
-   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-   "retrieved_at": "2026-12-03T05:25:09+00:00",
+   "bytes": 7894,
+   "sha256": "3bfd22b50e79146c210b1409b79b379badb55f4d8f2d19270b52d95b09f9dd8f",
+   "retrieved_at": "2026-12-09T19:28:37+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/gdelt/2026-12-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/gdelt/2026-12-09",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
- "windows_planned": 126,
- "windows_backlog": 2978,
+ "windows_planned": 106,
+ "windows_backlog": 2993,
  "backlog_first": false,
  "errors": [
   {
-   "name": "ARG/2026-10-16_es.json",
+   "name": "ARG/2026-11-01_es.json",
    "error": "gdelt: HTTP 429 on GET https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sou"
   },
   {
-   "name": "ARG/2026-12-01_es.json",
+   "name": "ARG/2026-11-16_es.json",
    "error": "gdelt: HTTP 429 on GET https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sou"
   },
   {
-   "name": "BRA/2026-10-16_pt.json",
+   "name": "BOL/2026-11-01_es.json",
    "error": "gdelt: HTTP 429 on GET https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sou"
-  },
-  {
-   "name": "BRA/2026-11-01_pt.json",
-   "error": "throttled; the time budget leaves no room for the pause"
   },
   {
    "name": "BRA/2026-11-16_pt.json",
-   "error": "throttled; the time budget leaves no room for the pause"
+   "error": "gdelt: HTTP 429 on GET https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sou"
   },
   {
    "name": "BRA/2026-12-01_pt.json",
    "error": "throttled; the time budget leaves no room for the pause"
   },
   {
-   "name": "CHL/2026-10-16_es.json",
+   "name": "CHL/2026-11-01_es.json",
+   "error": "throttled; the time budget leaves no room for the pause"
+  },
+  {
+   "name": "CHL/2026-11-16_es.json",
+   "error": "throttled; the time budget leaves no room for the pause"
+  },
+  {
+   "name": "CHL/2026-12-01_es.json",
+   "error": "throttled; the time budget leaves no room for the pause"
+  },
+  {
+   "name": "COL/2026-11-01_es.json",
+   "error": "throttled; the time budget leaves no room for the pause"
+  },
+  {
+   "name": "COL/2026-11-16_es.json",
+   "error": "throttled; the time budget leaves no room for the pause"
+  },
+  {
+   "name": "COL/2026-12-01_es.json",
    "error": "gdelt: HTTP 429 on GET https://api.gdeltproject.org/api/v2/doc/doc?query=%28lithium+OR+copper+OR+mining+OR+niobium+OR+%22rare+earths%22%29+%28China+OR+Chinese+OR+%22United+States%22+OR+American%29+sou"
   }
  ],
  "throttled": 20,
  "diagnostics": {
   "es_english_term": "error: gdelt: HTTP 429 on GET https://api.gdeltproject.org/api/v2/doc/doc?query=lithium+sourcelang%3Aspanish&mode=artlist&forma",
-  "pt_english_term": "error: gdelt: HTTP 429 on GET https://api.gdeltproject.org/api/v2/doc/doc?query=lithium+sourcelang%3Aportuguese&mode=artlist&fo"
+  "pt_english_term": "5 articles (3287 bytes)"
  },
- "throttled_run": 7,
+ "throttled_run": 10,
  "query_variant_hits": {
-  "primary": 4,
+  "primary": 3,
   "fallback": 0,
-  "empty": 1
+  "empty": 0
  },
  "primary_works": {
-  "es": true
+  "es": true,
+  "pt": true
  },
  "stopped": "20 throttle responses in this run: the address is rate-limited; remaining windows left for the next run",
  "unmatched_domains": {
-  "eju.tv": 4,
-  "iprofesional.com": 3,
-  "contextotucuman.com": 3,
-  "laprensa.com.ar": 2,
-  "rionegro.com.ar": 2,
-  "cadena3.com": 2,
-  "tn.com.ar": 2,
   "ambito.com": 2,
-  "elintransigente.com": 1,
-  "periodicotribuna.com.ar": 1,
-  "elliberal.com.ar": 1,
-  "diariopanorama.com": 1,
-  "elpatagonico.com": 1,
-  "laarena.com.ar": 1,
-  "elancasti.com.ar": 1,
-  "eleconomista.com.ar": 1,
-  "parabrisas.perfil.com": 1,
-  "lacapital.com.ar": 1,
-  "diariouno.com.ar": 1,
-  "lanueva.com": 1,
-  "tiempodesanjuan.com": 1,
-  "losandes.com.ar": 1,
-  "lv12.com.ar": 1,
-  "eldia.com.bo": 1,
-  "jornadanet.com": 1
+  "futebolinterior.com.br": 2,
+  "g1.globo.com": 2,
+  "mdzol.com": 1,
+  "erbol.com.bo": 1,
+  "gauchazh.clicrbs.com.br": 1,
+  "em.com.br": 1,
+  "tribunadonorte.com.br": 1,
+  "revistaforum.com.br": 1,
+  "brasil247.com": 1,
+  "guia.folha.uol.com.br": 1,
+  "otempo.com.br": 1
  }
 }

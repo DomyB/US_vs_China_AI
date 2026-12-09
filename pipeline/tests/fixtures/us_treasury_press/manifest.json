@@ -5,14 +5,14 @@
    "url": "https://home.treasury.gov/",
    "params": {},
    "status": 200,
-   "bytes": 74251,
-   "sha256": "e60d9f7ed9734557f964b903da9504d277401b77548e2498c54702879e2c60ff",
-   "retrieved_at": "2026-12-03T04:46:07+00:00",
+   "bytes": 74518,
+   "sha256": "fa050642534b4a1f70ab2a9b2a328b9e557bc35b52c5e13683ef5a7e073055ae",
+   "retrieved_at": "2026-12-09T18:51:12+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/us_treasury_press/2026-12-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/us_treasury_press/2026-12-09",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {

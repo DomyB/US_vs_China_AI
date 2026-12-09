@@ -5,14 +5,14 @@
    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
    "params": {},
    "status": 200,
-   "bytes": 124639,
-   "sha256": "f42702148bc2d776d3e2f306dc23ebbffb0f0267f99f2cafecbf9fe46e06b61a",
-   "retrieved_at": "2026-12-03T04:15:39+00:00",
+   "bytes": 122329,
+   "sha256": "fe008f2cf5f90eb2109653da4a60b7eac9a5f304869d5bae2181f5b61d425b51",
+   "retrieved_at": "2026-12-09T18:22:31+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_folha/2026-12-03",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_folha/2026-12-09",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
