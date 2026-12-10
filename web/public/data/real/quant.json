@@ -2040,15 +2040,15 @@
    "URY"
   ]
  },
- "generated_on": "2026-12-09",
+ "generated_on": "2026-12-10",
  "status": "computed",
  "quant_model": {
   "status": "computed",
   "method_version": "2026.10.2",
   "weights_version": "2026.10.eq",
-  "run_id": "quant-20261209T203409Z",
-  "inputs_release": "data-v2026.12.04.81",
-  "created_at": "2026-12-09T20:37:08+00:00",
+  "run_id": "quant-20261210T205935Z",
+  "inputs_release": "data-v2026.12.09.10",
+  "created_at": "2026-12-10T21:02:58+00:00",
   "draws": 500,
   "rank_stability": 0.794,
   "text_model_label": "zero-shot baseline, not yet validated",
@@ -3160,11 +3160,11 @@
   "rescue_lending": {
    "documented": 15
   },
+  "say_do_divergence": {
+   "speculative": 2
+  },
   "sudden_trade_shift": {
    "documented": 65
-  },
-  "say_do_divergence": {
-   "speculative": 1
   },
   "debt_without_recorded_commitment": {
    "strongly_indicated": 1
