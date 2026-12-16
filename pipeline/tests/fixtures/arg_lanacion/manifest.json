@@ -5,14 +5,14 @@
    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
    "params": {},
    "status": 200,
-   "bytes": 916950,
-   "sha256": "108e861eac81082c47b57a15439a8b09effde500e6122910a55e179f3ba2e46e",
-   "retrieved_at": "2026-12-09T18:22:29+00:00",
+   "bytes": 759925,
+   "sha256": "aa632720f338c7b1f2cd7c3a4838423590844eeff155220a46ce9e4bbb8a122e",
+   "retrieved_at": "2026-12-16T15:37:12+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_lanacion/2026-12-09",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_lanacion/2026-12-16",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.lanacion.com.ar/arc/outboundfeeds/rss/"

@@ -5,9 +5,9 @@
    "url": "https://ustr.gov/",
    "params": {},
    "status": 200,
-   "bytes": 56390,
-   "sha256": "795622e8d1f8d66456fc51909c56f5c77c4dde77d90b6b31eb7649497d1b420c",
-   "retrieved_at": "2026-12-09T18:51:44+00:00",
+   "bytes": 56170,
+   "sha256": "469267750a4ec5928c4f1ce66f358c534cbcf21e2c4c33aa115760851f5b0477",
+   "retrieved_at": "2026-12-16T16:06:41+00:00",
    "note": null,
    "trimmed": true
   },
@@ -15,14 +15,14 @@
    "url": "https://ustr.gov/rss.xml",
    "params": {},
    "status": 200,
-   "bytes": 46176,
-   "sha256": "125d6142b5a76cc618f34b1431c9a07e9560f47be127f26b0531f760486ddcd6",
-   "retrieved_at": "2026-12-09T18:51:52+00:00",
+   "bytes": 57934,
+   "sha256": "733f8ebc7a0e050f12db241f01b0862ace34da1909bafb0355b4b2fec790a543",
+   "retrieved_at": "2026-12-16T16:06:49+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ustr_press/2026-12-09",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ustr_press/2026-12-16",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {

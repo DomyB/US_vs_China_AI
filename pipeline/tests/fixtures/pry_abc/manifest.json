@@ -5,14 +5,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "params": {},
    "status": 200,
-   "bytes": 429612,
-   "sha256": "9a403817d3d86f37ba1fae2b008201cf19c15fcd85887386943076883ffb2000",
-   "retrieved_at": "2026-12-09T18:51:09+00:00",
+   "bytes": 364273,
+   "sha256": "0b07bd9aa541cf76f4ef9b51475546bd7ef0593b1a8eb0b7cfc06831ffc1a999",
+   "retrieved_at": "2026-12-16T16:06:05+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/pry_abc/2026-12-09",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/pry_abc/2026-12-16",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml"

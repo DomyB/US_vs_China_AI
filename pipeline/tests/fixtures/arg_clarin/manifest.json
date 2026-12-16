@@ -5,14 +5,14 @@
    "url": "https://www.clarin.com/rss/lo-ultimo/",
    "params": {},
    "status": 200,
-   "bytes": 11294,
-   "sha256": "d276bc693c7ab44b169cc73c4fe43c77514f039fd4cdaccfabf474186eeadec7",
-   "retrieved_at": "2026-12-09T18:22:28+00:00",
+   "bytes": 10647,
+   "sha256": "0ad5dd16f243ca59b71f9b2616d139377c7dfff59cb7c2aba096accdb3c91ddd",
+   "retrieved_at": "2026-12-16T15:37:11+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_clarin/2026-12-09",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_clarin/2026-12-16",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.clarin.com/rss/lo-ultimo/"
