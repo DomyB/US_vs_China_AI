@@ -5,9 +5,9 @@
    "url": "https://www.dfc.gov/",
    "params": {},
    "status": 200,
-   "bytes": 50750,
-   "sha256": "db580b2840102ee5cbf524afc6f9b3a1d6b36b64525dba39af8db24c53e1de86",
-   "retrieved_at": "2026-12-16T16:04:51+00:00",
+   "bytes": 50869,
+   "sha256": "0832f074728490f763a5c5537abfb43190f4b8e3ce18b9de04381cb4ef6e1988",
+   "retrieved_at": "2026-12-23T12:16:31+00:00",
    "note": null,
    "trimmed": true
   },
@@ -15,14 +15,14 @@
    "url": "https://www.dfc.gov/rss.xml",
    "params": {},
    "status": 200,
-   "bytes": 69896,
-   "sha256": "5e71692fa713ff67be3b2d2581ab83f2b90ce18f119fa077ef0775b3b6c4476b",
-   "retrieved_at": "2026-12-16T16:04:58+00:00",
+   "bytes": 72463,
+   "sha256": "06ab1e9b7da0c7356b3a5dd49ded74d517a228b07255a2d8cc6dfcca0a149eb8",
+   "retrieved_at": "2026-12-23T12:16:39+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/dfc_press/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/dfc_press/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {

@@ -5,14 +5,14 @@
    "url": "http://spanish.people.com.cn/",
    "params": {},
    "status": 200,
-   "bytes": 42572,
-   "sha256": "c432d469a8bd1812d7d7a8e0255dea8a7b822dbb1eef2d32a124f40a0aaa5184",
-   "retrieved_at": "2026-12-16T16:05:01+00:00",
+   "bytes": 43208,
+   "sha256": "1725d79d345a3bab8a916e273880c1b198d99d998142abe90f4d3db3a41cc3af",
+   "retrieved_at": "2026-12-23T12:16:42+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/peoples_daily_es/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/peoples_daily_es/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {

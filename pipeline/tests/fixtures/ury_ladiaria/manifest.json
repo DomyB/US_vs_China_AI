@@ -5,15 +5,15 @@
    "url": "https://ladiaria.com.uy/feeds/articulos",
    "params": {},
    "status": 200,
-   "bytes": 476167,
+   "bytes": 458490,
    "final_url": "https://ladiaria.com.uy/feeds/articulos/",
-   "sha256": "6947a5d746a025b15f3c2fac82a098c575bd4ad30dcae33760bf0cd24a51a2d3",
-   "retrieved_at": "2026-12-16T16:06:06+00:00",
+   "sha256": "d715464d0153caead3cd78e0b93a6147ec01394de614848abc5eedc6eddbff68",
+   "retrieved_at": "2026-12-23T12:17:48+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ury_ladiaria/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ury_ladiaria/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://ladiaria.com.uy/feeds/articulos"

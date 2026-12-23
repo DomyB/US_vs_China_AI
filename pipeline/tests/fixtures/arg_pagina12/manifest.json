@@ -5,15 +5,15 @@
    "url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/portada",
    "params": {},
    "status": 200,
-   "bytes": 6781,
+   "bytes": 6922,
    "final_url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/portada/",
-   "sha256": "2e55e41b373ab2bf867370a9155a52adb6939cfb7c15feefd8208c7ca0dc043b",
-   "retrieved_at": "2026-12-16T15:37:13+00:00",
+   "sha256": "fe346af743167d6bb5c31583ee656bdaf56cf307979613c288d382c6be9e285d",
+   "retrieved_at": "2026-12-23T11:47:48+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_pagina12/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_pagina12/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.pagina12.com.ar/arc/outboundfeeds/rss/portada"

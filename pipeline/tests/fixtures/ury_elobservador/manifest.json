@@ -5,14 +5,14 @@
    "url": "https://www.elobservador.com.uy/rss/pages/home.xml",
    "params": {},
    "status": 200,
-   "bytes": 20790,
-   "sha256": "0a7d6bbbea9c0191b42738c94273db7b1cf5eb867d3e47f68af759f26b24b86a",
-   "retrieved_at": "2026-12-16T16:06:05+00:00",
+   "bytes": 20338,
+   "sha256": "2d2904846fa02a626404a49806dc0ec5f3adc2d3a924b683f4dc172e535a0df1",
+   "retrieved_at": "2026-12-23T12:17:47+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ury_elobservador/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ury_elobservador/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.elobservador.com.uy/rss/pages/home.xml"

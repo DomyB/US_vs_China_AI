@@ -5,15 +5,15 @@
    "url": "https://valor.com.br/rss",
    "params": {},
    "status": 200,
-   "bytes": 367850,
+   "bytes": 305886,
    "final_url": "http://pox.globo.com/rss/valor",
-   "sha256": "109542825c1791172d9cb14321093065727cf520dcab280783b2f61daf8b9d98",
-   "retrieved_at": "2026-12-16T15:37:20+00:00",
+   "sha256": "a5532cf271fe2af8513e5a0f1aa08f288910f54d28474cc43cc2080fc42c8656",
+   "retrieved_at": "2026-12-23T11:47:55+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_valor/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_valor/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://valor.com.br/rss"

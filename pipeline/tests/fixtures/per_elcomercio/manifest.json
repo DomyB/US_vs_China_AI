@@ -5,14 +5,14 @@
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
    "params": {},
    "status": 200,
-   "bytes": 1490538,
-   "sha256": "2dd65aca57be361400d0042ea09bd3a68fae08e928986fa97655597bb69369a8",
-   "retrieved_at": "2026-12-16T16:05:31+00:00",
+   "bytes": 1852367,
+   "sha256": "e58f442ba19ef1252e2e7512fdb026835d716414b1a7fac460f2a288d94e9cd8",
+   "retrieved_at": "2026-12-23T12:17:12+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_elcomercio/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_elcomercio/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"

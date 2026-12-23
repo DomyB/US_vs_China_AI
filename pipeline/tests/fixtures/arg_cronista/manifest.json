@@ -5,14 +5,14 @@
    "url": "https://www.cronista.com/arc/outboundfeeds/rss/",
    "params": {},
    "status": 200,
-   "bytes": 646007,
-   "sha256": "e4d53b8e588e3226dc6c52cdcf26f6bd1d2df7205f41bdd70bed322a4839b7d9",
-   "retrieved_at": "2026-12-16T15:37:12+00:00",
+   "bytes": 661570,
+   "sha256": "cdbc2404183ea8d01a8d8660cbfb6904cba98679e5d34389d2076d8cd835cac5",
+   "retrieved_at": "2026-12-23T11:47:47+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_cronista/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/arg_cronista/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.cronista.com/arc/outboundfeeds/rss/"

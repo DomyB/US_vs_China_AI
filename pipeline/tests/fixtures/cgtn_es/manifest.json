@@ -5,14 +5,14 @@
    "url": "https://espanol.cgtn.com/",
    "params": {},
    "status": 200,
-   "bytes": 344415,
-   "sha256": "2c2aeeb1e513ebbd6448fe64b5147f1c51b39018d8c3a5ee8b3775127619bd91",
-   "retrieved_at": "2026-12-16T15:37:22+00:00",
+   "bytes": 364152,
+   "sha256": "aea9a75941aebf0f28c19cf07471d88f2c02e23d2fcc476aa4c2e23c85392377",
+   "retrieved_at": "2026-12-23T11:47:57+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/cgtn_es/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/cgtn_es/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "index_pages": [
   {

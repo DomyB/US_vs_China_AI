@@ -2040,15 +2040,15 @@
    "URY"
   ]
  },
- "generated_on": "2026-12-17",
+ "generated_on": "2026-12-23",
  "status": "computed",
  "quant_model": {
   "status": "computed",
   "method_version": "2026.10.2",
   "weights_version": "2026.10.eq",
-  "run_id": "quant-20261217T114414Z",
-  "inputs_release": "data-v2026.12.16.11",
-  "created_at": "2026-12-17T11:47:34+00:00",
+  "run_id": "quant-20261223T133146Z",
+  "inputs_release": "data-v2026.12.17.19",
+  "created_at": "2026-12-23T13:36:26+00:00",
   "draws": 500,
   "rank_stability": 0.794,
   "text_model_label": "zero-shot baseline, not yet validated",

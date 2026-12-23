@@ -5,14 +5,14 @@
    "url": "https://www.idl-reporteros.pe/feed/",
    "params": {},
    "status": 200,
-   "bytes": 415186,
-   "sha256": "94ba688992f610f564a5b235e2eb9bbb86a9b7b2f3bac492aefe0367c8a0a3d5",
-   "retrieved_at": "2026-12-16T16:05:33+00:00",
+   "bytes": 360127,
+   "sha256": "0a85c79417e120bc74c905f0481a4b22d6559b5ab61d00819ffdc23a528e6d8e",
+   "retrieved_at": "2026-12-23T12:17:15+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_idl_reporteros/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_idl_reporteros/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.idl-reporteros.pe/feed/"

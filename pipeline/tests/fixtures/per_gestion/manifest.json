@@ -5,15 +5,15 @@
    "url": "https://gestion.pe/arcio/rss/",
    "params": {},
    "status": 200,
-   "bytes": 871671,
-   "final_url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml&time=1797437059",
-   "sha256": "2578fe026ece278a833b9551a0275d24292dfc4bb71d96cb11b6e888cc35f7e5",
-   "retrieved_at": "2026-12-16T16:05:31+00:00",
+   "bytes": 1130985,
+   "final_url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
+   "sha256": "191f9dbc6bf8eaf5f9e1fceb67ad2f2b277e999d86051f26e5b66a73049854fa",
+   "retrieved_at": "2026-12-23T12:17:12+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_gestion/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_gestion/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://gestion.pe/arcio/rss/"

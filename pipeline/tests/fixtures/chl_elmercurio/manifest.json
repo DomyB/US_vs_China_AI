@@ -5,14 +5,14 @@
    "url": "https://www.emol.com/",
    "params": {},
    "status": 200,
-   "bytes": 161189,
-   "sha256": "4208bb57175f8a1f7e03e7cde35dfa0dfbe0b88b74a382f3712e1e714016fb29",
-   "retrieved_at": "2026-12-16T15:37:57+00:00",
+   "bytes": 164227,
+   "sha256": "0ca86f78e88ca9cfb69335df10f8d0b09aac0aaa8f031a202c27363316aa7b3c",
+   "retrieved_at": "2026-12-23T11:48:31+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/chl_elmercurio/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/chl_elmercurio/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {

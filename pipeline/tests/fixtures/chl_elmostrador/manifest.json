@@ -5,14 +5,14 @@
    "url": "https://www.elmostrador.cl/",
    "params": {},
    "status": 200,
-   "bytes": 245255,
-   "sha256": "4a31f1ad72ab9a2dec52b0aad574db059f450b67749a7adfd609ae78ba97d5e7",
-   "retrieved_at": "2026-12-16T16:04:18+00:00",
+   "bytes": 246832,
+   "sha256": "e8f2e204c15ea3c2ee90c9f735100332aa8fa1de85ceeb09cf01c5783118649f",
+   "retrieved_at": "2026-12-23T12:15:57+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/chl_elmostrador/2026-12-16",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/chl_elmostrador/2026-12-23",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {
