@@ -5,14 +5,14 @@
    "url": "https://oglobo.globo.com/rss/oglobo",
    "params": {},
    "status": 200,
-   "bytes": 421340,
-   "sha256": "e66eb6c624e86bfbb7811a1cb34c95dfb86b943e681d897dd4f85c535895493c",
-   "retrieved_at": "2026-12-23T11:47:53+00:00",
+   "bytes": 478478,
+   "sha256": "61de262c94c08ebb85e61a3174b3e2272952363d6d1399aa09a59a2441a3b270",
+   "retrieved_at": "2026-12-30T12:14:06+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_oglobo/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_oglobo/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://oglobo.globo.com/rss/oglobo"

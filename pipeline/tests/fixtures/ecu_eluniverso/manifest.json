@@ -5,14 +5,14 @@
    "url": "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml",
    "params": {},
    "status": 200,
-   "bytes": 150038,
-   "sha256": "0bda70f47e4c64f93116623aad8a918e6a7eca7d8a614cbcfcdb485aa0c9be73",
-   "retrieved_at": "2026-12-23T12:16:40+00:00",
+   "bytes": 151668,
+   "sha256": "e59663adfd691615907dc48b261f90b3a013650a00c47f241b2b9a93b66cb5ed",
+   "retrieved_at": "2026-12-30T12:42:15+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ecu_eluniverso/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ecu_eluniverso/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml"

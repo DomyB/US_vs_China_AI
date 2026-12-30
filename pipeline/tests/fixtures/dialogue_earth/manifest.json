@@ -5,14 +5,14 @@
    "url": "https://dialogue.earth/es/feed/",
    "params": {},
    "status": 200,
-   "bytes": 199526,
-   "sha256": "a3077a808caf0ae09d1317e54fd4b6dae45ab62e31dcac15ae1b2d3a7f3d5523",
-   "retrieved_at": "2026-12-23T12:16:40+00:00",
+   "bytes": 189631,
+   "sha256": "8bc9329070d85985f12e26bcb4576b870e603337ddcc16b8280d5e619fd41be7",
+   "retrieved_at": "2026-12-30T12:42:14+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/dialogue_earth/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/dialogue_earth/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://dialogue.earth/es/feed/"

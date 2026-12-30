@@ -5,43 +5,43 @@
    "url": "http://spanish.people.com.cn/",
    "params": {},
    "status": 200,
-   "bytes": 43208,
-   "sha256": "1725d79d345a3bab8a916e273880c1b198d99d998142abe90f4d3db3a41cc3af",
-   "retrieved_at": "2026-12-23T12:16:42+00:00",
+   "bytes": 42575,
+   "sha256": "11f179017bfd937fb0e254ec1f901c9820fa76cb98e67a1b9c6f31c99b3ac377",
+   "retrieved_at": "2026-12-30T12:42:17+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/peoples_daily_es/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/peoples_daily_es/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "errors": [
   {
    "name": "http://spanish.people.com.cn/rss",
-   "error": "peoples_daily_es: HTTP 403 on GET http://spanish.people.com.cn/rss/ <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>RMW-WEB/261205</cent"
+   "error": "peoples_daily_es: HTTP 403 on GET http://spanish.people.com.cn/rss/ <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>RMW-WEB/261229</cent"
   },
   {
    "name": "http://spanish.people.com.cn/feed/",
-   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/feed/ <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261205</cen"
+   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/feed/ <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261229</cen"
   },
   {
    "name": "http://spanish.people.com.cn/feed",
-   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/feed <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261205</cent"
+   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/feed <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261229</cent"
   },
   {
    "name": "http://spanish.people.com.cn/rss.xml",
-   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/rss.xml <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261205</c"
+   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/rss.xml <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261229</c"
   },
   {
    "name": "http://spanish.people.com.cn/feed.xml",
-   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/feed.xml <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261205</"
+   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/feed.xml <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261229</"
   },
   {
    "name": "http://spanish.people.com.cn/feeds/rss",
-   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/feeds/rss <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261205<"
+   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/feeds/rss <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261229<"
   },
   {
    "name": "http://spanish.people.com.cn/rss/portada",
-   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/rss/portada <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/26120"
+   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/rss/portada <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/26122"
   },
   {
    "name": "http://spanish.people.com.cn/rss/ultimas-noticias",
@@ -57,7 +57,7 @@
   },
   {
    "name": "http://spanish.people.com.cn/arcio/rss/",
-   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/arcio/rss/ <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261205"
+   "error": "peoples_daily_es: HTTP 404 on GET http://spanish.people.com.cn/arcio/rss/ <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>RMW-WEB/261229"
   },
   {
    "name": "http://spanish.people.com.cn/rss/lo-ultimo/",

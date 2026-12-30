@@ -7,12 +7,12 @@
    "status": 200,
    "bytes": 360127,
    "sha256": "0a85c79417e120bc74c905f0481a4b22d6559b5ab61d00819ffdc23a528e6d8e",
-   "retrieved_at": "2026-12-23T12:17:15+00:00",
+   "retrieved_at": "2026-12-30T12:42:51+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_idl_reporteros/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/per_idl_reporteros/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.idl-reporteros.pe/feed/"

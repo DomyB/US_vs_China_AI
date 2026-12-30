@@ -5,14 +5,14 @@
    "url": "https://www.eltiempo.com/rss/colombia.xml",
    "params": {},
    "status": 200,
-   "bytes": 13503,
-   "sha256": "f2b96938778d4bbede347a08eeade4e1cb0db08bf3151dd81432d610071b44e9",
-   "retrieved_at": "2026-12-23T12:16:29+00:00",
+   "bytes": 13640,
+   "sha256": "64affd6b1c17abba08c3b9b70eaa7af60a4487488003f97114b358be70688373",
+   "retrieved_at": "2026-12-30T12:42:04+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/col_eltiempo/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/col_eltiempo/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.eltiempo.com/rss/colombia.xml"

@@ -5,14 +5,14 @@
    "url": "https://www.opinion.com.bo/rss/",
    "params": {},
    "status": 200,
-   "bytes": 43554,
-   "sha256": "3075297a647baba4392615b64069e7c55b32a5b18d72f2a5e359ea1b89203ca4",
-   "retrieved_at": "2026-12-23T11:47:49+00:00",
+   "bytes": 49204,
+   "sha256": "c967d06e80d068533aa647b4bcd83bc58d1b9c10002233735a458dd7a26a1eab",
+   "retrieved_at": "2026-12-30T12:14:01+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bol_opinion/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bol_opinion/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.opinion.com.bo/rss/"

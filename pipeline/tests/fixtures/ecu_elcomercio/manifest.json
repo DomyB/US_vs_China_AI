@@ -5,14 +5,14 @@
    "url": "https://www.elcomercio.com/feed/",
    "params": {},
    "status": 200,
-   "bytes": 212853,
-   "sha256": "4117e327aa7b5705f11f680706c11e08a8ec99da7785c753e09b64e4fb8dde8e",
-   "retrieved_at": "2026-12-23T12:16:40+00:00",
+   "bytes": 218746,
+   "sha256": "4b3df704053cddb621c536cdfa16cb52d7e1753130b0d73a372471fb9c50ad06",
+   "retrieved_at": "2026-12-30T12:42:15+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ecu_elcomercio/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/ecu_elcomercio/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.elcomercio.com/feed/"

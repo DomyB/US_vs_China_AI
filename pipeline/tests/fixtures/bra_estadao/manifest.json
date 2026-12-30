@@ -6,13 +6,13 @@
    "params": {},
    "status": 200,
    "bytes": 109538,
-   "sha256": "1fd4c5d0b229627858e185681e58f33fd8f972a15b76a756d83ad94dbd141789",
-   "retrieved_at": "2026-12-23T11:47:49+00:00",
+   "sha256": "57cd41ef7f574c323e0f5b8443695a5e076a887b8299708dbbd64aee18e032c3",
+   "retrieved_at": "2026-12-30T12:14:01+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_estadao/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/bra_estadao/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "feed_urls": [
   "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/geral/?body=%7B%22layout%22:%22google-news%22%7D"

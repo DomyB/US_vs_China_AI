@@ -5,14 +5,14 @@
    "url": "http://spanish.xinhuanet.com/",
    "params": {},
    "status": 200,
-   "bytes": 25594,
-   "sha256": "3f4eb376f91612defc0f084daa4a4d789d0d2e68c580cfcc71180ed6598c1e9a",
-   "retrieved_at": "2026-12-23T12:18:48+00:00",
+   "bytes": 25006,
+   "sha256": "0c0612d093f480340f3be82f7691b875129e5a401f7a5cc636e24e00d770c251",
+   "retrieved_at": "2026-12-30T12:44:25+00:00",
    "note": null,
    "trimmed": true
   }
  },
- "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/xinhua_es/2026-12-23",
+ "fixture_of": "/home/runner/work/US_vs_China_AI/US_vs_China_AI/data/raw/xinhua_es/2026-12-30",
  "note": "trimmed copy of a real response; see scm/fixtures.py",
  "index_pages": [
   {
@@ -71,7 +71,7 @@
   },
   {
    "name": "http://spanish.xinhuanet.com/rss/lo-ultimo/",
-   "error": "xinhua_es: HTTP 404 on GET http://spanish.xinhuanet.com/rss/lo-ultimo/ <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n<"
+   "error": "xinhua_es: HTTP 522 on GET http://spanish.xinhuanet.com/rss/lo-ultimo/ "
   },
   {
    "name": "http://spanish.xinhuanet.com/feeds/articulos",
@@ -79,11 +79,11 @@
   },
   {
    "name": "http://spanish.xinhuanet.com/rss/listado/",
-   "error": "xinhua_es: HTTP 404 on GET http://spanish.xinhuanet.com/rss/listado/ <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</b"
+   "error": "xinhua_es: HTTP 522 on GET http://spanish.xinhuanet.com/rss/listado/ "
   },
   {
    "name": "http://spanish.xinhuanet.com/rss/pages/home.xml",
-   "error": "xinhua_es: HTTP 404 on GET http://spanish.xinhuanet.com/rss/pages/home.xml <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center"
+   "error": "xinhua_es: HTTP 522 on GET http://spanish.xinhuanet.com/rss/pages/home.xml "
   }
  ],
  "discovered_feeds": [],
